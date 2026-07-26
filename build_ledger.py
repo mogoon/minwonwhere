@@ -214,5 +214,5 @@ BODY = (f'<div class="wrap"><header class="top"><p class="eyebrow">민원어디 
 standalone = ('<!doctype html><html lang="ko"><head><meta charset="utf-8">'
               '<meta name="viewport" content="width=device-width,initial-scale=1">'
               '<title>민원어디 — 전국 커버리지 지도</title><style>' + STYLE + '</style></head><body>' + BODY + '</body></html>')
-open(os.path.join(ROOT, "커버리지_맵.html"), "w").write(standalone)
-print("→ 커버리지_맵.html 생성 완료")
+open(os.path.join(ROOT, "index.html"), "w").write(standalone)   # GitHub Pages 랜딩
+print("→ index.html (커버리지 지도) 생성 완료")
