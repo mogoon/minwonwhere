@@ -1,0 +1,337 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "경상북도",
+ "gov": "의성군",
+ "mst": "2103465",
+ "extracted_by": "rescan_national.py (심층 재스캔 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표",
+   "article_title": "읍면(전체)",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "복무",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "회의소집",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "의회관련 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 4,
+     "task": "법제관련 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "보안관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "인사, 서무",
+     "citizen_facing": 0
+    },
+    {
+     "no": 7,
+     "task": "민원서류 및 문서관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 8,
+     "task": "여러 가지 지시사항 처리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "감사와 관련한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "인구통계 및 여러 가지 통계 관련 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 11,
+     "task": "관인관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "이 · 반 운영 및 지도",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "지역안정대책",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "공공시설물과 재산관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "여러 가지 공사 · 물품구매 관련 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "여러 가지 간행물 배포 및 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "종교단체 현황조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "문화재 실태조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "주민소득지원사업 관련 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "폐기물 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 21,
+     "task": "공중화장실(간이화장실) 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "국토대청결 및 자연보호운동",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "지방세",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 24,
+     "task": "군유재산 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "지적 및 공시지가",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "재산조회 · 회보",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "국민기초생활보장",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "행여사망자 통보",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 29,
+     "task": "매장, 개장의 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 30,
+     "task": "사설 개인묘지 설치 · 변경 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 31,
+     "task": "가정복지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 32,
+     "task": "아동복지에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 33,
+     "task": "찾아가는 보건복지서비스",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 34,
+     "task": "주민등록 일반",
+     "citizen_facing": 1
+    },
+    {
+     "no": 35,
+     "task": "인감 및 본인서명사실확인",
+     "citizen_facing": 1
+    },
+    {
+     "no": 36,
+     "task": "주민등록 전산",
+     "citizen_facing": 1
+    },
+    {
+     "no": 37,
+     "task": "민원일반",
+     "citizen_facing": 1
+    },
+    {
+     "no": 38,
+     "task": "주민등록",
+     "citizen_facing": 1
+    },
+    {
+     "no": 39,
+     "task": "가족관계등록사무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 40,
+     "task": "민방위 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 41,
+     "task": "풍수해 대책",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 42,
+     "task": "주택사업",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 43,
+     "task": "축산",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 44,
+     "task": "내수면 불법어업 지도단속",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 45,
+     "task": "과수 · 채소 실수확량 보고",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 46,
+     "task": "시장관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 47,
+     "task": "계량기 정기검사",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 48,
+     "task": "제조업체 조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 49,
+     "task": "추곡수매 관련 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 50,
+     "task": "과수 · 채소 전업농 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 51,
+     "task": "대마취급자의 허가",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 52,
+     "task": "고용촉진훈련대상자 추천",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 53,
+     "task": "지방물가 안정관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 54,
+     "task": "이륜자동차 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 55,
+     "task": "농정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 56,
+     "task": "산림",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

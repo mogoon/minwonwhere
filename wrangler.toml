@@ -1,0 +1,24 @@
+name = "minwon-eodi"
+main = "worker_v2.js"          # 현행(D1 필수). D1 없이 급히 올릴 땐 worker.js(데이터 내장 v0.1)로 변경
+compatibility_date = "2026-07-01"
+workers_dev = true             # 커스텀 라우트 추가 시 자동 비활성화되므로 명시 (workers.dev 엔드포인트 유지)
+
+# 소개 페이지 + MCP: {YOUR-DOMAIN}/minwonwhere (GET 소개, POST /minwonwhere/mcp)
+# 커스텀 도메인에 붙일 때만 필요. workers.dev 엔드포인트만 쓰면 routes 블록 삭제 가능.
+# 아래 YOUR-DOMAIN 을 소유 도메인(zone)으로 바꾸세요.
+# oauth well-known 라우트: 원본(SPA)의 200 응답이 claude.ai 커넥터의 OAuth 오인을
+# 유발하므로 워커가 404로 관할 (원본의 다른 /.well-known은 건드리지 않음)
+routes = [
+  { pattern = "YOUR-DOMAIN/minwonwhere*", zone_name = "YOUR-DOMAIN" },
+  { pattern = "YOUR-DOMAIN/.well-known/oauth-authorization-server*", zone_name = "YOUR-DOMAIN" },
+  { pattern = "YOUR-DOMAIN/.well-known/oauth-protected-resource*", zone_name = "YOUR-DOMAIN" },
+  { pattern = "YOUR-DOMAIN/.well-known/openid-configuration*", zone_name = "YOUR-DOMAIN" }
+]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "minwon"
+database_id = "YOUR-D1-DATABASE-ID"   # npx wrangler d1 create minwon 출력값으로 교체
+
+# 원본 보관용 (별표 파일 등, 선택):
+# [[r2_buckets]]    binding = "RAW"  bucket_name = "minwon-raw"

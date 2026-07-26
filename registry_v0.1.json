@@ -1,0 +1,21 @@
+{
+  "schema_version": "0.1",
+  "generated_at": "2026-07-09",
+  "source": "law.go.kr DRF (target=ordin)",
+  "note": "MST는 법제처 자치법규 일련번호. 공포일 변경 시 재추출 대상.",
+  "registry": [
+    {"gov": "광산구", "reg_type": "행정기구설치규칙", "name": "광주광역시 광산구 행정기구 설치 조례 시행규칙", "mst": "2124277", "promulgated": "2026-04-20", "effective": "2026-04-20", "dong_tasks_location": "조문(제60조)", "extraction_status": "완료"},
+    {"gov": "광산구", "reg_type": "사무전결규칙", "name": "광주광역시 광산구 사무전결처리 규칙", "mst": "2101915", "promulgated": "2025-12-31", "effective": "2025-12-31", "dong_tasks_location": "별표(XLSX, 대형)", "extraction_status": "부분(공통사무 확인, 동 행 미추출)"},
+    {"gov": "광산구", "reg_type": "행정기구설치조례", "name": "전남광주통합특별시 광산구 행정기구 설치 조례", "mst": "2139047", "promulgated": "2026-06-30", "effective": "2026-07-01", "dong_tasks_location": "-", "extraction_status": "메타만", "flag": "통합특별시 전부개정 — 시행규칙 후속개정 감시 필요"},
+    {"gov": "동구", "reg_type": "행정기구설치규칙", "name": "전남광주통합특별시 동구 행정기구 설치 조례 시행규칙", "mst": "2144599", "promulgated": "2026-07-06", "effective": "2026-07-06", "dong_tasks_location": "미확인", "extraction_status": "대기", "flag": "3일 전 공포 — 최신"},
+    {"gov": "서구", "reg_type": "행정기구설치규칙", "name": "전남광주통합특별시 서구 행정기구 설치 조례 시행규칙", "mst": "2131735", "promulgated": "2026-06-16", "effective": "2026-07-01", "dong_tasks_location": "미확인", "extraction_status": "대기"},
+    {"gov": "남구", "reg_type": "행정기구설치규칙", "name": "전남광주통합특별시 남구 행정기구 설치 조례 시행규칙", "mst": "2142025", "promulgated": "2026-06-30", "effective": "2026-07-01", "dong_tasks_location": "미확인", "extraction_status": "대기"},
+    {"gov": "북구", "reg_type": "행정기구설치규칙", "name": "전남광주통합특별시 북구 행정기구 설치 조례 시행규칙", "mst": "2143009", "promulgated": "2026-06-30", "effective": "2026-07-01", "dong_tasks_location": "미확인", "extraction_status": "대기"},
+    {"gov": "여수시", "reg_type": "행정기구설치규칙", "name": "여수시 행정기구 설치 조례 시행규칙", "mst": "2047885", "promulgated": "2025-06-30", "effective": "2025-06-30", "dong_tasks_location": "별표에 읍면동 분장 없음(본청/직속기관/출장소만) — 별도 규정 추적 필요", "extraction_status": "구조확인", "flag": "구조 이질성 실증 사례"},
+    {"gov": "여수시", "reg_type": "위임조례", "name": "여수시 주민등록사무의 읍·면·동 위임 조례", "mst": "1259691", "promulgated": "2016-10-21", "effective": "2016-10-21", "dong_tasks_location": "본문", "extraction_status": "대기", "flag": "제3의 규정유형 발견 — 대상 규정 목록에 '개별 위임조례' 추가 필요"},
+    {"gov": "목포시", "reg_type": "행정기구설치규칙", "name": "목포시 행정기구 설치 조례 시행규칙", "mst": "1956479", "promulgated": "2024-07-15", "effective": "2024-07-15", "dong_tasks_location": "미확인", "extraction_status": "대기"},
+    {"gov": "무안군", "reg_type": "행정기구설치규칙", "name": "무안군 행정기구 설치 조례 시행규칙", "mst": "2106243", "promulgated": "2025-12-30", "effective": "2025-12-30", "dong_tasks_location": "미확인", "extraction_status": "대기"}
+  ],
+  "pending_govs": ["순천시", "나주시", "광양시", "담양군", "곡성군", "구례군", "고흥군", "보성군", "화순군", "장흥군", "강진군", "해남군", "영암군", "함평군", "영광군", "장성군", "완도군", "진도군", "신안군"],
+  "target_reg_types_per_gov": ["행정기구 설치 조례 시행규칙", "사무전결처리 규칙(규정)", "개별 위임 조례(주민등록 등)"]
+}

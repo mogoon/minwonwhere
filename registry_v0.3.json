@@ -1,0 +1,539 @@
+{
+  "schema_version": "0.3",
+  "generated_at": "2026-07-11",
+  "source": "law.go.kr DRF (target=ordin)",
+  "coverage": "전남광주통합특별시 27개 시군구 — 행정기구 설치 조례 시행규칙 전수 + 광산구·여수시 보조규정",
+  "registry": [
+    {
+      "gov": "동구",
+      "type": "city_gu",
+      "reg_type": "행정기구설치규칙",
+      "name": "전남광주통합특별시 동구 행정기구 설치 조례 시행규칙",
+      "mst": "2144599",
+      "promulgated": "2026-07-06",
+      "effective": "2026-07-06",
+      "extraction_status": "대기",
+      "flag": "통합후 개정"
+    },
+    {
+      "gov": "서구",
+      "type": "city_gu",
+      "reg_type": "행정기구설치규칙",
+      "name": "전남광주통합특별시 서구 행정기구 설치 조례 시행규칙",
+      "mst": "2131735",
+      "promulgated": "2026-06-16",
+      "effective": "2026-07-01",
+      "extraction_status": "완료(제48조)",
+      "flag": "통합후 개정"
+    },
+    {
+      "gov": "남구",
+      "type": "city_gu",
+      "reg_type": "행정기구설치규칙",
+      "name": "전남광주통합특별시 남구 행정기구 설치 조례 시행규칙",
+      "mst": "2142025",
+      "promulgated": "2026-06-30",
+      "effective": "2026-07-01",
+      "extraction_status": "완료(제51조)",
+      "flag": "통합후 개정"
+    },
+    {
+      "gov": "북구",
+      "type": "city_gu",
+      "reg_type": "행정기구설치규칙",
+      "name": "전남광주통합특별시 북구 행정기구 설치 조례 시행규칙",
+      "mst": "2143009",
+      "promulgated": "2026-06-30",
+      "effective": "2026-07-01",
+      "extraction_status": "완료(제58조)",
+      "flag": "통합후 개정"
+    },
+    {
+      "gov": "광산구",
+      "type": "city_gu",
+      "reg_type": "행정기구설치규칙",
+      "name": "광주광역시 광산구 행정기구 설치 조례 시행규칙",
+      "mst": "2124277",
+      "promulgated": "2026-04-20",
+      "effective": "2026-04-20",
+      "extraction_status": "완료(제60조)",
+      "dong_tasks_location": "조문(제60조)",
+      "flag": "통합후 개정 예상 — 감시대상 1순위"
+    },
+    {
+      "gov": "광산구",
+      "type": "city_gu",
+      "reg_type": "사무전결규칙",
+      "name": "광주광역시 광산구 사무전결처리 규칙",
+      "mst": "2101915",
+      "promulgated": "2025-12-31",
+      "effective": "2025-12-31",
+      "extraction_status": "부분(공통사무)",
+      "dong_tasks_location": "별표(대형 XLSX)"
+    },
+    {
+      "gov": "목포시",
+      "type": "si",
+      "reg_type": "행정기구설치규칙",
+      "name": "목포시 행정기구 설치 조례 시행규칙",
+      "mst": "1956479",
+      "promulgated": "2024-07-15",
+      "effective": "2024-07-15",
+      "extraction_status": "대기",
+      "flag": "2년 경과 — 개정 임박 가능성"
+    },
+    {
+      "gov": "여수시",
+      "type": "si",
+      "reg_type": "행정기구설치규칙",
+      "name": "여수시 행정기구 설치 조례 시행규칙",
+      "mst": "2047885",
+      "promulgated": "2025-06-30",
+      "effective": "2025-06-30",
+      "extraction_status": "구조확인",
+      "dong_tasks_location": "별표에 읍면동 분장 없음 — 별도 규정 추적",
+      "flag": "구조 이질성"
+    },
+    {
+      "gov": "여수시",
+      "type": "si",
+      "reg_type": "위임조례",
+      "name": "여수시 주민등록사무의 읍·면·동 위임 조례",
+      "mst": "1259691",
+      "promulgated": "2016-10-21",
+      "effective": "2016-10-21",
+      "extraction_status": "대기",
+      "flag": "제3유형 규정"
+    },
+    {
+      "gov": "순천시",
+      "type": "si",
+      "reg_type": "행정기구설치규칙",
+      "name": "순천시 행정기구 설치 조례 시행규칙",
+      "mst": "2139725",
+      "promulgated": "2026-06-30",
+      "effective": "2026-06-30",
+      "extraction_status": "대기",
+      "flag": "통합후 개정"
+    },
+    {
+      "gov": "나주시",
+      "type": "si",
+      "reg_type": "행정기구설치규칙",
+      "name": "나주시 행정기구설치 조례 시행규칙",
+      "mst": "2078747",
+      "promulgated": "2025-10-13",
+      "effective": "2025-10-13",
+      "extraction_status": "대기",
+      "flag": "제명 띄어쓰기 상이(정규화 주의)"
+    },
+    {
+      "gov": "광양시",
+      "type": "si",
+      "reg_type": "행정기구설치규칙",
+      "name": "광양시 행정기구 설치 조례 시행규칙",
+      "mst": "2122597",
+      "promulgated": "2026-04-08",
+      "effective": "2026-04-08",
+      "extraction_status": "대기"
+    },
+    {
+      "gov": "담양군",
+      "type": "gun",
+      "reg_type": "행정기구설치규칙",
+      "name": "담양군 행정기구 설치 조례 시행규칙",
+      "mst": "1967835",
+      "promulgated": "2024-09-20",
+      "effective": "2024-09-20",
+      "extraction_status": "대기",
+      "flag": "2년 경과"
+    },
+    {
+      "gov": "곡성군",
+      "type": "gun",
+      "reg_type": "행정기구설치규칙",
+      "name": "곡성군 행정기구 설치 조례 시행규칙",
+      "mst": "2100709",
+      "promulgated": "2025-12-30",
+      "effective": "2025-12-30",
+      "extraction_status": "완료(제28조·포괄6호)"
+    },
+    {
+      "gov": "구례군",
+      "type": "gun",
+      "reg_type": "행정기구설치규칙",
+      "name": "구례군 행정기구 설치 조례 시행규칙",
+      "mst": "2139141",
+      "promulgated": "2026-06-30",
+      "effective": "2026-06-30",
+      "extraction_status": "대기",
+      "flag": "통합후 개정"
+    },
+    {
+      "gov": "고흥군",
+      "type": "gun",
+      "reg_type": "행정기구설치규칙",
+      "name": "고흥군 행정기구 설치 조례 시행규칙",
+      "mst": "2047985",
+      "promulgated": "2025-06-30",
+      "effective": "2025-06-30",
+      "extraction_status": "대기"
+    },
+    {
+      "gov": "보성군",
+      "type": "gun",
+      "reg_type": "행정기구설치규칙",
+      "name": "보성군 행정기구 설치 조례 시행규칙",
+      "mst": "2133791",
+      "promulgated": "2026-06-25",
+      "effective": "2026-06-25",
+      "extraction_status": "대기",
+      "flag": "통합후 개정"
+    },
+    {
+      "gov": "화순군",
+      "type": "gun",
+      "reg_type": "행정기구설치규칙",
+      "name": "화순군 행정기구 설치조례 시행규칙",
+      "mst": "2105857",
+      "promulgated": "2026-01-05",
+      "effective": "2026-01-05",
+      "extraction_status": "완료(별표7·8)",
+      "flag": "제명 띄어쓰기 상이(정규화 주의)"
+    },
+    {
+      "gov": "장흥군",
+      "type": "gun",
+      "reg_type": "행정기구설치규칙",
+      "name": "장흥군 행정기구 설치 조례 시행규칙",
+      "mst": "2016343",
+      "promulgated": "2025-02-24",
+      "effective": "2025-02-24",
+      "extraction_status": "대기"
+    },
+    {
+      "gov": "강진군",
+      "type": "gun",
+      "reg_type": "행정기구설치규칙",
+      "name": "강진군 행정기구 설치 조례 시행규칙",
+      "mst": "2002985",
+      "promulgated": "2024-12-26",
+      "effective": "2024-12-26",
+      "extraction_status": "대기"
+    },
+    {
+      "gov": "해남군",
+      "type": "gun",
+      "reg_type": "행정기구설치규칙",
+      "name": "해남군 행정기구 설치 조례 시행규칙",
+      "mst": "2092391",
+      "promulgated": "2025-12-15",
+      "effective": "2026-01-01",
+      "extraction_status": "대기"
+    },
+    {
+      "gov": "영암군",
+      "type": "gun",
+      "reg_type": "행정기구설치규칙",
+      "name": "영암군 행정기구 설치 조례 시행규칙",
+      "mst": "2093617",
+      "promulgated": "2025-12-18",
+      "effective": "2026-01-01",
+      "extraction_status": "완료(별표4)"
+    },
+    {
+      "gov": "무안군",
+      "type": "gun",
+      "reg_type": "행정기구설치규칙",
+      "name": "무안군 행정기구 설치 조례 시행규칙",
+      "mst": "2106243",
+      "promulgated": "2025-12-30",
+      "effective": "2025-12-30",
+      "extraction_status": "대기",
+      "flag": "도청소재지"
+    },
+    {
+      "gov": "함평군",
+      "type": "gun",
+      "reg_type": "행정기구설치규칙",
+      "name": "함평군 행정기구 설치 조례 시행규칙",
+      "mst": "2048001",
+      "promulgated": "2025-06-30",
+      "effective": "2025-06-30",
+      "extraction_status": "대기"
+    },
+    {
+      "gov": "영광군",
+      "type": "gun",
+      "reg_type": "행정기구설치규칙",
+      "name": "영광군 행정기구 설치 조례 시행규칙",
+      "mst": "2097981",
+      "promulgated": "2025-12-26",
+      "effective": "2025-12-26",
+      "extraction_status": "대기"
+    },
+    {
+      "gov": "장성군",
+      "type": "gun",
+      "reg_type": "행정기구설치규칙",
+      "name": "장성군 행정기구 설치 조례 시행규칙",
+      "mst": "2068205",
+      "promulgated": "2025-09-19",
+      "effective": "2026-01-01",
+      "extraction_status": "대기"
+    },
+    {
+      "gov": "완도군",
+      "type": "gun",
+      "reg_type": "행정기구설치규칙",
+      "name": "완도군 행정기구 설치 조례 시행규칙",
+      "mst": "2125829",
+      "promulgated": "2026-04-24",
+      "effective": "2026-04-24",
+      "extraction_status": "완료(별표8)"
+    },
+    {
+      "gov": "진도군",
+      "type": "gun",
+      "reg_type": "행정기구설치규칙",
+      "name": "진도군 행정기구 설치 조례 시행규칙",
+      "mst": "2134337",
+      "promulgated": "2026-05-20",
+      "effective": "2026-07-01",
+      "extraction_status": "완료(별표7)",
+      "flag": "통합후 개정"
+    },
+    {
+      "gov": "신안군",
+      "type": "gun",
+      "reg_type": "행정기구설치규칙",
+      "name": "신안군 행정기구 설치 조례 시행규칙",
+      "mst": "2119217",
+      "promulgated": "2026-04-01",
+      "effective": "2026-04-01",
+      "extraction_status": "대기"
+    },
+    {
+      "gov": "동구",
+      "type": "city_gu",
+      "reg_type": "사무전결규칙",
+      "name": "전남광주통합특별시 동구 사무전결처리 규칙",
+      "mst": "2147127",
+      "promulgated": "2026-07-01",
+      "effective": "2026-07-01",
+      "extraction_status": "대기",
+      "flag": "별도규정형 추적 경로(행정기구규칙에 읍면동 사무 부재)"
+    },
+    {
+      "gov": "목포시",
+      "type": "si",
+      "reg_type": "사무전결규칙",
+      "name": "목포시 사무전결 처리 규칙",
+      "mst": "2064517",
+      "promulgated": "2025-08-11",
+      "effective": "2025-08-11",
+      "extraction_status": "대기",
+      "flag": "별도규정형 추적 경로(행정기구규칙에 읍면동 사무 부재)"
+    },
+    {
+      "gov": "여수시",
+      "type": "si",
+      "reg_type": "사무전결규칙",
+      "name": "여수시 사무전결처리 규칙",
+      "mst": "2100703",
+      "promulgated": "2025-12-30",
+      "effective": "2025-12-30",
+      "extraction_status": "대기",
+      "flag": "별도규정형 추적 경로(행정기구규칙에 읍면동 사무 부재)"
+    },
+    {
+      "gov": "순천시",
+      "type": "si",
+      "reg_type": "사무전결규칙",
+      "name": "순천시 사무전결 처리 규칙",
+      "mst": "2115621",
+      "promulgated": "2026-03-16",
+      "effective": "2026-03-16",
+      "extraction_status": "대기",
+      "flag": "별도규정형 추적 경로(행정기구규칙에 읍면동 사무 부재)"
+    },
+    {
+      "gov": "나주시",
+      "type": "si",
+      "reg_type": "사무전결규칙",
+      "name": "나주시 사무전결처리 규칙",
+      "mst": "2119713",
+      "promulgated": "2026-01-23",
+      "effective": "2026-01-23",
+      "extraction_status": "대기",
+      "flag": "별도규정형 추적 경로(행정기구규칙에 읍면동 사무 부재)"
+    },
+    {
+      "gov": "광양시",
+      "type": "si",
+      "reg_type": "사무전결규칙",
+      "name": "광양시 사무전결처리 규칙",
+      "mst": "2105829",
+      "promulgated": "2025-12-31",
+      "effective": "2025-12-31",
+      "extraction_status": "대기",
+      "flag": "별도규정형 추적 경로(행정기구규칙에 읍면동 사무 부재)"
+    },
+    {
+      "gov": "담양군",
+      "type": "gun",
+      "reg_type": "사무전결규칙",
+      "name": "담양군 사무전결 처리 규칙",
+      "mst": "1983195",
+      "promulgated": "2024-11-08",
+      "effective": "2024-11-08",
+      "extraction_status": "대기",
+      "flag": "별도규정형 추적 경로(행정기구규칙에 읍면동 사무 부재)"
+    },
+    {
+      "gov": "구례군",
+      "type": "gun",
+      "reg_type": "사무전결규칙",
+      "name": "구례군 사무 전결처리 규칙",
+      "mst": "2084757",
+      "promulgated": "2025-11-11",
+      "effective": "2025-11-11",
+      "extraction_status": "대기",
+      "flag": "별도규정형 추적 경로(행정기구규칙에 읍면동 사무 부재)"
+    },
+    {
+      "gov": "고흥군",
+      "type": "gun",
+      "reg_type": "사무전결규칙",
+      "name": "고흥군 사무전결 처리 규칙",
+      "mst": "1786551",
+      "promulgated": "2023-02-28",
+      "effective": "2023-02-28",
+      "extraction_status": "대기",
+      "flag": "별도규정형 추적 경로(행정기구규칙에 읍면동 사무 부재)"
+    },
+    {
+      "gov": "보성군",
+      "type": "gun",
+      "reg_type": "사무전결규칙",
+      "name": "보성군 사무전결 처리 규칙",
+      "mst": "2134297",
+      "promulgated": "2026-06-25",
+      "effective": "2026-06-25",
+      "extraction_status": "대기",
+      "flag": "별도규정형 추적 경로(행정기구규칙에 읍면동 사무 부재)"
+    },
+    {
+      "gov": "장흥군",
+      "type": "gun",
+      "reg_type": "사무전결규칙",
+      "name": "장흥군 사무전결 처리 규칙",
+      "mst": "2084815",
+      "promulgated": "2025-11-12",
+      "effective": "2025-11-12",
+      "extraction_status": "대기",
+      "flag": "별도규정형 추적 경로(행정기구규칙에 읍면동 사무 부재)"
+    },
+    {
+      "gov": "강진군",
+      "type": "gun",
+      "reg_type": "사무전결규칙",
+      "name": "강진군 사무전결 처리 규칙",
+      "mst": "2002983",
+      "promulgated": "2024-12-26",
+      "effective": "2024-12-26",
+      "extraction_status": "대기",
+      "flag": "별도규정형 추적 경로(행정기구규칙에 읍면동 사무 부재)"
+    },
+    {
+      "gov": "해남군",
+      "type": "gun",
+      "reg_type": "사무전결규칙",
+      "name": "해남군 사무전결처리 규칙",
+      "mst": "2123715",
+      "promulgated": "2026-04-15",
+      "effective": "2026-04-15",
+      "extraction_status": "대기",
+      "flag": "별도규정형 추적 경로(행정기구규칙에 읍면동 사무 부재)"
+    },
+    {
+      "gov": "무안군",
+      "type": "gun",
+      "reg_type": "사무전결규칙",
+      "name": "무안군 사무전결 처리 규칙",
+      "mst": "2106245",
+      "promulgated": "2025-12-30",
+      "effective": "2025-12-30",
+      "extraction_status": "대기",
+      "flag": "별도규정형 추적 경로(행정기구규칙에 읍면동 사무 부재)"
+    },
+    {
+      "gov": "영광군",
+      "type": "gun",
+      "reg_type": "사무전결규칙",
+      "name": "영광군 사무전결 처리규칙",
+      "mst": "2006339",
+      "promulgated": "2024-12-31",
+      "effective": "2025-01-01",
+      "extraction_status": "대기",
+      "flag": "별도규정형 추적 경로(행정기구규칙에 읍면동 사무 부재)"
+    },
+    {
+      "gov": "장성군",
+      "type": "gun",
+      "reg_type": "사무전결규칙",
+      "name": "장성군 사무전결 처리 규칙",
+      "mst": "2016663",
+      "promulgated": "2025-02-26",
+      "effective": "2025-02-26",
+      "extraction_status": "대기",
+      "flag": "별도규정형 추적 경로(행정기구규칙에 읍면동 사무 부재)"
+    },
+    {
+      "gov": "신안군",
+      "type": "gun",
+      "reg_type": "사무전결규칙",
+      "name": "신안군 사무전결처리 규칙",
+      "mst": "2119219",
+      "promulgated": "2026-04-01",
+      "effective": "2026-04-01",
+      "extraction_status": "대기",
+      "flag": "별도규정형 추적 경로(행정기구규칙에 읍면동 사무 부재)"
+    }
+  ],
+  "stats": {
+    "govs_covered": 27,
+    "regs_total": 46,
+    "post_merger_amended": [
+      "동구",
+      "서구",
+      "남구",
+      "북구",
+      "순천시",
+      "구례군",
+      "보성군",
+      "진도군"
+    ],
+    "pre_merger_stale_risk": "나머지 19개 시군구 — 통합 후속개정 대기 중일 가능성, 주간 공포일 감시 필수",
+    "extraction_done": [
+      "곡성군",
+      "광산구",
+      "남구",
+      "북구",
+      "서구",
+      "영암군",
+      "완도군",
+      "진도군",
+      "화순군"
+    ],
+    "missing_jeongyeol": [
+      "함평군 — 법제처 자치법규 DB에 전결규칙 미등재(내부훈령 가능성), 군청 정보공개 필요"
+    ]
+  },
+  "next_steps": [
+    "crawl.py로 사무전결규칙·위임조례 2종 추가 수집 (지자체당)",
+    "각 규정의 읍면동 분장 위치 판별 (조문형/별표형/별도규정형 3분류)",
+    "별표형은 파일 다운로드 → 포맷별 추출",
+    "사무명 정규화 사전 구축 후 27개 매트릭스 생성"
+  ]
+}

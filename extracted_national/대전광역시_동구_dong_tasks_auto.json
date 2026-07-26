@@ -1,0 +1,368 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "대전광역시",
+ "gov": "동구",
+ "mst": "2043827",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": "대전광역시 동구 행정기구 설치 조례 시행규칙",
+  "promulgated": "20250613",
+  "effective": "20250613"
+ },
+ "extracted_by": "extract_national.py (DRF JSON 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "제39조",
+   "article_title": "사무분장",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "공인 및 문서관리에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 2,
+     "task": "소속 직원의 인사, 복무에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 3,
+     "task": "청사 유지관리, 물품관리, 보안(비밀문서 포함)에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "일상경비 및 세입세출외현금 출납업무",
+     "citizen_facing": 0
+    },
+    {
+     "no": 5,
+     "task": "예산편성, 자금 배정 및 집행에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "통계 및 제조사에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 7,
+     "task": "통ㆍ반 명칭 및 구역 조정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "통ㆍ반장 위촉ㆍ해촉 및 통ㆍ반장회의 운영",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "반상회 운영 및 구정소식지 배부",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "시민상 등 주민상훈추천 및 새마을지도자 자녀장학금 추천에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "주민자치센터 설치ㆍ관리 운영에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "주민자치위원회 운영",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "새마을 및 바르게살기운동협의회 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "자율방범대 운영",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "국민운동단체 관리 및 국경일 국기게양 계도",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "여론 동향보고 및 관리에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 17,
+     "task": "동 특수시책 추진에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "시ㆍ구 체육대회 출전에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "가족관계등록에 관한 사항(출생, 사망신고)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 20,
+     "task": "주민등록에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 21,
+     "task": "취학연령 아동 조사 및 취학사무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "인감신고 및 인감증명 발급에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 23,
+     "task": "FAX민원 발급에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 24,
+     "task": "수가구거주 전기요금 및 가구분할 적용신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 25,
+     "task": "주택임대차계약서 확정일자 부여",
+     "citizen_facing": 1
+    },
+    {
+     "no": 26,
+     "task": "민방위업무(과태료 부과 제외)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 27,
+     "task": "인력동원에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "지방세납세증명 및 세목별 과세증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 29,
+     "task": "지방세고지서 전달 및 체납세금 징수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 30,
+     "task": "세외수입 징수결정 및 감액(동분)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 31,
+     "task": "수입증지 수불관리에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 32,
+     "task": "생활보호 및 영세민구호에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 33,
+     "task": "사회복지 및 의료보호에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 34,
+     "task": "맞춤형복지 운영 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 35,
+     "task": "구인구직신청 및 고용촉진 훈련 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 36,
+     "task": "장애인복지에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 37,
+     "task": "노인복지에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 38,
+     "task": "아동 및 부녀복지에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 39,
+     "task": "중ㆍ고교생 사회봉사활동 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 40,
+     "task": "매ㆍ화장 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 41,
+     "task": "쓰레기 관급봉투 관리 및 대형폐기물 처리 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 42,
+     "task": "농지원부 작성ㆍ등본 발급, 송부에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 43,
+     "task": "가축통계조사",
+     "citizen_facing": 0,
+     "condition": "판암1동, 산내동만 해당"
+    },
+    {
+     "no": 44,
+     "task": "실경작 확인신청 및 발급",
+     "citizen_facing": 1,
+     "condition": "효동, 판암1동, 용운동, 대청동, 산내동만 해당"
+    },
+    {
+     "no": 45,
+     "task": "농지이용 실태조사",
+     "citizen_facing": 1,
+     "condition": "효동, 판암1동, 용운동, 대청동, 산내동만 해당",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 46,
+     "task": "농지취득 자격증명",
+     "citizen_facing": 1,
+     "condition": "효동, 판암1동, 용운동, 대청동, 산내동만 해당"
+    },
+    {
+     "no": 47,
+     "task": "자경증명 발급",
+     "citizen_facing": 1,
+     "condition": "효동, 판암1동, 용운동, 대청동, 산내동만 해당"
+    },
+    {
+     "no": 48,
+     "task": "농ㆍ어업 재해발생 신고",
+     "citizen_facing": 1,
+     "condition": "효동, 판암1동, 용운동, 대청동, 산내동만 해당"
+    },
+    {
+     "no": 49,
+     "task": "농어민자녀 장학금 지원",
+     "citizen_facing": 1,
+     "condition": "효동, 판암1동, 용운동, 대청동, 산내동만 해당",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 50,
+     "task": "농어업 재해조사",
+     "citizen_facing": 1,
+     "condition": "효동, 판암1동, 용운동, 대청동, 산내동만 해당"
+    },
+    {
+     "no": 51,
+     "task": "추곡수매",
+     "citizen_facing": 1,
+     "condition": "효동, 판암1동, 용운동, 대청동, 산내동만 해당",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 52,
+     "task": "산불예방 및 진화",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 53,
+     "task": "자동차 미소유사실확인",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 54,
+     "task": "토지가격확인원 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 55,
+     "task": "재난상황실 운영, 재해이재민 발생보고 및 재해(수해) 실태조사",
+     "citizen_facing": 1
+    },
+    {
+     "no": 56,
+     "task": "제설작업 및 양수기 보관 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 57,
+     "task": "각종 회의ㆍ교육행사 참가",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 58,
+     "task": "도서관 운영에 관한 사항",
+     "citizen_facing": 1,
+     "condition": "자양동, 홍도동만 해당",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 59,
+     "task": "대청장학금 지급신청",
+     "citizen_facing": 1,
+     "condition": "대청동만 해당"
+    },
+    {
+     "no": 60,
+     "task": "각종 위원회ㆍ협의회 운영",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 61,
+     "task": "그 밖에 구청장으로부터 지시된 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "경기도",
+ "gov": "양주시",
+ "mst": "2136111",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": null,
+  "promulgated": "",
+  "effective": ""
+ },
+ "extracted_by": "annex_national.py (별표 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표[[별표 10] 읍면동 사무분장표(제6]",
+   "article_title": "읍면동(HWP 표)",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "읍·면·동정 기획조정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 2,
+     "task": "서무, 복무, 보안",
+     "citizen_facing": 0
+    },
+    {
+     "no": 3,
+     "task": "문서 및 공인관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "예산·회계",
+     "citizen_facing": 0
+    },
+    {
+     "no": 5,
+     "task": "여론 및 동향관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "상훈관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "행정구역관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "선거관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "각종 지역행사 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "읍·면·동(장) 소유 행정재산 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "리·통행정의 지도·감독(리·통·반장 관리 등)",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "각종 홍보물 배부",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "주민자치센터 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "지역사회단체 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "지역체육대회 활성화 및 체육시설물 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "바우처사업에 관한 업무(문화, 여행, 체육 등)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 17,
+     "task": "죽거나 병든가축 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 18,
+     "task": "산불예방·진화 및 산불예방 감시원 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "민방위 자원관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "인력동원 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "소규모 주민숙원사업 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "공공근로자 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "자연정화에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 24,
+     "task": "생태계교란 야생식물퇴치사업",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "노상방치차량 조사",
+     "citizen_facing": 0
+    },
+    {
+     "no": 26,
+     "task": "건축물 말소 확인",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "양주시 사무위임 조례에서 위임된 옥외광고물 등 표시 신고 허가 및 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 28,
+     "task": "재해대책 추진 등",
+     "citizen_facing": 1
+    },
+    {
+     "no": 29,
+     "task": "양수기 보관관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 30,
+     "task": "작물재배 및 수확량 조사(사료작물 포함)",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 31,
+     "task": "양정업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 32,
+     "task": "농업재해조사",
+     "citizen_facing": 1
+    },
+    {
+     "no": 33,
+     "task": "농기계 수량조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 34,
+     "task": "쓰레기 수거 및 불법투기 방지지도",
+     "citizen_facing": 1
+    },
+    {
+     "no": 35,
+     "task": "재활용품 분리수거 지도",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 36,
+     "task": "쓰레기종량제 계도",
+     "citizen_facing": 1
+    },
+    {
+     "no": 37,
+     "task": "매·개장 신고 및 화장 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 38,
+     "task": "공설 묘지 사용신고 및 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 39,
+     "task": "세외수입 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 40,
+     "task": "주민등록 및 인감에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 41,
+     "task": "제증명, 팩스민원(지방세 포함)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 42,
+     "task": "취학아동 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 43,
+     "task": "보건복지 일반 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 44,
+     "task": "노인·여성·아동복지에 관한 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 45,
+     "task": "보훈 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 46,
+     "task": "장애인에 관한 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 47,
+     "task": "경로당 등록 및 지원․관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 48,
+     "task": "한부모 가정관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 49,
+     "task": "초·중·고 교육비 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 50,
+     "task": "이웃돕기 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 51,
+     "task": "국민기초생활보장 수급자 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 52,
+     "task": "차상위 계층 신청, 관리 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 53,
+     "task": "기초연금 신청 및 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 54,
+     "task": "사회복지시설 입소(추천)",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 55,
+     "task": "영유아 보육료 신청, 접수, 변경",
+     "citizen_facing": 1
+    },
+    {
+     "no": 56,
+     "task": "지역자율형 사회서비스(보건복지부)",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 57,
+     "task": "맞춤형복지 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 1,
+     "task": "농지 불법전용 지도단속",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 2,
+     "task": "불법사항 적발보고 및 사후관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "가족관계등록부 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 4,
+     "task": "범죄자 및 파산자에 대한 대장관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 1,
+     "task": "출생 및 사망신고 접수",
+     "citizen_facing": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2670 @@
+[
+ {
+  "sido": "강원특별자치도",
+  "gov": "고성군",
+  "files": [
+   {
+    "title": "[별표 1] 본청 업부분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 농업기술센터 업무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 보건소 업무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 상하수도사업소 업무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 5] 읍ㆍ면 업무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "강원특별자치도",
+  "gov": "양구군",
+  "files": [
+   {
+    "title": "[별표 1]",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 2]",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 3]",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4]",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 5]읍면장의 직급",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 6]",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 7]읍면 민방위업무 분사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "강원특별자치도",
+  "gov": "양양군",
+  "files": [
+   {
+    "title": "(별표 1) 군 본청 사무분장표",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 2) 보건소 사무분장표",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 3) 농업기술센터 사무분장표",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 4) 상하수도사업소 사무분장표",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 5) 육아지원센터 사무분장표",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 6) 읍면 사무분장표",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "강원특별자치도",
+  "gov": "원주시",
+  "files": [
+   {
+    "title": "[별표 1] 시정홍보실장의 분장사무(제3조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 감사관의 분장사무(제4조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2의2] 민원담당관의 분장사무(제4조의2 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 경제국 소관 부서의 분장 사무(제6조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3의2] 안전교통국 소관 부서의 분장 사무(제6조의2 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 문화교육국 소관 부서의 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 5] 복지국 소관 부서의 분장 사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 6] 환경국 소관 부서의 분장 사무(제12조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 7] 도시국 소관 부서의 분장 사무(제14조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 8] 행정국 소관 부서의 분장 사무(제16조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 8의2] 재정국 소관 부서의 분장사무(제16조의2 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 9] 보건소 소관 부서의 분장 사무(제19조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 10] 지소의 명칭 위치 및 관할 구역(농업기술센터소관)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 11] 농업기술센터 소관 부서의 분장 사무(제22조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 12] 상하수도사업소 소관 부서의 분장 사무(제25조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 13] 평생교육원 소관 부서의 분장 사무(제28조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 14] 그 밖에 사업소의 분장 사무(제34조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 15] 단구동 소관 부서의 분장사무(제35조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 16]읍면동장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 17] 읍면동의 분장사무(제36조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "강원특별자치도",
+  "gov": "정선군",
+  "files": [
+   {
+    "title": "(별표 1) 본청 업무분장표 (제6조 관련)",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 직속기관 업무분장표 (제8조, 제10조 관련)",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 사업소 업무 분장표 (제12조, 제14조 관련)",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 읍면 업무 분장표 (제16조 관련)",
+    "fmt": "xlsx",
+    "sheets_emd": [
+     "별표 4(읍면)"
+    ]
+   }
+  ],
+  "n_tasks": 30,
+  "status": "추출"
+ },
+ {
+  "sido": "강원특별자치도",
+  "gov": "철원군",
+  "files": [
+   {
+    "title": "별표 1",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "별표 2",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "별표 3",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "별표 4",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "별표 5",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "별표 6",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "별표 7",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "강원특별자치도",
+  "gov": "홍천군",
+  "files": [
+   {
+    "title": "[별표 1] 행정복지국 소속 과장의 직급 (제3조제1항 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 경제진흥국 소속 과장의 직급 (제3조제2항 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 건설안전국 소속 과장의 직급 (제3조제3항 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 4) 본청 실 과 추진단 분장 사무",
+    "fmt": "xls",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 5] 홍천군의회 사무과 분장사무 (제7조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 6] 보건소 분장사무(제10조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 7] 농업기술센터 분장사무(제13조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 8] 지소의 명칭,위치, 관할구역,분장사무 (제14조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 9] 상하수도사업소 분장사무(제16조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 10] 팔봉산관광지관리사무소 분장사무(제18조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 11] 읍면장의 직급 (제19조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 12] 읍면 분장사무 (제20조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "강원특별자치도",
+  "gov": "화천군",
+  "files": [
+   {
+    "title": "(별표 1) 본청 실과별 사무분장표",
+    "fmt": "xls",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 2) 보건의료원 사무분장표",
+    "fmt": "xls",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 3) 농업기술센터 사무분장표",
+    "fmt": "xls",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 4) 상하수도사업소 사무분장표",
+    "fmt": "xls",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 5) 읍면 사무분장표",
+    "fmt": "xls",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "경기도",
+  "gov": "광주시",
+  "files": [
+   {
+    "title": "[별표 1] 본청 사무분장표(제10조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 보건소 사무분장표(제12조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 농업기술센터 사무분장(제14조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 사업소 사무분장표(제16조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 5] 읍·면 사무분장표(제19조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 6] 오포1동 사무분장표(제19조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 7] 동 사무분장표(제19조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 8] 광주시 직렬별 및 정원관리기관별 지방공무원 정원현황(제20조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 4,
+  "status": "추출"
+ },
+ {
+  "sido": "경기도",
+  "gov": "군포시",
+  "files": [
+   {
+    "title": "(별표 1) 시 본청의 국장과 실장 과장의 직급(제3조제1항 관련)",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 2) 직속기관의 장의 직급 및 과장 지소장의 직급(제3조제3항 관련)",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 3) 사업소의 소장과 과장의 직급(제3조제4항 관련)",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 4) 동장의 직급(제3조제5항 관련)",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 5) 정원관리기관별 직급별 직렬별 정원표(제4조 관련)",
+    "fmt": "xlsx",
+    "sheets_emd": [
+     "별표5(동)"
+    ]
+   },
+   {
+    "title": "(별표 6) 분장 사무표(시본청)(제6조제1항 관련)",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 7) 분장 사무표(보건소)(제6항제1항 관련)",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 8) 분장 사무표(수도녹지사업소)(제6조제1항 관련)",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 9) 분장 사무표(군포1동)(제6조제1항 관련)",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "경기도",
+  "gov": "남양주시",
+  "files": [
+   {
+    "title": "[별표 1] 시 본청의 실국장 등의 직급",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 2] 직속기관의 장 등의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 사업소의 장 등의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 읍면동장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 5] 읍동의 하부행정기구 및 과장 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 6] 읍 출장소장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 7] 시 본청의 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 8] 직속기관의 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 9] 사업소의 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 10] 하부행정기관의 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "경기도",
+  "gov": "부천시",
+  "files": [
+   {
+    "title": "(별표 1) 시 본청의 세부 분장사무 (제76조 관련)",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 2) 시 직속기관의 세부 분장사무 (제78조 관련)",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 3) 구청의 세부 분장사무 (제82조 관련)",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 4) 동장의 직급(제83조제1항 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 5) 동의 세부 분장사무(제84조 관련)",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "경기도",
+  "gov": "시흥시",
+  "files": [
+   {
+    "title": "별표 1 본청의 보좌기관 및 보조기관의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "별표 2 직속기관의 장 및 소속 보조기관의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "별표 3 사업소의 장 및 소속 보조기관의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "별표 4 하부행정기관의 장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "별표 5 대야동 소속 보조기관(과장)의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "별표 6 기관별 직급 직렬별 정원표",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "별표 7 시 본청의 세부 분장 사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "별표 8 직속기관의 세부 분장 사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "별표 9 사업소의 세부 분장 사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "별표 10 하부행정기관(대야동)의 분장 사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "경기도",
+  "gov": "양주시",
+  "files": [
+   {
+    "title": "[별표 1] 본청 실국장과 담당관 과장의 직급(제3조제1항 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 직속기관장의 직급과 과장의 직급(제3조제2항 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 사업소장의 직급과 과장의 직급(제3조제4항 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 하부행정기관(읍 면 동)장의 직급(제3조제5항 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 5] 정원관리기관별 직급 직렬별 정원 현황(제4조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 6] 삭제",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 7] 본청 사무분장표(제6조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 8] 직속기관 사무분장표(제6조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 9] 사업소 사무분장표(제6조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 10] 읍면동 사무분장표(제6조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 11] 삭제",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 62,
+  "status": "추출"
+ },
+ {
+  "sido": "경기도",
+  "gov": "연천군",
+  "files": [
+   {
+    "title": "[별표 1] 본청의 국장과 담당관·과장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 직속기관의 장 및 과장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 사업소의 장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 읍·면장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 5] 연천군 소속 지방공무원의 직종별·직급별·직렬별 정원표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 5-1] 삭제",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 6] 본청 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 7] 직속기관 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 8] 사업소 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 9] 읍·면 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "경기도",
+  "gov": "용인시",
+  "files": [
+   {
+    "title": "[별표 1] 시 본청의 실ㆍ국장과 담당관ㆍ과장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 의회사무국의 국장ㆍ담당관ㆍ전문위원의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3]직속기관의 장의 직급 및 과장의 직급(제3조제4항 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 사업소의 장의 직급 및 과ㆍ관ㆍ소장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 5] 구청장의 직급 및 담당관ㆍ과장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 6] 읍ㆍ면ㆍ동장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 7] 용인시 지방공무원 정원표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 8) 삭제",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 8의2] 삭제",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 9] 시 본청 부서별 세부분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 10] 농업기술센터의 세부분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 11] 보건소의 세부분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 12] 사업소의 세부분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 13] 구의 세부분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 14) 읍·면·동의 세부분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 4,
+  "status": "추출"
+ },
+ {
+  "sido": "경기도",
+  "gov": "의정부시",
+  "files": [
+   {
+    "title": "[별표 1] 시 본청의 국단장과 담당관 과장의 직급",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "삭   제 <2024. 6. 30.>",
+    "fmt": "?",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 직속기관의 장의 직급 및 과장의 직급",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 4] 사업소의 장의 직급 및 과장의 직급",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 5] 동장의 직급",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 6] 권역동 하부행정기구 과장의 직급",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 7] 의정부시 지방공무원 정원관리 기관별 직급 직렬별 정원표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "삭 제 <2021. 6. 21. >",
+    "fmt": "?",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 9] 본청 부서별 세부 사무분장",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 10] 직속기관의 세부 사무분장",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 11] 사업소의 세부 사무분장",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 12] 동장의 세부 사무분장",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 13] 권역동 동장의 세부 사무분장",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "경기도",
+  "gov": "포천시",
+  "files": [
+   {
+    "title": "[별표 1] 본청 국장과 담당관, 과장의 직급",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 2] 직속기관장의 직급 및 과장의 직급(제3조제3항 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 하부행정기관(읍면동)장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 정원관리 기관별 직급직렬별 정원표",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 5] 본청 직급직렬별 지방공무원 정원표",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 6] 의회사무기구 직급직렬별 지방공무원 정원표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 7] 직속기관 직급직렬별 지방공무원 정원표",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 8] 읍면동 직급직렬별 지방공무원 정원표",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 9] 본청의 담당관 및 과별 분장사무표",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 10] 직속기관의 분장사무표",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 11] 읍면동의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 12] 삭제",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 13]삭제",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 14]삭제",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "경상남도",
+  "gov": "거창군",
+  "files": [
+   {
+    "title": "별표 1 읍장면장직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "별표2(본청담당관과직속기관사업소읍면 분장사무).hwp",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "별표 3(정원관리기관별 직급·직렬별 정원)",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "별표4(도민체전기획단 분장사무).hwp",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "별표5(한시기구 직급직렬별정원).hwp",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "경상남도",
+  "gov": "김해시",
+  "files": [
+   {
+    "title": "[별표 1] 본청의 실·국장 및 과장·단장·관장의 직급(제3조제1항 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 직속기관의 소장 및 과장의 직급(제3조제3항 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 사업소의 소장 및 과장·소장의 직급(제3조제5항 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 출장소의 소장 및 과장의 직급(제3조제6항 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 5] 읍·면·동장의 직급(제3조제7항 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 6)부터 (별표 9)까지",
+    "fmt": "xlsx",
+    "sheets_emd": [
+     "(별표 9)출장소"
+    ]
+   },
+   {
+    "title": "(별표 10) 읍면동 사무분장(제4조제5항 관련)",
+    "fmt": "xlsx",
+    "sheets_emd": [
+     "(별표10)읍면동"
+    ]
+   },
+   {
+    "title": "(별표 11) 김해시 직급별·직렬별 지방공무원 정원표(제5조관련)",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "경상남도",
+  "gov": "남해군",
+  "files": [
+   {
+    "title": "[별표 1] 본청 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 보건소 사무분장표",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 농업기술센터 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 읍면 사무분장표",
+    "fmt": "xls",
+    "sheets_emd": [
+     "읍면"
+    ]
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "경상남도",
+  "gov": "밀양시",
+  "files": [
+   {
+    "title": "[별표 1] 읍장ㆍ면장ㆍ동장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 읍ㆍ면ㆍ동 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "경상남도",
+  "gov": "양산시",
+  "files": [
+   {
+    "title": "[별표 1]읍·면·동장의 직급(제32조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2]읍의 과별 분장사무(제34조제1항 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3]면의 분장사무(제34조제2항 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4]동의 분장사무(제34조제3항 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "경상남도",
+  "gov": "창녕군",
+  "files": [
+   {
+    "title": "(별표) 본청, 직속기관, 읍면의 사무분장 및 읍장 면장의 직급",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "대구광역시",
+  "gov": "남구",
+  "files": [
+   {
+    "title": "[별표 1] 사무분장표",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 2] 보건소 사무분장표",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 3] 관장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 동장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "대구광역시",
+  "gov": "달서구",
+  "files": [
+   {
+    "title": "[별표 1] 구 본청 과장의 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 보건소장의 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 동장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 동장의 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "대구광역시",
+  "gov": "달성군",
+  "files": [
+   {
+    "title": "[별표 1] 본청사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 보건소사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 농업기술센터사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 5] 읍면장등의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 6] 읍면사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "대구광역시",
+  "gov": "동구",
+  "files": [
+   {
+    "title": "[별표 1] 구본청 분장사무표(제3조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 보건소 분장사무표(제13조제3항 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 동장의 직급(제14조제1항 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 동 분장사무표(제14조제2항 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "대구광역시",
+  "gov": "북구",
+  "files": [
+   {
+    "title": "(별표 1) 구 본청 실과의 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "별표2 보건소의 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 동장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 4) 동의 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": [
+     "동"
+    ]
+   }
+  ],
+  "n_tasks": 45,
+  "status": "추출"
+ },
+ {
+  "sido": "대구광역시",
+  "gov": "서구",
+  "files": [
+   {
+    "title": "[별표 1] 구 본청 실ㆍ과의 사무분장표",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 2] 보건소의 사무분장표(제10조의2 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 문화회관의 사무분장표(제11조의2 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 동의 사무분장표",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 5] 동장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "대구광역시",
+  "gov": "수성구",
+  "files": [
+   {
+    "title": "[별표 1] 구본청 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 보건소 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 동 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "대구광역시",
+  "gov": "중구",
+  "files": [
+   {
+    "title": "별표 1(구본청 분장사무)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "별표 2(보건소 분장사무)",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "별표 3(동 분장사무)",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "별표 4(동장의 직급)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "대전광역시",
+  "gov": "대덕구",
+  "files": [
+   {
+    "title": "[별표 1] 구 본청 실장·과장의 분장사무(제12조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 보건소장의 분장사무(제14조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 시설관리사업소장의 분장사무(제16조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 동장의 직급(제17조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 5] 동장의 분장사무(제18조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "부산광역시",
+  "gov": "강서구",
+  "files": [
+   {
+    "title": "[별표 1] 구본청의 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 보건소의 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 보건지소의 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 사업소의 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 5] 동의 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 6] 동장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "부산광역시",
+  "gov": "북구",
+  "files": [
+   {
+    "title": "[별표 1] 구본청의 사무분장표",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 2] 보건소의 사무분장표",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 3] 동의 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 동장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "서울특별시",
+  "gov": "강서구",
+  "files": [
+   {
+    "title": "[별표 1-1] 구본청 사무분장표",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 1-2]보건소 사무분장표",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 1-3] 동 사무분장표",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "인천광역시",
+  "gov": "강화군",
+  "files": [
+   {
+    "title": "[별표 1] 본청(과, 담당관) 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 직속기관 사무분장",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 사업소 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 읍장면장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 5] 읍면 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "인천광역시",
+  "gov": "계양구",
+  "files": [
+   {
+    "title": "[별표 1] 구 본청 실·단·과 사무분장(제10조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 보건소 사무분장표(제13조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 동 사무분장표(제16조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "인천광역시",
+  "gov": "미추홀구",
+  "files": [
+   {
+    "title": "[별표 1] 구 본청 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 직속기관 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표3] 동 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "인천광역시",
+  "gov": "부평구",
+  "files": [
+   {
+    "title": "[별표 1] 구 본청 사무분장표",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 보건소 사무분장표",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 5] 동장의 직명 및 직렬",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 6] 동 사무분장표",
+    "fmt": "xlsx",
+    "sheets_emd": [
+     "동 "
+    ]
+   }
+  ],
+  "n_tasks": 21,
+  "status": "추출"
+ },
+ {
+  "sido": "인천광역시",
+  "gov": "서해구",
+  "files": [
+   {
+    "title": "(별표 1) 구본청 사무분장표(제7조 관련)(개정 2026.6.29.)",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 2) 보건소 사무분장표(제9조관련)(개정 2026.6.29.)",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 4)동 사무분장표(제13조 관련)(개정 2026.6.29.)",
+    "fmt": "xlsx",
+    "sheets_emd": [
+     "동"
+    ]
+   }
+  ],
+  "n_tasks": 23,
+  "status": "추출"
+ },
+ {
+  "sido": "인천광역시",
+  "gov": "연수구",
+  "files": [
+   {
+    "title": "[별표 1] 구 본청 부서 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 직속기관(보건소) 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 사업소(연수구립도서관) 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 동장 직렬 및 직명",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 5] 하부기관(동 행정복지센터) 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "인천광역시",
+  "gov": "영종구",
+  "files": [
+   {
+    "title": "(별표 1) 구 본청 실과 사무분장표(제10조 관련)",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 보건소 사무분장표",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 3) 동 사무분장표(제15조 관련)",
+    "fmt": "xlsx",
+    "sheets_emd": [
+     "동"
+    ]
+   }
+  ],
+  "n_tasks": 22,
+  "status": "추출"
+ },
+ {
+  "sido": "인천광역시",
+  "gov": "제물포구",
+  "files": [
+   {
+    "title": "[별표 1] 구 본청 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 보건소 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 동 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "인천광역시",
+  "gov": "제물포구",
+  "files": [
+   {
+    "title": "[별표 1] 구 본청 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 보건소 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 동 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "전남광주통합특별시",
+  "gov": "영암군",
+  "files": [
+   {
+    "title": "[별표 1] 본청 국·실·과·단별 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 직속기관 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 사업소 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 읍·면 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 5] 읍·면장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 6] 농업인상담소장의 배치장소 및 담당구역",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 23,
+  "status": "추출"
+ },
+ {
+  "sido": "전남광주통합특별시",
+  "gov": "완도군",
+  "files": [
+   {
+    "title": "[별표1] 실장,담당관,과장,추진단장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표2] 실장,담당관,과장의 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "기술담당관의 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표4] 보건의료원 과장의 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표5] 사업소장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표6] 사업소장의 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 7] 읍면장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표8] 읍면장의 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표9] 읍면 출장소장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표10] 읍면 출장소장의 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 132,
+  "status": "추출"
+ },
+ {
+  "sido": "전남광주통합특별시",
+  "gov": "진도군",
+  "files": [
+   {
+    "title": "(별표 1) 본청, 직속기관 등 부서장 직급",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 2) 읍면장 직급",
+    "fmt": "xlsx",
+    "sheets_emd": [
+     "별표_2읍면장직급"
+    ]
+   },
+   {
+    "title": "(별표 3) 본청 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 4) 보건소 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 5) 농업기술센터 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 5의 2) 농업기술센터 농업인상담소의 명칭ㆍ위치 및 관할구역",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 6) 사업소 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 7) 읍면 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": [
+     "읍면_별표7"
+    ]
+   }
+  ],
+  "n_tasks": 35,
+  "status": "추출"
+ },
+ {
+  "sido": "전남광주통합특별시",
+  "gov": "화순군",
+  "files": [
+   {
+    "title": "(별표 1) 본청, 직속기관 등 부서장의 직급",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 2) 읍면장 직급",
+    "fmt": "xlsx",
+    "sheets_emd": [
+     "별표_2읍면장직급"
+    ]
+   },
+   {
+    "title": "(별표 3) 실·담당관·과 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 4)보건소의 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 5) 농업기술센터의 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 6]사업소의 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 7) 화순읍 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 8) 면의 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 9] 농업인 상담소 위치 및 관할 구역",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "전북특별자치도",
+  "gov": "고창군",
+  "files": [
+   {
+    "title": "별표 1 본청ㆍ직속기관ㆍ사업소 및 읍ㆍ면장 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 실장ㆍ정책관ㆍ과장 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 읍ㆍ면장 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "전북특별자치도",
+  "gov": "김제시",
+  "files": [
+   {
+    "title": "[별표 1] 본청 국장과 실과장의 직렬 및 직급",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 2] 직속기관의 장과 과장의 직렬 및 직급",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 3] 사업소장의 직렬 및 직급",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 4] 읍면동장의 직렬 및 직급",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 5] 본청 및 직속기관의 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 6] 사업소의 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 7] 읍면동의 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "전북특별자치도",
+  "gov": "무주군",
+  "files": [
+   {
+    "title": "(별표 1) 본청 분장사무표",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 2) 직속기관 분장사무표",
+    "fmt": "xlsx",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 읍면 분장사무표",
+    "fmt": "xlsx",
+    "sheets_emd": [
+     "읍면 분장사무표"
+    ]
+   },
+   {
+    "title": "[별표 4] 실과장의 직급",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 5] 읍면장의 직급",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   }
+  ],
+  "n_tasks": 38,
+  "status": "추출"
+ },
+ {
+  "sido": "전북특별자치도",
+  "gov": "완주군",
+  "files": [
+   {
+    "title": "[별표 1] 군 본청 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 보건소 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 농업기술센터 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 사업소 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 5] 읍면 사무분장표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 6] 실과장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 7] 상담소 관할구역",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 8] 읍면장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "전북특별자치도",
+  "gov": "익산시",
+  "files": [
+   {
+    "title": "[별표 1] 사무분장사항(본청)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 사무분장사항(직속기관)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 사무분장사항(사업소)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 사무분장사항(읍면동)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 5] 사무분장사항(합의제행정기관)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 6] 사업소 출장소의 단(소)장의 직급(제19조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 7] 읍면동장의 직급(제20조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "전북특별자치도",
+  "gov": "전주시",
+  "files": [
+   {
+    "title": "별표1~5  사무분장표(본청, 직속기관, 사업소, 구청, 동)",
+    "fmt": "xls",
+    "sheets_emd": [
+     "별표5 동"
+    ]
+   },
+   {
+    "title": "[별표 6] 시 본청의 실국장과 담당관과장의 직급(제4조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 7] 직속기관의 장의 직급 및 과장의 직급(제4조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 8] 사업소의 장의 직급 및 과관소장의 직급(제4조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 9] 구청장의 직급 및 과장의 직급(제4조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 10] 동장의 직급(제4조 관련)",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 165,
+  "status": "추출"
+ },
+ {
+  "sido": "제주특별자치도",
+  "gov": "제주도",
+  "files": [
+   {
+    "title": "[별표 1] 농업기술센터 위치 및 관할 구역",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 119특수대응단, 119센터 등의 명칭.위치.관할구역",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 3] 119센터장, 119구조대장 및 119지역대장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 보건소 위치 및 관할구역",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 5] 보건지소ㆍ건강생활지원센터ㆍ진료소의 명칭ㆍ위치ㆍ관할구역",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 6] 읍ㆍ면ㆍ동장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 7] 과ㆍ담당관 등의 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 8] 직속기관별 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 9] 사업소별 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 10] 합의제행정기관 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 11] 하부행정기관 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "(별표 12) 공무원 정원표",
+    "fmt": "xls",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 13] 한시기구별 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "(별표 14) 한시정원표",
+    "fmt": "xls",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "충청남도",
+  "gov": "공주시",
+  "files": [
+   {
+    "title": "[별표 1] 본청 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 직속기관 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 읍면동 분장사무",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 읍장면장동장의 직급",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 5] 부읍장부면장의 직급",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 6] 공주시 지방공무원 직렬별 정원표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 7] 지방일반임기제공무원 정원표",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   },
+   {
+    "title": "[별표 8] 개방형직위 지방일반임기제공무원 정원표",
+    "fmt": "xlsx",
+    "sheets_emd": [],
+    "err": "\"There is no item named '[Content_Types].xml' in the archive\""
+   }
+  ],
+  "n_tasks": 3,
+  "status": "추출"
+ },
+ {
+  "sido": "충청북도",
+  "gov": "영동군",
+  "files": [
+   {
+    "title": "(별표 1)본청 과별 분장사무(미래기획실)",
+    "fmt": "xls",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 2)본청 과별 분장사무(행정관광복지국)",
+    "fmt": "xls",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 3)본청 과별 분장사무(농산업건설국)",
+    "fmt": "xls",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 4)직속기관별 분장사무",
+    "fmt": "xls",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 5)사업소별 분장사무",
+    "fmt": "xls",
+    "sheets_emd": []
+   },
+   {
+    "title": "(별표 6)읍면장의 직급",
+    "fmt": "xls",
+    "sheets_emd": [
+     "별표6.읍면장의직급"
+    ]
+   },
+   {
+    "title": "(별표 7)부읍면장의 직급",
+    "fmt": "xls",
+    "sheets_emd": [
+     "별표7.부읍면장의직급"
+    ]
+   },
+   {
+    "title": "(별표 8)읍면 분장사무",
+    "fmt": "xls",
+    "sheets_emd": [
+     "별표8.읍면 분장사무"
+    ]
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "충청북도",
+  "gov": "옥천군",
+  "files": [
+   {
+    "title": "[별표 1] 담당관 과장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 2] 성장정책과의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 3] 행복교육과의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 4] 경제과의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 5] 문화관광과의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 6] 행정과의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 7] 복지정책과의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 8] 주민복지과의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 9] 세정과의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 10] 회계과의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 11] 종합민원과의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 12] 안전건설과의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 13] 허가과의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 14] 환경과의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 15] 산림과의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 16] 도시교통과의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 17] 기획예산담당관의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 18] 직속기관 소장 등의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 19] 보건행정과의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 20] 건강관리과의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 21] 농업정책과의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 22] 기술지원과의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 23] 농촌활력과의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 24] 사업소 소장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 25] 상하수도사업소의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 26] 체육사업소의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 27] 읍면장의 직급",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 28] 옥천읍의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   },
+   {
+    "title": "[별표 29] 면의 분장사무표",
+    "fmt": "hwp5",
+    "sheets_emd": []
+   }
+  ],
+  "n_tasks": 138,
+  "status": "추출"
+ },
+ {
+  "sido": "충청북도",
+  "gov": "제천시",
+  "files": [
+   {
+    "title": "(별표 1~10) 본청 과별 분장사무, 직속기관 과별 분장사무, 사업소장의 직급, 사업소, 읍면동장의 직급",
+    "fmt": "xlsx",
+    "sheets_emd": [
+     "별표10.읍면동장의직급"
+    ]
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ },
+ {
+  "sido": "충청북도",
+  "gov": "증평군",
+  "files": [
+   {
+    "title": "별표 1 디지털홍보담당관 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": [
+     "별표 7. 읍ㆍ면"
+    ]
+   },
+   {
+    "title": "별표 2 미래기획실 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": [
+     "별표 7. 읍ㆍ면"
+    ]
+   },
+   {
+    "title": "별표 3 행정복지국 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": [
+     "별표 7. 읍ㆍ면"
+    ]
+   },
+   {
+    "title": "별표 4 경제개발국 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": [
+     "별표 7. 읍ㆍ면"
+    ]
+   },
+   {
+    "title": "별표 5 직속기관 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": [
+     "별표 7. 읍ㆍ면"
+    ]
+   },
+   {
+    "title": "별표 6 사업소 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": [
+     "별표 7. 읍ㆍ면"
+    ]
+   },
+   {
+    "title": "별표 7 읍면 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": [
+     "별표 7. 읍ㆍ면"
+    ]
+   },
+   {
+    "title": "별표 8 부읍장 부면장 분장사무",
+    "fmt": "xlsx",
+    "sheets_emd": [
+     "별표 7. 읍ㆍ면"
+    ]
+   }
+  ],
+  "n_tasks": 0,
+  "status": "미추출"
+ }
+]

@@ -1,0 +1,168 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "경상북도",
+ "gov": "경산시",
+ "mst": "2136599",
+ "extracted_by": "rescan_national.py (심층 재스캔 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표",
+   "article_title": "읍면동",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "복무",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "공인관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 3,
+     "task": "소속직원의 배치 및 담당사무 지정",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "업무대행공무원 지정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "문서의 보관, 폐기",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 6,
+     "task": "이ㆍ통장 임면 및 위촉",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "이ㆍ통장 회의",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "각종 일지(종합일지 제외)",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "각종 대장처리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "비품관리 및 소모품 출납",
+     "citizen_facing": 0
+    },
+    {
+     "no": 11,
+     "task": "공사 관련 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "선거관련 제사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "민원서류 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 14,
+     "task": "취학아동명부 통보",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "주민등록",
+     "citizen_facing": 1
+    },
+    {
+     "no": 16,
+     "task": "인감업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 17,
+     "task": "가족관계등록 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 18,
+     "task": "민방위",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "지방세",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "세외수입의 징수결의, 감액결정 및 결손처분",
+     "citizen_facing": 1
+    },
+    {
+     "no": 21,
+     "task": "국민기초생활보장제도 관련사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "행여자 관리(사망 또는 치료)",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "매·개장 신고처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 24,
+     "task": "쓰레기 규격봉투 수불부",
+     "citizen_facing": 1
+    },
+    {
+     "no": 25,
+     "task": "이륜차 사용(폐지)신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 26,
+     "task": "농지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "가축 자가사육확인원 발급",
+     "citizen_facing": 1
+    }
+   ],
+   "scope_cond": [
+    "unit_list",
+    "[\"읍면동\"]"
+   ]
+  }
+ ]
+}

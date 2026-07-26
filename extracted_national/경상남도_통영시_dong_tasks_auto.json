@@ -1,0 +1,444 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "경상남도",
+ "gov": "통영시",
+ "mst": "2067031",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": null,
+  "promulgated": "",
+  "effective": ""
+ },
+ "extracted_by": "annex_national.py (별표 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표[별표 5. 읍면동 전결처리사항]",
+   "article_title": "동",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "동 행정전반에 관한 기획 조정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 2,
+     "task": "각종 지시사항 시행",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "회계 및 예산관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "소속 공무원 인사관리 및 복무관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 5,
+     "task": "당직 및 비상근무",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "소속 직원 사무분장 조정",
+     "citizen_facing": 0
+    },
+    {
+     "no": 7,
+     "task": "통반 명칭 및 구역조정 건의",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "통장 자녀 장학금 지급대상자 추천",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "통장·반장의 임면에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "반상회 및 통장 회의 운영",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "선거 및 주민투표",
+     "citizen_facing": 1
+    },
+    {
+     "no": 12,
+     "task": "문서관리 및 보안,공인관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 13,
+     "task": "감사의 수감과 처분사항의 처리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "각종 행정장비(차량,선박 등) 및 청사관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 15,
+     "task": "단체 및 자생조직 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "민방위대 편성,동원,운영 및 교육훈련",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "인력동원 자원관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "방위협의회 운영",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "민방위 시설 및 장비관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "통 민방위대장 지휘감독",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "주민신고망 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 22,
+     "task": "특수시책 추진",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "여론 및 동향보고",
+     "citizen_facing": 0
+    },
+    {
+     "no": 24,
+     "task": "주민자치위원회 운영",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "상훈대상 추천",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "주민등록관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 27,
+     "task": "지방세 징수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 28,
+     "task": "지방세 과세(납세)증명서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 29,
+     "task": "주택(개별,공동)가격 확인서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 30,
+     "task": "개별공시자가 확인서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 31,
+     "task": "세외수입징수결정 및 감액",
+     "citizen_facing": 1
+    },
+    {
+     "no": 32,
+     "task": "세입세출외 현금출납",
+     "citizen_facing": 0
+    },
+    {
+     "no": 33,
+     "task": "물품관리 및 불용품 매각",
+     "citizen_facing": 0
+    },
+    {
+     "no": 34,
+     "task": "청사시설물 유지관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 35,
+     "task": "각종 민원관련 제증명 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 36,
+     "task": "인감 및 본인서명사실확인 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 37,
+     "task": "가족관계등록신고 접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 38,
+     "task": "재해 이재민 발생보고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 39,
+     "task": "농어업 재해발생 신고 및 조사",
+     "citizen_facing": 1
+    },
+    {
+     "no": 40,
+     "task": "전기요금 1주택 수가구 적용신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 41,
+     "task": "전산장비 일제점검의 날 운영 및 소모품 파악",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 42,
+     "task": "소규모 주민생활 편익사업",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 43,
+     "task": "쓰레기 종량제 봉투판매소 지정 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 44,
+     "task": "대형폐기물 처리신청 접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 45,
+     "task": "통합문화이용권 발급 및 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 46,
+     "task": "에너지바우처 사업 신청 접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 47,
+     "task": "스포츠강좌 이용권 신청 접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 48,
+     "task": "주민생활지원 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 49,
+     "task": "수급자관리(전출입,사망등 변동사항)",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 50,
+     "task": "복지대상자 초기상담",
+     "citizen_facing": 1
+    },
+    {
+     "no": 51,
+     "task": "복지대상자 현장방문 및 심층상담",
+     "citizen_facing": 1
+    },
+    {
+     "no": 52,
+     "task": "시설입소 의뢰",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 53,
+     "task": "복지대상자 사례관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 54,
+     "task": "정부양곡지급신청자 접수 및 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 55,
+     "task": "자녀학비 변동사항 확인 및 교육급여 지급자료 생성",
+     "citizen_facing": 1
+    },
+    {
+     "no": 56,
+     "task": "부정수급자 발굴",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 57,
+     "task": "차상위계층 관련 지원업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 58,
+     "task": "조건부 수급자 선별보고(근로능력판별)",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 59,
+     "task": "근로 유지형(동 시행) 자활사업실시 및 참여자 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 60,
+     "task": "자활근로임금 및 근로장려금 지급자료 생성",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 61,
+     "task": "의료급여 관련 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 62,
+     "task": "기초연금 관련 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 63,
+     "task": "저소득노인 건강진단대상자 선정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 64,
+     "task": "경로당 실태파악 및 일상적 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 65,
+     "task": "노인 일자리사업 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 66,
+     "task": "장애인 관련 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 67,
+     "task": "가정위탁아동,소년소녀가장대상자 변동 확인",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 68,
+     "task": "아동급식 수요조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 69,
+     "task": "지역사회서비스 투자사업 및 차세대바우처 관련 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 70,
+     "task": "의사무능력(미약)자에 대한 급여관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 71,
+     "task": "단전.단수.건강보험료 체납가구 실태조사",
+     "citizen_facing": 1
+    },
+    {
+     "no": 72,
+     "task": "저소득 한부모가정 관련업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 73,
+     "task": "영유아복지(양육수당,유아학비,보육료) 관련 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 74,
+     "task": "초.중.고 교육비 관련 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 75,
+     "task": "중.고교생 사회봉사활동지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 76,
+     "task": "영구임대주택 입주신청 접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 77,
+     "task": "이재민 관련 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

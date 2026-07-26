@@ -1,0 +1,1482 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "서울특별시",
+ "gov": "동작구",
+ "mst": "2029927",
+ "extracted_by": "rescan_national.py (심층 재스캔 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표",
+   "article_title": "읍면동(HWP)",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "농지대장 작성비치",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 2,
+     "task": "농지대장 등본 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 3,
+     "task": "공장등록증명서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 4,
+     "task": "공장등록대장등본 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 5,
+     "task": "국민기초생활보장수급자 증명서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 6,
+     "task": "장애인 등록",
+     "citizen_facing": 1
+    },
+    {
+     "no": 7,
+     "task": "장애인 사용 자동차 등 표지 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 8,
+     "task": "의료급여증명서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 9,
+     "task": "가족관계 등록사항별 증명서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 10,
+     "task": "출입국 사실증명서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 11,
+     "task": "개별공시지가 확인서의 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 12,
+     "task": "건축물대장 등본ㆍ초본의 발급 및 열람",
+     "citizen_facing": 1
+    },
+    {
+     "no": 13,
+     "task": "지적공부의 열람 및 등본 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 14,
+     "task": "부동산종합공부의 열람 및 증명서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 15,
+     "task": "개별주택가격 확인서의 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 16,
+     "task": "공동주택가격 확인서의 발급",
+     "citizen_facing": 1
+    }
+   ]
+  },
+  {
+   "article": "별표",
+   "article_title": "공통사항",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "출장명령",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 2,
+     "task": "연가, 휴가, 병가, 조퇴, 외출",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "겸직허가",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 4,
+     "task": "기본운영계획 및 시행계획의 작성",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "업무평가자료 제출",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "주요업무 및 주요시책에 따른 자료의 제출",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "주요 대외기관 사업 처리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "기타 경미한 자료 제출",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "소관업무 처리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "예산편성 요구서 제출",
+     "citizen_facing": 0
+    },
+    {
+     "no": 11,
+     "task": "예비비 사용 방침",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "예산배정 요구",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "예산의 변경사용",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "예산의 전용",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "국비, 시비, 보조금 교부 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 16,
+     "task": "예산 편성자료(부표) 제출",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "수정예산 요구서 제출",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "추가 경정예산 요구",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "예산의 사고이월 요구",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "예산이 수반되는 중요사업 계획 수립 및 변경시행",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "기금 설치·통합 및 폐지 방침",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "기금의 운용계획 수립·변경 및 결산",
+     "citizen_facing": 0
+    },
+    {
+     "no": 23,
+     "task": "소속 금품의 출납명령",
+     "citizen_facing": 0
+    },
+    {
+     "no": 24,
+     "task": "보상금 지급방침 결정",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "물품의 청구와 수리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "세입의 조정 및 징수 결의",
+     "citizen_facing": 1
+    },
+    {
+     "no": 27,
+     "task": "세외수입금 징수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 28,
+     "task": "세외수입금 고지서의 발부 및 독촉",
+     "citizen_facing": 1
+    },
+    {
+     "no": 29,
+     "task": "확정 미확정된 채권 양도의 승인",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 30,
+     "task": "세입세출외 현금출납의 결의",
+     "citizen_facing": 0
+    },
+    {
+     "no": 31,
+     "task": "기타 법령조례에 따른 의무적 경비의 집행 품의",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 32,
+     "task": "주요 공사의 기본방침 결정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 33,
+     "task": "공사집행품의",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 34,
+     "task": "착공명령, 감독․현장감독원 및 준공검사원 지정, 설계범위내의 인부 고용",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 35,
+     "task": "재정계획에 의한 물자 배정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 36,
+     "task": "공사 자재의 공차 사용 및 사용전환 승인",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 37,
+     "task": "도급공사의 중지 및 해제 결정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 38,
+     "task": "공사준공기한의 연기결정․준공 (기성부분) 검사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 39,
+     "task": "공사 하자보수 지시",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 40,
+     "task": "부정당업자 제재 및 통보",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 41,
+     "task": "공사 시정명령",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 42,
+     "task": "공사로 인한 공작물 이전 및 소유권",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 43,
+     "task": "공사의 설계 변경",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 44,
+     "task": "주요 용역 물품 제조․구매의 기본 방침 결정 및 변경",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 45,
+     "task": "용역 또는 물품제조 집행 품의",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 46,
+     "task": "물품 구매, 임대차 운송, 기타 집행 품의",
+     "citizen_facing": 1
+    },
+    {
+     "no": 47,
+     "task": "재산의 취득․처분․보상 등의 기본계획 수립",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 48,
+     "task": "재산의 취득․처분․보상 등의 결정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 49,
+     "task": "재산의 사용․수익허가, 임대차 등",
+     "citizen_facing": 1
+    },
+    {
+     "no": 50,
+     "task": "감정평가 의뢰",
+     "citizen_facing": 0
+    },
+    {
+     "no": 51,
+     "task": "제수수료 지출 품의",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 52,
+     "task": "수수료 및 사용료 요율 결정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 53,
+     "task": "행정심판",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 54,
+     "task": "소 송",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 55,
+     "task": "법제",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 56,
+     "task": "자치법규 등 정비",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 57,
+     "task": "구의원 발의 조례안에 대한 검토 방침",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 58,
+     "task": "주민의 규칙 제정·개정·폐지 등 의견제출",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 59,
+     "task": "자치법규 해석 및 질의",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 60,
+     "task": "고시·공고 등 중요문서 심사 의뢰",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 61,
+     "task": "사무전결처리규칙 개정 요구",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 62,
+     "task": "재정부담을 요하거나 조직, 인사, 예산, 재무, 도시계획 등 중요한 사안에 대한 자료",
+     "citizen_facing": 0
+    },
+    {
+     "no": 63,
+     "task": "일반·사무적이고 경미한 사안에 대한 자료",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 64,
+     "task": "비밀문서에 관한 자료",
+     "citizen_facing": 0
+    },
+    {
+     "no": 65,
+     "task": "의안 및 청원 심사자료",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 66,
+     "task": "의회행정 사무감사 및 조사자료",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 67,
+     "task": "각종 위원회 구성에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 68,
+     "task": "기타 운영사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 69,
+     "task": "회의소집",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 70,
+     "task": "각종 행사 통제",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 71,
+     "task": "적극행정 면책심의 청구",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 72,
+     "task": "옴부즈만 권고 및 의견에 따른 처리결과의 통보",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 73,
+     "task": "정책결정․공공사업등과 관련된 청원․진정․건의서 처리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 74,
+     "task": "대통령비서실․상급기관 이첩분 및 자체 접수 청원․진정․건의서 처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 75,
+     "task": "구청장에게 바란다 민원처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 76,
+     "task": "민원서류 반려․취하",
+     "citizen_facing": 1
+    },
+    {
+     "no": 77,
+     "task": "행정정보 공개 청구서 처리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 78,
+     "task": "심의에 부의할 안건 처리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 79,
+     "task": "국간의 사업 협조",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 80,
+     "task": "소속업무에 관한 지도감독 및 소속기관의 사업심사 계획의 승인",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 81,
+     "task": "소속부서의 사무분장",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 82,
+     "task": "사무의 인계인수",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 83,
+     "task": "물품의 반납",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 84,
+     "task": "국제전화 사용 허가",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 85,
+     "task": "계약심사 의뢰",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 86,
+     "task": "각종 간행물 배부",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 87,
+     "task": "차량배차 신청",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 88,
+     "task": "소속직원 교육",
+     "citizen_facing": 0
+    },
+    {
+     "no": 89,
+     "task": "보조금의 지급 결정",
+     "citizen_facing": 1
+    },
+    {
+     "no": 90,
+     "task": "보조금 지급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 91,
+     "task": "봉급, 여비 및 기타 의무적 경비의 집행 품의",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 92,
+     "task": "무기계약직, 기간제근로자에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  },
+  {
+   "article": "별표",
+   "article_title": "동 주민센터",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "출장명령",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 2,
+     "task": "기타 관외 출타․특근명령",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "당직명령",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "소속직원 업무분장",
+     "citizen_facing": 0
+    },
+    {
+     "no": 5,
+     "task": "직인관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 6,
+     "task": "문서통제",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "보존․보관문서 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "일상경비 지출정산",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "봉급 및 제경비 지출",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "청사 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 11,
+     "task": "비품 및 행정장비 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "인증기 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "반상회 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "각종 정기보고 및 통제보고",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "통․반장 위․해촉",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "비밀문서 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 17,
+     "task": "각종 지시사항 처리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "동민 여론조사 및 동향보고",
+     "citizen_facing": 0
+    },
+    {
+     "no": 19,
+     "task": "동 업무계획 보고회 개최",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "시보, 구보 수령 배부",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "시․구정 홍보물 배부",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "각종 표창상신",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "행정심판",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 24,
+     "task": "소 송",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "동 직능단체 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "동민 체육대회",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "동 생활체육교실 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "복지급여 신청자 초기 상담 및 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 29,
+     "task": "국민기초수급 변경 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 30,
+     "task": "생업자금 융자 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 31,
+     "task": "영구 임대주택 입주 대상자 조사",
+     "citizen_facing": 1
+    },
+    {
+     "no": 32,
+     "task": "저소득시민 이웃돕기 결연",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 33,
+     "task": "장애인 등록 현황기록 및 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 34,
+     "task": "장제 및 해산보호 업무처리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 35,
+     "task": "교육급여 업무처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 36,
+     "task": "저소득 자녀 학비 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 37,
+     "task": "의료급여대상자 지원 업무 및 증명발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 38,
+     "task": "자활근로사업계획 수립",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 39,
+     "task": "한부모 가정신청 및 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 40,
+     "task": "보육료 지원대상자 신청 및 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 41,
+     "task": "지역사회봉사활동 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 42,
+     "task": "홀몸노인(홀로 사는 노인) 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 43,
+     "task": "기초연금 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 44,
+     "task": "기초연금 변경․중지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 45,
+     "task": "기초연금 전․출입 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 46,
+     "task": "기초연금 이의신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 47,
+     "task": "노인돌보미 신청․관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 48,
+     "task": "중증장애인 활동보조 신청․관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 49,
+     "task": "지역사회서비스투자사업 신청․관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 50,
+     "task": "장애인 자동차 표지 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 51,
+     "task": "장애인 자동차 사용 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 52,
+     "task": "장애인차량 고속도로 통행료 감면 할인카드 신청",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 53,
+     "task": "장애인 자립자금 대여자 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 54,
+     "task": "장애등록신청 접수 및 장애인 진단의뢰서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 55,
+     "task": "장애인 등록증 발급 및 교부",
+     "citizen_facing": 1
+    },
+    {
+     "no": 56,
+     "task": "장애등급조정 및 장애상태 확인, 장애등급 재판정 통보서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 57,
+     "task": "장애인등록증 반환 통보서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 58,
+     "task": "장애인증명서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 59,
+     "task": "의료급여증 추가발급 및 재발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 60,
+     "task": "보육료 감면 접수 및 통지서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 61,
+     "task": "저소득층 자녀 급식지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 62,
+     "task": "다둥이 카드 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 63,
+     "task": "청소년증 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 64,
+     "task": "다자녀지원 신청․관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 65,
+     "task": "저소득 모․부자가정 증명서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 66,
+     "task": "등록장애인 전출 통보",
+     "citizen_facing": 1
+    },
+    {
+     "no": 67,
+     "task": "장애인 보장구 수급적격 통지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 68,
+     "task": "청소 관련 장비 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 69,
+     "task": "종량제봉투 판매소 지정 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 70,
+     "task": "종량제 규격봉투 감면 대상자 무상지급",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 71,
+     "task": "지역순찰 및 청소관련 각종 민원처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 72,
+     "task": "불법투기․소각․지도 단속․적발 및 과태료 부과",
+     "citizen_facing": 1
+    },
+    {
+     "no": 73,
+     "task": "종량제 규격봉투 배출 홍보 및 계도",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 74,
+     "task": "음식물 폐기물 분리배출 홍보 및 계도",
+     "citizen_facing": 1
+    },
+    {
+     "no": 75,
+     "task": "음식물 폐기물 수거용기 배부 및 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 76,
+     "task": "음식물 폐기물 감량 의무사업장 신고 처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 77,
+     "task": "음식물 폐기물 감량 의무사업장 지도점검",
+     "citizen_facing": 1
+    },
+    {
+     "no": 78,
+     "task": "재활용 분리배출에 관한 홍보 및 주민 계도",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 79,
+     "task": "뒷골목 및 가로청소용 종량제규격봉투 지급",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 80,
+     "task": "주민등록 신규 등록",
+     "citizen_facing": 1
+    },
+    {
+     "no": 81,
+     "task": "주민등록 열람",
+     "citizen_facing": 1
+    },
+    {
+     "no": 82,
+     "task": "주민등록표 등․초본 교부",
+     "citizen_facing": 1
+    },
+    {
+     "no": 83,
+     "task": "전입신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 84,
+     "task": "국외이주 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 85,
+     "task": "주민등록증(재) 발급 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 86,
+     "task": "주민등록증 분실신고 접수 처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 87,
+     "task": "주민등록증 발급신청서 송부",
+     "citizen_facing": 1
+    },
+    {
+     "no": 88,
+     "task": "주민등록증 발급 대장",
+     "citizen_facing": 1
+    },
+    {
+     "no": 89,
+     "task": "주민등록(재등록) 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 90,
+     "task": "주민등록 정정(말소) 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 91,
+     "task": "주민등록 직권조치(말소 등)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 92,
+     "task": "주민등록 사항에 대한 이의신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 93,
+     "task": "주민등록 신고 확인원",
+     "citizen_facing": 1
+    },
+    {
+     "no": 94,
+     "task": "주민등록 전산관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 95,
+     "task": "주민전산망 일일처리 현황",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 96,
+     "task": "주민등록 관련 실적 보고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 97,
+     "task": "주민등록 과태료 처분",
+     "citizen_facing": 1
+    },
+    {
+     "no": 98,
+     "task": "주민등록 과태료 징수 결의",
+     "citizen_facing": 1
+    },
+    {
+     "no": 99,
+     "task": "취학아동 명부 작성 및 취학통지서 발부",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 100,
+     "task": "취학 대상자 전․출입 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 101,
+     "task": "주택 임대차 확정일자 부여업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 102,
+     "task": "주민등록번호부여대장",
+     "citizen_facing": 1
+    },
+    {
+     "no": 103,
+     "task": "주민등록번호 부여 요청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 104,
+     "task": "출생신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 105,
+     "task": "사망신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 106,
+     "task": "가족관계등록부 과태료 처분",
+     "citizen_facing": 1
+    },
+    {
+     "no": 107,
+     "task": "12호 민원사무 처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 108,
+     "task": "가족관계등록부 관련 실적보고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 109,
+     "task": "11호 민원사무처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 110,
+     "task": "가족관계등록부 및 제적등․초본 열람 및 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 111,
+     "task": "인감신고 (변경, 신규)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 112,
+     "task": "증명발급 (본인, 위임)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 113,
+     "task": "인감 관련 실적보고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 114,
+     "task": "인감 대리 발급 SMS 통보 접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 115,
+     "task": "각종 제증명 관련 실적보고(월보, 분기보)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 116,
+     "task": "지방세 납세 증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 117,
+     "task": "세목별 납세 증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 118,
+     "task": "재산세 과세 증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 119,
+     "task": "국민기초생활보장수급자 증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 120,
+     "task": "수입증지 요금계기 관리대장",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 121,
+     "task": "전화․우편 민원 접수 처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 122,
+     "task": "모사전송에 의한 증명처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 123,
+     "task": "개별공시지가확인서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 124,
+     "task": "농지대장 열람 교부",
+     "citizen_facing": 1
+    },
+    {
+     "no": 125,
+     "task": "농지대장 작성 비치",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 126,
+     "task": "거주지 이전 농지대장 송부",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 127,
+     "task": "건축물관리대장 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 128,
+     "task": "토지․임야대장 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 129,
+     "task": "개별주택가격확인원 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 130,
+     "task": "공동주택가격확인원 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 131,
+     "task": "공장등록증명서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 132,
+     "task": "공장등록대장 등본 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 133,
+     "task": "출입국 사실증명서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 134,
+     "task": "민방위 관련 기본계획 수립",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 135,
+     "task": "민방위대 조직 편성, 자원관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 136,
+     "task": "민방위대 교육 훈련",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 137,
+     "task": "통 민방위대장 임면",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 138,
+     "task": "장비․시설설치 및 유지관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 139,
+     "task": "인력동원 대상자 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 140,
+     "task": "민방위대 편입신고(지원)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 141,
+     "task": "민방위대원 편성(이동)신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 142,
+     "task": "민방위대 편성(제외) 대상자 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 143,
+     "task": "특기(자격, 면허) 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 144,
+     "task": "주민신고망 조직 및 운영",
+     "citizen_facing": 1
+    },
+    {
+     "no": 145,
+     "task": "재해 이재민 발생 보고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 146,
+     "task": "재난․재해상황실 운영",
+     "citizen_facing": 1
+    },
+    {
+     "no": 147,
+     "task": "자치회관 운영계획 수립",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 148,
+     "task": "자치회관 프로그램 수강생 모집",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 149,
+     "task": "자치회관 물품구매",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 150,
+     "task": "자치회관 프로그램 선정 (변경, 추가)",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 151,
+     "task": "자치회관 강사 선발",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 152,
+     "task": "자치회관시설과 장비의 유지 및 보수 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 153,
+     "task": "자치회관 프로그램 개발",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 154,
+     "task": "자치회관 운영상황 보고",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 155,
+     "task": "주민자치위원회 구성 및 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 156,
+     "task": "자원봉사자 모집 및 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

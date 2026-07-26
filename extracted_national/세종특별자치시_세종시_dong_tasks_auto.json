@@ -1,0 +1,96 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "세종특별자치시",
+ "gov": "세종시",
+ "mst": "2131103",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": "세종특별자치시 행정기구 및 정원 조례 시행규칙",
+  "promulgated": "20260601",
+  "effective": "20260601"
+ },
+ "extracted_by": "extract_national.py (DRF JSON 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "제49조",
+   "article_title": "사무분장",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "읍 행정의 종합계획 수립ㆍ조정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 2,
+     "task": "주민 여론ㆍ동향 및 리ㆍ반 관리ㆍ운영",
+     "citizen_facing": 0
+    },
+    {
+     "no": 3,
+     "task": "선거, 통계, 문화예술, 국가유산 보호, 체육지원, 적십자회비 모금",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "새마을, 바르게살기 등 법정단체 육성 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "지방세ㆍ세외수입 징수, 국유재산 실태조사, 시유재산 관리, 시장 사용료 징수 등 재무에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 6,
+     "task": "주민생활지원, 장애인 등록관리, 보훈대상자 관리, 사회복지, 방역, 자활지원사업, 불우이웃돕기, 자활기금 및 생업자금 융자",
+     "citizen_facing": 1
+    },
+    {
+     "no": 7,
+     "task": "노인ㆍ가정ㆍ여성ㆍ아동복지, 행여(환)자 및 사망자 처리, 부랑인 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "충령탑 관리, 묘지 관리, 자원봉사 운영, 청소년증 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 9,
+     "task": "가족관계등록, 주민등록, 민방위, 학사, 인감, 수형인명표 관리, 신원조회 회보, 제증명 발급 등",
+     "citizen_facing": 1
+    },
+    {
+     "no": 10,
+     "task": "옥외광고물, 국토대청결운동, 자연보호, 공중화장실 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 11,
+     "task": "농지관리, 농정, 농산, 과수ㆍ특작, 산림보호, 축산, 농산물 유통 등",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "노상적치물관리, 도로관리, 토지형질변경관리, 도시공원관리, 가로등 관리, 소규모 주민숙원사업, 새마을시설물 관리, 부동산소유사실 확인 증명, 하천 실경작 확인 증명, 재해대책 및 재해피해 확인 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 13,
+     "task": "생활민원 처리, 기동봉사에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 14,
+     "task": "주민자치회 구성ㆍ운영, 주민총회 운영, 마을계획 수립 관련 교육 및 검토, 마을회 구성ㆍ운영 등 주민자치조직 운영에 관한 행정 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

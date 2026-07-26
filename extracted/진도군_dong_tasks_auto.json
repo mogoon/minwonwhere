@@ -1,0 +1,212 @@
+{
+ "schema_version": "0.1-auto",
+ "gov": "진도군",
+ "mst": "2134337",
+ "extracted_by": "extract_annex.py ← 별표7 XLSX (기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "제13조 별표7",
+   "article_title": "읍·면의 분장사무",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "반상회, 여론 동향 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "리 행정 지도 감독에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "주민자치 활동 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 4,
+     "task": "공무원 복무단속",
+     "citizen_facing": 0
+    },
+    {
+     "no": 5,
+     "task": "선거 및 국민투표 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 6,
+     "task": "서무, 기밀, 공인, 인사, 관광, 출판에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 7,
+     "task": "기관ㆍ사회단체 활동 지원에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "문화예술에 관한 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "마을 및 취약지구 방역에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "가족관계등록업무 전반",
+     "citizen_facing": 1
+    },
+    {
+     "no": 11,
+     "task": "주민등록, 인감, 제증명 발급에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 12,
+     "task": "지방세 징수에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 13,
+     "task": "장애인 복지업무 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "노인ㆍ보육아동 업무 전반",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "한부모 및 청소년에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "취학 및 유아교육에 관한 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "맞춤형 복지급여 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 18,
+     "task": "복지사각지대 발굴ㆍ연계",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "국민기초생할보장 업무 및 취약계층 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "긴급지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "지역 돌봄 통합지원 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "농업, 잠업, 식량, 산림업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "가로수, 수렵, 상공, 계량, 진도개 축산업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 24,
+     "task": "연료, 양정, 농작물 재해대책",
+     "citizen_facing": 1
+    },
+    {
+     "no": 25,
+     "task": "지역경제발전 및 추진에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "재난관리, 재해예방 및 풍수해 대책",
+     "citizen_facing": 1
+    },
+    {
+     "no": 27,
+     "task": "농정업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "토목ㆍ건설행정에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 29,
+     "task": "민방위대 조직편성 관리 및 의용소방대 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 30,
+     "task": "어선 건·개조 및 등록에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 31,
+     "task": "어장관리 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 32,
+     "task": "불법어업 근절 대책 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 33,
+     "task": "사계절 꽃길·꽃동산 조성에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 34,
+     "task": "쓰레기 및 폐기물 수거 처리에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 35,
+     "task": "재활용품 선별, 청소장비 및 인력 관리에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

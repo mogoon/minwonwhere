@@ -1,0 +1,361 @@
+{
+ "schema_version": "0.1-auto",
+ "gov": "강진군",
+ "mst": "2002983",
+ "reg": {
+  "type": "사무전결규칙",
+  "name": "강진군 사무전결 처리 규칙",
+  "promulgated": "2024-12-26",
+  "effective": "2024-12-26"
+ },
+ "extracted_by": "전결규칙 별표(읍면 시트) XLSX 기계추출 — 검수 전",
+ "sections": [
+  {
+   "article": "별표(읍면)",
+   "article_title": "강진읍 전결처리사항",
+   "scope_cond": [
+    "unit_list",
+    "[\"강진읍\"]"
+   ],
+   "tasks": [
+    {
+     "no": 1,
+     "task": "서무, 예산, 회계, 인사, 보안, 사무분장, 공인 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "공무원 복무 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 3,
+     "task": "선거, 통계, 홍보, 관광, 행정",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "여론, 동향, 주민대화",
+     "citizen_facing": 0
+    },
+    {
+     "no": 5,
+     "task": "반상회 운영, 마을 행정지도 및 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 6,
+     "task": "국공유재산관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "각종 국세 및 지방세 체납액 징수관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 8,
+     "task": "각종 국세 및 지방세 부과기초자료 조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "각종 국세 및 지방세 체납액 결손처분 의뢰(압류, 공매의뢰 등)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 10,
+     "task": "보건 및 방역",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "원예, 특작, 전작, 양정, 잠업, 축산, 수렵, 수산, 산림, 유통, 광공업, 운수 전기",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "기록물 관리, 청사 및 물품 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 13,
+     "task": "취학아동에 관한 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "광고물 관리, 경관 조성",
+     "citizen_facing": 1
+    },
+    {
+     "no": 15,
+     "task": "환경정화, 환경보호, 위생",
+     "citizen_facing": 1
+    },
+    {
+     "no": 16,
+     "task": "국민기초생활보장 및 구호",
+     "citizen_facing": 1
+    },
+    {
+     "no": 17,
+     "task": "의료급여대상자 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 18,
+     "task": "보훈업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "매장 및 화장 인허가",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "부녀 및 청소년에 관한 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "기타 주민보건업무에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "가족관계등록 사무 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 23,
+     "task": "주민등록, 인감, 제증명 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 24,
+     "task": "민방위 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "수형인 명부 및 결격사유 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "민원실 운영 및 민원행정에 관한 사무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 27,
+     "task": "기타 산업업무에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "경지관리, 지역개발, 도로 관리, 교통행정, 간이상수도 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 29,
+     "task": "농사, 농지 취득․개량․관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 30,
+     "task": "농어촌주택, 토목, 건축, 시설 일반",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 31,
+     "task": "재난․재해 관리 및 대응",
+     "citizen_facing": 1
+    },
+    {
+     "no": 32,
+     "task": "양수기 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 33,
+     "task": "기타 세무에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  },
+  {
+   "article": "별표(읍면)",
+   "article_title": "면(10개면) 전결처리사항",
+   "scope_cond": [
+    "free",
+    "면 지역(강진읍 제외)"
+   ],
+   "tasks": [
+    {
+     "no": 1,
+     "task": "서무, 예산, 인사, 보안, 공인관리, 회계",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "공무원 교양, 복무",
+     "citizen_facing": 0
+    },
+    {
+     "no": 3,
+     "task": "선거, 통계, 공보, 관광",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "반상회, 여론, 동향, 주민대화",
+     "citizen_facing": 0
+    },
+    {
+     "no": 5,
+     "task": "이행정지도 및 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 6,
+     "task": "유아교육, 청소년대책",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "국민기초생활보장, 주민보건, 가정복지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "청소, 위생, 환경관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 9,
+     "task": "토목, 시설일반",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "국공유재산관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "각종 국세 및 지방세 체납액 징수관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 12,
+     "task": "각종 국세 및 지방세 부과기초자료 조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "각종 국세 및 지방세 체납액 결손처분 의뢰",
+     "citizen_facing": 1
+    },
+    {
+     "no": 14,
+     "task": "기타 세정에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "가족관계등록 사무 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 16,
+     "task": "주민등록 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 17,
+     "task": "인감, 제증명 발부",
+     "citizen_facing": 1
+    },
+    {
+     "no": 18,
+     "task": "수형인 명부 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "민방위대 조직 편성관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "주민전산 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "기타 일반 민원서류 발급에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 22,
+     "task": "농사, 농지관리 및 개량",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "잠엄, 특작, 전작, 양정, 축산, 수산, 산림, 상공, 광공업, 운수, 전기, 연료",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 24,
+     "task": "수해 및 재해대책",
+     "citizen_facing": 1
+    },
+    {
+     "no": 25,
+     "task": "지역경제",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "기타 산업에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

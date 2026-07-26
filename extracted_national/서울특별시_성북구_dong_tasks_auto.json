@@ -1,0 +1,205 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "서울특별시",
+ "gov": "성북구",
+ "mst": "2130769",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": "서울특별시 성북구 행정기구 설치 조례 시행규칙",
+  "promulgated": "20260528",
+  "effective": "20260528"
+ },
+ "extracted_by": "extract_national.py (DRF JSON 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "제51조",
+   "article_title": "동장의 사무",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "동청사 관리 등 일반사무 및 인사에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "일상경비 지출ㆍ정산에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "반상회, 동향보고, 동정보고와 관련한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "통ㆍ반관리 및 구획조정과 통ㆍ반장 위ㆍ해촉 관련 업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "구민표창 대상자 발굴 및 상신",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 6,
+     "task": "동 특수시책에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "선거사무에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "국기게양 계도에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "새마을지도자협의회, 새마을부녀회, 바르게살기협의회 등 동 단위 단체 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "민방위 및 인력동원에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "재해 이재민 발생 보고 등 재난순찰, 사고발생 초동보고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 12,
+     "task": "주민자치회관 운영 및 지원에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "주민자치회관 관련 프로그램 개발 및 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "주민자치회 운영 및 지원에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "마을계획단 운영, 마을총회 등 주민자치와 관련한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "주민등록 업무에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 17,
+     "task": "주민등록 전산 관련 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 18,
+     "task": "취학아동에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "인감증명에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 20,
+     "task": "가족관계등록에 관한 사항 중 출생신고, 사망신고에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 21,
+     "task": "FAX (모사전송기) 및 중계민원에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 22,
+     "task": "납세증명서 발급 및 지방세고지서 재발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 23,
+     "task": "세외수입 결정 및 감액, 수입증지 수불관계",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 24,
+     "task": "개별공시지가확인원 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 25,
+     "task": "기초생활보장, 어르신, 여성, 장애인, 한부모가정 등과 관련한 복지업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "의료급여대상자 관리에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 27,
+     "task": "차상위 및 저소득층에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "동 복지상담실 운영 및 구 관련 부서 연계",
+     "citizen_facing": 1
+    },
+    {
+     "no": 29,
+     "task": "재활용품의 수거 등에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 30,
+     "task": "종량제 규격봉투 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 31,
+     "task": "공무관 복무관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 32,
+     "task": "보건복지플래너 운영에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 33,
+     "task": "각종 복지대상자에 대한 심층상담, 현장방문, 사후관리",
+     "citizen_facing": 1
+    }
+   ]
+  }
+ ]
+}

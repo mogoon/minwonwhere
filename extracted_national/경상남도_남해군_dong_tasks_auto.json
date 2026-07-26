@@ -1,0 +1,159 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "경상남도",
+ "gov": "남해군",
+ "mst": "1940617",
+ "extracted_by": "rescan_national.py (심층 재스캔 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표",
+   "article_title": "읍면동(HWP)",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "보훈단체, 명예수당 지원 및 보훈행사",
+     "citizen_facing": 1
+    },
+    {
+     "no": 2,
+     "task": "재해구호(이재민 실태조사, 구호금품 지급 등)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 3,
+     "task": "종합사회복지관 운영 관리 및 읍면복지회관 운영지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 4,
+     "task": "지역사회서비스 투자사업(바우처)총괄",
+     "citizen_facing": 1
+    },
+    {
+     "no": 5,
+     "task": "사회서비스분야 사회복무요원 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "기초생활보장업무 계획수립 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "기초생활보장 생계급여 지원 및 수급자 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 8,
+     "task": "기초생활보장 해산·장제급여 지원",
+     "citizen_facing": 1
+    },
+    {
+     "no": 9,
+     "task": "저소득층 임대보증금 지원",
+     "citizen_facing": 1
+    },
+    {
+     "no": 10,
+     "task": "저소득층 주거복지지원(주거급여, 주택개보수 지원)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 11,
+     "task": "부정수급자 보장비용 징수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 12,
+     "task": "생활보장(소)위원회 구성 및 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "차상위계층 지원업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "자활기금 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "노숙자, 행려자 업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "조건부수급자 관리 및 자활지원계획 수립 및 시행",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "자활사업 대상자 선정 및 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "지역자활센터 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "자활프로그램 개발",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "지역사회서비스 투자사업(가사간병방문지원) 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "자산형성지원사업 대상자 선정, 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "사회보장정보시스템(행복e음) 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "기초생활보장 교육급여 지원",
+     "citizen_facing": 1
+    },
+    {
+     "no": 24,
+     "task": "지역사회보장계획 수립 및 평가",
+     "citizen_facing": 0
+    },
+    {
+     "no": 25,
+     "task": "지역사회보장계획의 연차별 시행계획 수립 및 평가",
+     "citizen_facing": 0
+    },
+    {
+     "no": 26,
+     "task": "찾아가는 보건복지서비스 기본계획 수립",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

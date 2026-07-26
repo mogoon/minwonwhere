@@ -1,0 +1,163 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "경상남도",
+ "gov": "하동군",
+ "mst": "2125859",
+ "extracted_by": "rescan_national.py (심층 재스캔 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표",
+   "article_title": "읍·면",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "기획업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 2,
+     "task": "복무관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 3,
+     "task": "공인관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "문서관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "보안업무 처리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "일반행정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "국민투표 및 선거에 관한 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 8,
+     "task": "도시건축",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "재무업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "재산관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "경리업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "사회보장 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "복지기획",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "노인복지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "여성아동",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "사회단체 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "산림업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "민방위, 재난업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "환경보호",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "경제수산",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "농축산",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "주민등록",
+     "citizen_facing": 1
+    },
+    {
+     "no": 23,
+     "task": "가족관계등록 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 24,
+     "task": "교통업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "상하수도",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    }
+   ],
+   "scope_cond": [
+    "unit_list",
+    "[\"읍·면\"]"
+   ]
+  }
+ ]
+}

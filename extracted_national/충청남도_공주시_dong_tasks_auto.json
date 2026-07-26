@@ -1,0 +1,39 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "충청남도",
+ "gov": "공주시",
+ "mst": "2112703",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": null,
+  "promulgated": "",
+  "effective": ""
+ },
+ "extracted_by": "annex_national.py (별표 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표[[별표 6] 공주시 지방공무원 직렬별]",
+   "article_title": "읍면동(HWP 표)",
+   "tasks": [
+    {
+     "no": 296,
+     "task": "187",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 342,
+     "task": "216",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 270,
+     "task": "149",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

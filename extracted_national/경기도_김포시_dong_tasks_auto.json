@@ -1,0 +1,550 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "경기도",
+ "gov": "김포시",
+ "mst": "2113211",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": null,
+  "promulgated": "",
+  "effective": ""
+ },
+ "extracted_by": "annex_national.py (별표 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표[(별표) 사무전결 처리사항]",
+   "article_title": "동",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "서무 일반",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "행사 일반",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 4,
+     "task": "제안제도 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "공인 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 6,
+     "task": "보도자료 작성",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "각종 홍보물 제작",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "시민과의 대화",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "지역 상황보고",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "선거 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "인사·조직 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 12,
+     "task": "업무 분장",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "직원 보직발령",
+     "citizen_facing": 0
+    },
+    {
+     "no": 14,
+     "task": "기간제근로자 등 채용 및 복무 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 15,
+     "task": "성과평가 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 16,
+     "task": "기록물 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 17,
+     "task": "교육 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "복무 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 19,
+     "task": "비상 소집 등 복무관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 20,
+     "task": "사회복무요원 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 21,
+     "task": "보안관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 22,
+     "task": "비밀취급인가 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 23,
+     "task": "비밀문서 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 24,
+     "task": "보안진단의 날 시행",
+     "citizen_facing": 0
+    },
+    {
+     "no": 25,
+     "task": "감사수감",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "통·반 및 단체 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "통장 임면승인",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "유관단체 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 29,
+     "task": "행정구역 조정 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 30,
+     "task": "민원 및 정보공개",
+     "citizen_facing": 1
+    },
+    {
+     "no": 31,
+     "task": "청원, 진정서, 건의서, 다수인 민원 등 민원처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 32,
+     "task": "민원 처리기간 연장 승인 및 통보",
+     "citizen_facing": 1
+    },
+    {
+     "no": 33,
+     "task": "유관기관 및 부서협의",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 34,
+     "task": "민원행정 쇄신",
+     "citizen_facing": 1
+    },
+    {
+     "no": 35,
+     "task": "청사관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 36,
+     "task": "청사관리 및 유지보수",
+     "citizen_facing": 0
+    },
+    {
+     "no": 37,
+     "task": "예산 및 회계 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 38,
+     "task": "예산배정 요구",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 39,
+     "task": "자금배정 요구",
+     "citizen_facing": 0
+    },
+    {
+     "no": 40,
+     "task": "각종 공사대장 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 41,
+     "task": "도급경비 출납",
+     "citizen_facing": 0
+    },
+    {
+     "no": 42,
+     "task": "공유재산 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 43,
+     "task": "공사 등 계약 품의",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 44,
+     "task": "착공계, 준공계, 검사조서",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 45,
+     "task": "예산(안) 제출",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 46,
+     "task": "물품 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 47,
+     "task": "물품구입 품의",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 48,
+     "task": "물품관리 전환",
+     "citizen_facing": 0
+    },
+    {
+     "no": 49,
+     "task": "관용차량 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 50,
+     "task": "관용차량 운행 관리(배차 등)",
+     "citizen_facing": 0
+    },
+    {
+     "no": 52,
+     "task": "문화, 체육 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 53,
+     "task": "공공근로 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 54,
+     "task": "주민등록 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 55,
+     "task": "주민등록증 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 56,
+     "task": "주민등록 일제정리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 57,
+     "task": "주민등록 거주불명등록",
+     "citizen_facing": 1
+    },
+    {
+     "no": 58,
+     "task": "주민등록 과태료",
+     "citizen_facing": 1
+    },
+    {
+     "no": 59,
+     "task": "주민등록 전산업무 처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 60,
+     "task": "회수 및 훼손 주민등록증 처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 61,
+     "task": "국외 이주신고 접수처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 62,
+     "task": "인구 이동보고",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 63,
+     "task": "민방위 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 64,
+     "task": "인력 동원자원 일일결산",
+     "citizen_facing": 0
+    },
+    {
+     "no": 65,
+     "task": "민방위 장비 점검",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 66,
+     "task": "민방위 교육훈련",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 67,
+     "task": "민방위 집행계획",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 68,
+     "task": "민방위의 날 훈련",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 69,
+     "task": "주민신고 일반",
+     "citizen_facing": 1
+    },
+    {
+     "no": 70,
+     "task": "인력동원 일반",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 71,
+     "task": "이륜차 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 72,
+     "task": "이륜차 봉인, 번호판 수불",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 73,
+     "task": "토목 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 74,
+     "task": "지역개발사업 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 75,
+     "task": "건축물 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 76,
+     "task": "옹벽등 공작물 축조신고 수리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 77,
+     "task": "건축물의 철거, 멸실신고 수리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 78,
+     "task": "위반건축물에 대한 조사 및 조치",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 81,
+     "task": "재난관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 82,
+     "task": "재해ㆍ재난 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 83,
+     "task": "복지대상자 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 84,
+     "task": "사회복지서비스 신청 및 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 85,
+     "task": "생활안정자금 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 86,
+     "task": "저소득 한부모가족 수급자 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 87,
+     "task": "국민기초수급자 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 88,
+     "task": "국민기초 생활보장 수급자 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 89,
+     "task": "자활사업 대상자 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 90,
+     "task": "장애인 복지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 91,
+     "task": "노인 복지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 92,
+     "task": "경로당 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 93,
+     "task": "청소년 복지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 94,
+     "task": "아동 복지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 95,
+     "task": "이웃돕기",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 96,
+     "task": "긴급복지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 97,
+     "task": "이재민 구호",
+     "citizen_facing": 1
+    },
+    {
+     "no": 98,
+     "task": "사례관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 98,
+     "task": "지역사회보장협의체",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

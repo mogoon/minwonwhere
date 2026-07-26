@@ -1,0 +1,520 @@
+{
+ "schema_version": "0.1-auto",
+ "gov": "장성군",
+ "mst": "2016663",
+ "reg": {
+  "type": "사무전결규칙",
+  "name": "장성군 사무전결 처리 규칙",
+  "promulgated": "2025-02-26",
+  "effective": "2025-02-26"
+ },
+ "extracted_by": "전결규칙 별표12(읍면 민원사무) XLSX 기계추출 — 검수 전",
+ "sections": [
+  {
+   "article": "별표12",
+   "article_title": "읍면의 민원사무 전결처리사항",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "인장업 신고",
+     "citizen_facing": 1,
+     "category": "총무"
+    },
+    {
+     "no": 2,
+     "task": "인장업 신고사항 변경신고",
+     "citizen_facing": 1,
+     "category": "총무"
+    },
+    {
+     "no": 3,
+     "task": "인장업 폐업신고",
+     "citizen_facing": 1,
+     "category": "총무"
+    },
+    {
+     "no": 4,
+     "task": "외국인의 체류지 변경신고",
+     "citizen_facing": 1,
+     "category": "총무"
+    },
+    {
+     "no": 5,
+     "task": "인장업 신고필증 교부",
+     "citizen_facing": 1,
+     "category": "총무"
+    },
+    {
+     "no": 6,
+     "task": "옥외광고물의 허가 또는 신고",
+     "citizen_facing": 1,
+     "category": ""
+    },
+    {
+     "no": 7,
+     "task": "매장(화장·개장)신고",
+     "citizen_facing": 1,
+     "category": "사회"
+    },
+    {
+     "no": 8,
+     "task": "생업자금 대여신청",
+     "citizen_facing": 1,
+     "category": "사회"
+    },
+    {
+     "no": 9,
+     "task": "지방이주사실확인",
+     "citizen_facing": 1,
+     "category": "사회",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "수급자 관리 대상자 증명",
+     "citizen_facing": 1,
+     "category": "사회"
+    },
+    {
+     "no": 11,
+     "task": "경로우대증 발급",
+     "citizen_facing": 1,
+     "category": "사회"
+    },
+    {
+     "no": 12,
+     "task": "구인·구직신청",
+     "citizen_facing": 1,
+     "category": "사회"
+    },
+    {
+     "no": 13,
+     "task": "가설건축물 축조신고",
+     "citizen_facing": 1,
+     "category": "건축"
+    },
+    {
+     "no": 14,
+     "task": "옹벽 및 공작물 등의 축조신고",
+     "citizen_facing": 1,
+     "category": "건축"
+    },
+    {
+     "no": 15,
+     "task": "위반건축물 등에 대한 조치 등",
+     "citizen_facing": 1,
+     "category": "건축",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "재해주택 사실확인 증명",
+     "citizen_facing": 1,
+     "category": "건축"
+    },
+    {
+     "no": 17,
+     "task": "건축물대장 등·초본 발급 및 열람신청",
+     "citizen_facing": 1,
+     "category": "건축"
+    },
+    {
+     "no": 18,
+     "task": "식물재식허가",
+     "citizen_facing": 1,
+     "category": "하천 및 도로",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "사도통행제한(금지)허가",
+     "citizen_facing": 1,
+     "category": "하천 및 도로",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "중기조종사 신상변동신고",
+     "citizen_facing": 1,
+     "category": "하천 및 도로"
+    },
+    {
+     "no": 21,
+     "task": "취득신고(취득세자진납부 신고)",
+     "citizen_facing": 1,
+     "category": "재무"
+    },
+    {
+     "no": 22,
+     "task": "토지 및 건축물에 관한 신고",
+     "citizen_facing": 1,
+     "category": "재무"
+    },
+    {
+     "no": 23,
+     "task": "재산세 과세대장 열람신청",
+     "citizen_facing": 1,
+     "category": "재무"
+    },
+    {
+     "no": 24,
+     "task": "세목별납세(과세) 증명",
+     "citizen_facing": 1,
+     "category": "재무"
+    },
+    {
+     "no": 25,
+     "task": "납세완납(징수유예·미과세)증명",
+     "citizen_facing": 1,
+     "category": "재무"
+    },
+    {
+     "no": 26,
+     "task": "토지가격 확인",
+     "citizen_facing": 1,
+     "category": "재무",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "관상수 재배·식재신고",
+     "citizen_facing": 1,
+     "category": "산업"
+    },
+    {
+     "no": 28,
+     "task": "농지전용신고",
+     "citizen_facing": 1,
+     "category": "산업"
+    },
+    {
+     "no": 29,
+     "task": "농지증명",
+     "citizen_facing": 1,
+     "category": "산업"
+    },
+    {
+     "no": 30,
+     "task": "용도증명",
+     "citizen_facing": 1,
+     "category": "산업"
+    },
+    {
+     "no": 31,
+     "task": "농지취득자격증명",
+     "citizen_facing": 1,
+     "category": "산업"
+    },
+    {
+     "no": 32,
+     "task": "농지원부 사본 발급",
+     "citizen_facing": 1,
+     "category": "산업"
+    },
+    {
+     "no": 33,
+     "task": "위토해제 신청",
+     "citizen_facing": 1,
+     "category": "산업"
+    },
+    {
+     "no": 34,
+     "task": "이륜자동차 임시 운행허가",
+     "citizen_facing": 1,
+     "category": "산업",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 35,
+     "task": "이륜자동차 사용 신고",
+     "citizen_facing": 1,
+     "category": "산업"
+    },
+    {
+     "no": 36,
+     "task": "이륜자동차 사용 폐지 신고",
+     "citizen_facing": 1,
+     "category": "산업"
+    },
+    {
+     "no": 37,
+     "task": "이륜자동차 신고사항 변경신고",
+     "citizen_facing": 1,
+     "category": "산업"
+    },
+    {
+     "no": 38,
+     "task": "이륜자동차 신고사실 증명",
+     "citizen_facing": 1,
+     "category": "산업"
+    },
+    {
+     "no": 39,
+     "task": "이륜자동차 사용 신고필증 재교부신고",
+     "citizen_facing": 1,
+     "category": "산업"
+    },
+    {
+     "no": 40,
+     "task": "출생신고",
+     "citizen_facing": 1,
+     "category": "가족관계등록부"
+    },
+    {
+     "no": 41,
+     "task": "출생신고 전에 사망한 때의 신고",
+     "citizen_facing": 1,
+     "category": "가족관계등록부"
+    },
+    {
+     "no": 42,
+     "task": "인지(입양·입양취소·파양·혼인·혼인취소)신고",
+     "citizen_facing": 1,
+     "category": "가족관계등록부"
+    },
+    {
+     "no": 43,
+     "task": "이혼(친권자지정)신고",
+     "citizen_facing": 1,
+     "category": "가족관계등록부"
+    },
+    {
+     "no": 44,
+     "task": "친권자지정(변경)신고",
+     "citizen_facing": 1,
+     "category": "가족관계등록부"
+    },
+    {
+     "no": 45,
+     "task": "친권자(관리권)상실·회복신고",
+     "citizen_facing": 1,
+     "category": "가족관계등록부"
+    },
+    {
+     "no": 46,
+     "task": "후견개시(종료)신고",
+     "citizen_facing": 1,
+     "category": "가족관계등록부"
+    },
+    {
+     "no": 47,
+     "task": "후견인 경질신고",
+     "citizen_facing": 1,
+     "category": "가족관계등록부"
+    },
+    {
+     "no": 48,
+     "task": "사망(호주승계)신고",
+     "citizen_facing": 1,
+     "category": "가족관계등록부"
+    },
+    {
+     "no": 49,
+     "task": "사산신고",
+     "citizen_facing": 1,
+     "category": "가족관계등록부"
+    },
+    {
+     "no": 50,
+     "task": "호주승계(승계포기·회복)신고",
+     "citizen_facing": 1,
+     "category": "가족관계등록부"
+    },
+    {
+     "no": 51,
+     "task": "실종신고(선고취소)신고",
+     "citizen_facing": 1,
+     "category": "가족관계등록부"
+    },
+    {
+     "no": 52,
+     "task": "입적(복적·일가창립)신고",
+     "citizen_facing": 1,
+     "category": "가족관계등록부"
+    },
+    {
+     "no": 53,
+     "task": "부가(귀하)신고",
+     "citizen_facing": 1,
+     "category": "가족관계등록부"
+    },
+    {
+     "no": 54,
+     "task": "국적상실(국적회복)신고",
+     "citizen_facing": 1,
+     "category": "가족관계등록부"
+    },
+    {
+     "no": 55,
+     "task": "개명(취적·복적·추완)신고",
+     "citizen_facing": 1,
+     "category": "가족관계등록부"
+    },
+    {
+     "no": 56,
+     "task": "전적(가족관계등록부정정·창성)신고",
+     "citizen_facing": 1,
+     "category": "가족관계등록부"
+    },
+    {
+     "no": 57,
+     "task": "부재신고 등의 신고",
+     "citizen_facing": 1,
+     "category": "가족관계등록부"
+    },
+    {
+     "no": 58,
+     "task": "신원조회",
+     "citizen_facing": 0,
+     "category": "가족관계등록부",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 59,
+     "task": "수리증명",
+     "citizen_facing": 1,
+     "category": "가족관계등록부"
+    },
+    {
+     "no": 60,
+     "task": "부재자확인",
+     "citizen_facing": 1,
+     "category": "가족관계등록부",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 61,
+     "task": "제적부(호적부)의 등·초본 교부",
+     "citizen_facing": 1,
+     "category": "가족관계등록부"
+    },
+    {
+     "no": 62,
+     "task": "가족관계등록부의 열람신청",
+     "citizen_facing": 1,
+     "category": "가족관계등록부"
+    },
+    {
+     "no": 63,
+     "task": "주민등록신고",
+     "citizen_facing": 1,
+     "category": "주민등록"
+    },
+    {
+     "no": 64,
+     "task": "주민등록 정정(말소)신고",
+     "citizen_facing": 1,
+     "category": "주민등록"
+    },
+    {
+     "no": 65,
+     "task": "주민등록 재등록신고",
+     "citizen_facing": 1,
+     "category": "주민등록"
+    },
+    {
+     "no": 66,
+     "task": "주민등록 이의신고",
+     "citizen_facing": 1,
+     "category": "주민등록"
+    },
+    {
+     "no": 67,
+     "task": "주민등록증 분실신고",
+     "citizen_facing": 1,
+     "category": "주민등록"
+    },
+    {
+     "no": 68,
+     "task": "주민등록증 분실자에 대한 재발급신고 및 교부",
+     "citizen_facing": 1,
+     "category": "주민등록"
+    },
+    {
+     "no": 69,
+     "task": "전입신고",
+     "citizen_facing": 1,
+     "category": "주민등록"
+    },
+    {
+     "no": 70,
+     "task": "국외이주신고",
+     "citizen_facing": 1,
+     "category": "주민등록"
+    },
+    {
+     "no": 71,
+     "task": "주민등록표 등본(초본)교부",
+     "citizen_facing": 1,
+     "category": "주민등록"
+    },
+    {
+     "no": 72,
+     "task": "주민등록표의 열람신청",
+     "citizen_facing": 1,
+     "category": "주민등록"
+    },
+    {
+     "no": 73,
+     "task": "무인민원발급 창구 운영",
+     "citizen_facing": 1,
+     "category": "주민등록"
+    },
+    {
+     "no": 74,
+     "task": "인감신고",
+     "citizen_facing": 1,
+     "category": "인감"
+    },
+    {
+     "no": 75,
+     "task": "인감신고 사항 변경신고",
+     "citizen_facing": 1,
+     "category": "인감"
+    },
+    {
+     "no": 76,
+     "task": "인감 개인신고",
+     "citizen_facing": 1,
+     "category": "인감"
+    },
+    {
+     "no": 77,
+     "task": "인감증명 발급신청",
+     "citizen_facing": 1,
+     "category": "인감"
+    },
+    {
+     "no": 78,
+     "task": "민방위대 편입지원(신고)",
+     "citizen_facing": 1,
+     "category": "민방위"
+    },
+    {
+     "no": 79,
+     "task": "민방위대 편성제외신청",
+     "citizen_facing": 1,
+     "category": "민방위"
+    },
+    {
+     "no": 80,
+     "task": "민방위대 교육훈련유예(면제) 신청",
+     "citizen_facing": 1,
+     "category": "민방위"
+    },
+    {
+     "no": 81,
+     "task": "민방위대 동원 유예신청",
+     "citizen_facing": 1,
+     "category": "민방위"
+    },
+    {
+     "no": 82,
+     "task": "현지교육훈련신청",
+     "citizen_facing": 1,
+     "category": "민방위"
+    }
+   ]
+  }
+ ]
+}

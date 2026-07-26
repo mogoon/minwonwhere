@@ -1,0 +1,814 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "전남광주통합특별시",
+ "gov": "완도군",
+ "mst": "2125829",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": null,
+  "promulgated": "",
+  "effective": ""
+ },
+ "extracted_by": "annex_national.py (별표 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표[[별표2] 실장,담당관,과장의 분장사]",
+   "article_title": "읍면동(HWP 표)",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "본청, 직속기관, 의회, 사업소, 읍·면 직제·정원 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 2,
+     "task": "공무원의 임용·징계·소청",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "인사(징계)위원회 운영",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "행정구역 개편 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "행정관리, 행정사무의 관리 개선",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 6,
+     "task": "공인관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 7,
+     "task": "공무원 교육훈련",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "하부행정기관의 지도·감독",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "이(리)행정 및 시범 읍면 지도·육성",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "반상회 운영",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "민주평통 관련 업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "각종 선거 및 국민투표",
+     "citizen_facing": 1
+    },
+    {
+     "no": 13,
+     "task": "주민여론 및 동향관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 14,
+     "task": "보안업무",
+     "citizen_facing": 0
+    },
+    {
+     "no": 15,
+     "task": "기록물 및 문서고 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 16,
+     "task": "대내·외 의전 및 행사 총괄",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "군민의 날 기획·운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "건강한 지역사회 조성",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "국민운동 및 각종 사회단체 지원관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "지역혁신 발전계획 수립 시행",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "공무원 포상 및 후생복지",
+     "citizen_facing": 0
+    },
+    {
+     "no": 22,
+     "task": "공무원 건강보험료 징수 납입",
+     "citizen_facing": 1
+    },
+    {
+     "no": 23,
+     "task": "연금에 관한 제급여 심사청구 및 종결",
+     "citizen_facing": 1
+    },
+    {
+     "no": 24,
+     "task": "군 직장금고 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "행정혁신 총괄 및 분권 균형 발전",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "자체 혁신과제 발굴 추진 총괄",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "정보화 시책 발굴 및 정보화 사업 추진",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "EA(정보화자원) 운영 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 29,
+     "task": "S/W표준화 및 협의조정에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  },
+  {
+   "article": "별표[[별표2] 실장,담당관,과장의 분장사]",
+   "article_title": "읍면동(HWP 표)",
+   "tasks": [
+    {
+     "no": 31,
+     "task": "시설물특별법 관리대상(교량) 유지관리 및 보수 추진",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 32,
+     "task": "교량 사설항로표지 유지관리 업무(소랑대교, 소안1교) 추진",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 33,
+     "task": "부두 대합실 유지관리(금일, 노화, 약산, 소안, 금당, 생일)",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 34,
+     "task": "읍·면 비법정도로(마을안길) 관리 및 보상 업무 추진",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 35,
+     "task": "마을 주민쉼터 관리 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 36,
+     "task": "토지 신규등록 및 자산등록 업무(해안 시설)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 37,
+     "task": "자연재난·재해 대책 및 피해복구 추진(도서개발사업 소관)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 38,
+     "task": "읍·면 소규모사업 합동집무 추진",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 39,
+     "task": "도서항포구 시설물 관리 업무 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 40,
+     "task": "지방어항시설사업 및 사후관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 41,
+     "task": "어촌정주어항사업 및 사후관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 42,
+     "task": "화흥포(연안)항 관리 및 완도무역항 기능 강화",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 43,
+     "task": "일반농산어촌 개발사업(어촌분야) 추진 및 사후관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 44,
+     "task": "어항시설 점·사용 허가 및 사용료 부과",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 45,
+     "task": "국가어항 관리 및 점사용허가",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 46,
+     "task": "육지 소규모어항 사업 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 47,
+     "task": "국가어항 공모사업 추진 및 사후관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 48,
+     "task": "어촌뉴딜300사업 추진 및 사후관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 49,
+     "task": "어촌신활력증진사업 추진 및 사후관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 50,
+     "task": "어촌정주어항, 마을공동어항 지정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 51,
+     "task": "마을공동어항 사업 추진 및 사후관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 52,
+     "task": "가리포진 노을길 조성사업",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  },
+  {
+   "article": "별표[[별표8] 읍면장의 분장사무]",
+   "article_title": "읍면동(HWP 표)",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "읍·면 담당업무 기획·조정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 2,
+     "task": "소속 공무원 복무단속",
+     "citizen_facing": 0
+    },
+    {
+     "no": 3,
+     "task": "서무, 기밀, 인사",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "홍보업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "문화재 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 6,
+     "task": "문화체육",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "자원봉사",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "일반민원",
+     "citizen_facing": 1
+    },
+    {
+     "no": 9,
+     "task": "주민소득지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "관광개발",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "정보화",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "취학아동",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "여론조사 및 동향관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 14,
+     "task": "반상회 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "이 행정지도·감독",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "법제정리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "통계조사",
+     "citizen_facing": 0
+    },
+    {
+     "no": 18,
+     "task": "공연 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "문서수발",
+     "citizen_facing": 0
+    },
+    {
+     "no": 20,
+     "task": "예산편성 및 경리업무",
+     "citizen_facing": 0
+    },
+    {
+     "no": 21,
+     "task": "청사관리, 물품관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 22,
+     "task": "공인에 관한 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "새마을 지도자 및 단체육성",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 24,
+     "task": "마을금고 및 문고관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "공공도서관 관리업무",
+     "citizen_facing": 1,
+     "condition": "금일읍, 노화읍에 한함",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "분뇨부숙탱크 설치 및 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "분뇨 등 관련영업허가에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  },
+  {
+   "article": "별표[[별표8] 읍면장의 분장사무]",
+   "article_title": "읍면동(HWP 표)",
+   "tasks": [
+    {
+     "no": 28,
+     "task": "세외수입 징수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 29,
+     "task": "지방세 징수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 30,
+     "task": "세원조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 31,
+     "task": "그 밖에 지방세 업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 32,
+     "task": "국민기초생활 수급자 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 33,
+     "task": "맞춤형 복지 업무 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 34,
+     "task": "의료보호대상자 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 35,
+     "task": "청소업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 36,
+     "task": "매장·화장 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 38,
+     "task": "제적 및 가족관계 등에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 39,
+     "task": "주민등록, 인감, 제증명 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 40,
+     "task": "행정서사, 부동산 중개업, 인장업 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 41,
+     "task": "민방위관리, 소방업무, 재난업무에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 42,
+     "task": "범죄자 및 파산자 대장관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 43,
+     "task": "그 밖에 민원실 운영, 민원행정에 관한 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 44,
+     "task": "농업, 잠업, 식량, 산림 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 45,
+     "task": "가로수, 수렵, 상업, 계량, 축산업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 47,
+     "task": "한부모가정 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 48,
+     "task": "아동복지(소년·소녀가장 관리 등)",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 49,
+     "task": "노인복지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 50,
+     "task": "농지업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 51,
+     "task": "특작물에 관한 사무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 52,
+     "task": "지역경제발전 및 추진에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 53,
+     "task": "시장에 관한 사무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 54,
+     "task": "농정업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 55,
+     "task": "수산정책업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 56,
+     "task": "수산증식업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 57,
+     "task": "어장관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  },
+  {
+   "article": "별표[[별표8] 읍면장의 분장사무]",
+   "article_title": "읍면동(HWP 표)",
+   "tasks": [
+    {
+     "no": 57,
+     "task": "해양오염방지",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 58,
+     "task": "자원보호",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 59,
+     "task": "그 밖에 수산 업무에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 60,
+     "task": "도로관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 61,
+     "task": "접도구역 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 62,
+     "task": "교량·하천 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 63,
+     "task": "재해방제",
+     "citizen_facing": 1
+    },
+    {
+     "no": 64,
+     "task": "건축에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 65,
+     "task": "상·하수도 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 66,
+     "task": "무허가 건축물 단속",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 67,
+     "task": "구획정리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 68,
+     "task": "농촌주택에 관한 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 69,
+     "task": "도시계획에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 70,
+     "task": "주민숙원사업 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 71,
+     "task": "시범지역 개발",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 72,
+     "task": "지역개발",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 73,
+     "task": "소도읍 가꾸기",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 74,
+     "task": "전 국토 공원화운동 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 75,
+     "task": "광고물 관리 및 단속",
+     "citizen_facing": 1
+    },
+    {
+     "no": 76,
+     "task": "식품·공중위생업소 지도관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 77,
+     "task": "신원조회 회보업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 78,
+     "task": "수형인 명표관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  },
+  {
+   "article": "별표[[별표10] 읍면 출장소장의 분장사무]",
+   "article_title": "읍면동(HWP 표)",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "민원사무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 2,
+     "task": "세정사무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "구호사무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 4,
+     "task": "산업사무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "강원특별자치도",
+ "gov": "양양군",
+ "mst": "2102925",
+ "extracted_by": "rescan_national.py (심층 재스캔 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표",
+   "article_title": "Sheet1",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "기획, 심사분석에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 2,
+     "task": "공보, 문화예술 및 문화재관리, 체육지원 및 청소년관리 등 건전생활에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "인사, 서무, 공무원의 소양과 복지 및 복무, 문서, 선거, 교육, 리 행정지도, 보안감사에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "공인관리, 생활민원처리, 민원1회 방문처리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "회계, 재산관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "해수욕장운영관리, 마을관리,",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "복지회관 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "새마을지도자 관리, 새마을문고 및 금고관리, 새마을시설물관리유지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "주민, 노인, 아동, 여성복지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "복지상담실 운영",
+     "citizen_facing": 1
+    },
+    {
+     "no": 11,
+     "task": "국민기초수급자 지원 및 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "의료보호 업무처리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "가정의례 업소지도, 영세모자세대, 소년소녀가장 보호관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "행려병인 및 사망자 처리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "지역자활센터 자활사업 참여",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "환경보존 및 홍보",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "자연보호 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "기초생활보장기금",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "폐기물관리, 쓰레기 종량제 추진, 청소업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 20,
+     "task": "가족관계등록, 주민등록관리, 제증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 21,
+     "task": "민원서류 수발 통제",
+     "citizen_facing": 1
+    },
+    {
+     "no": 22,
+     "task": "전산통신업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "민방위 홍보 및 교육",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 24,
+     "task": "민방위대 자원관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "민방위시설물 유지관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 26,
+     "task": "농작물 한해대책 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "전작물 증산 독려 및 우량종자보급",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "비료 및 농약수급",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 29,
+     "task": "영농자재, 농기계 보급",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 30,
+     "task": "병충해 방제",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 31,
+     "task": "잠업, 축산, 농지, 농지개량수리, 산림, 수렵, 광업업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 32,
+     "task": "양곡수매, 가축방역",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 33,
+     "task": "이륜자동차업무(양양읍 제외)",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 34,
+     "task": "국도 및 주요도로변 정비(양양읍 제외)",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 35,
+     "task": "수해복구 및 방재시설물 점검관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 36,
+     "task": "재해대책 및 재해대책상황실 운영",
+     "citizen_facing": 1
+    },
+    {
+     "no": 37,
+     "task": "재난상황 종합관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 38,
+     "task": "지역단위 재난예방 안전관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 39,
+     "task": "찾아가는 방문상담사업 및 통합서비스 지원",
+     "citizen_facing": 1
+    },
+    {
+     "no": 40,
+     "task": "기타 읍면행정에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1090 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "경상남도",
+ "gov": "함안군",
+ "mst": "2091591",
+ "extracted_by": "rescan_national.py (심층 재스캔 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표",
+   "article_title": "개정후",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "읍면장 출장, 연가 · 병가 · 공가 등 허가",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 2,
+     "task": "소속공무원의 복무관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 3,
+     "task": "당직명령 및 감독",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "소속직원 관내 출장명령",
+     "citizen_facing": 0
+    },
+    {
+     "no": 5,
+     "task": "소속직원 관외 출장명령",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "소속공무원의 복명서 처리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "리의 지도감독",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "소속직원의 사무인계서 처리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 9,
+     "task": "문서의 보존 및 폐지",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "현금 물품의 출납·보관 및 검수",
+     "citizen_facing": 0
+    },
+    {
+     "no": 11,
+     "task": "지정 공공시설과 재산의 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "제 공부의 열람",
+     "citizen_facing": 1
+    },
+    {
+     "no": 13,
+     "task": "직원의 사무 지정",
+     "citizen_facing": 0
+    },
+    {
+     "no": 14,
+     "task": "각종일지 및 대장 정리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "각종재해 상황보고 및 조치",
+     "citizen_facing": 1
+    },
+    {
+     "no": 16,
+     "task": "방재시설물 점검 및 조치",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "재해관련 각종 장비 점검 및 방재물자 비축",
+     "citizen_facing": 1
+    },
+    {
+     "no": 18,
+     "task": "재해사실확인증명 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 19,
+     "task": "소모품 수불",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "각종 위원회 운영",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "각종 민원서류 접수 및 처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 22,
+     "task": "공인관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 23,
+     "task": "이장 재직확인서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 24,
+     "task": "보안업무(비밀문서 관리)",
+     "citizen_facing": 0
+    },
+    {
+     "no": 25,
+     "task": "각종 지시사항 처리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "예산편성 및 배정요구",
+     "citizen_facing": 0
+    },
+    {
+     "no": 27,
+     "task": "각종 공약사업 처리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "감사결과 처리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 29,
+     "task": "적십자회비 수납",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 30,
+     "task": "여론·동향관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 31,
+     "task": "집단민원 처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 32,
+     "task": "선거 및 국민투표",
+     "citizen_facing": 1
+    },
+    {
+     "no": 33,
+     "task": "현수막 신고 접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 34,
+     "task": "취학아동 명부의 작성 및 취학통지서 교부",
+     "citizen_facing": 1
+    },
+    {
+     "no": 35,
+     "task": "취학아동 명부 열람 및 취학통지서 재교부",
+     "citizen_facing": 1
+    },
+    {
+     "no": 36,
+     "task": "국민기초생활보장급여 신청(변경)서접수및조사",
+     "citizen_facing": 1
+    },
+    {
+     "no": 37,
+     "task": "연도별 국민기초생활수급자 실태 조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 38,
+     "task": "국민기초생활수급자 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 39,
+     "task": "생업자금융자대상자 사후관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 40,
+     "task": "이재민 구호비 지급 및 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 41,
+     "task": "자활사업 대상자 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 42,
+     "task": "장제·해산보호비 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 43,
+     "task": "장애인 등록",
+     "citizen_facing": 1
+    },
+    {
+     "no": 44,
+     "task": "장애인생계보조수당 지급 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 45,
+     "task": "장애인증명서 및 수첩 발급(재교부)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 46,
+     "task": "장애인수첩 기재사항 변경신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 47,
+     "task": "장애인자립자금 대여 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 48,
+     "task": "장애인승용차 표지 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 49,
+     "task": "장애인차량 고속도로 통행료 감면신청",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 50,
+     "task": "의료급여 운영 지원 및 의료급여수급자 자격관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 51,
+     "task": "의료보장증의 변경 확인 및 재사용 승인",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 52,
+     "task": "기초생활보장수급권 자, 의료급여수급자 증명서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 53,
+     "task": "모자가정 실태조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 54,
+     "task": "모자가정대상자 증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 55,
+     "task": "매장·화장·개장신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 56,
+     "task": "노인건강진단 대상자 선정 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 57,
+     "task": "청소년지도위원 추천",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 58,
+     "task": "청소년봉사활동 확인서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 59,
+     "task": "요보호아동 발생 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 60,
+     "task": "저소득 부자가정보호대상자 실태 조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 61,
+     "task": "저소득 부자가정보호대상자 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 62,
+     "task": "소년소녀가장세대 실태조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 63,
+     "task": "어린이놀이터 실태조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 64,
+     "task": "어린이집 보육료 감면대상자 실태조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 65,
+     "task": "주민소득지원 및 생활안정기금융자금 회수",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 66,
+     "task": "복지사각지대 발굴 및 조사",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 67,
+     "task": "민간 자원발굴 및 서비스 연계지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 68,
+     "task": "긴급지원사업",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 69,
+     "task": "통합사례관리 및 모니터 케어",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 70,
+     "task": "지역사회보장협의체 구성 및 운영",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 71,
+     "task": "폐기물불법투기단속 및 투기자 추적조사",
+     "citizen_facing": 1
+    },
+    {
+     "no": 72,
+     "task": "쓰레기규격봉투 판매",
+     "citizen_facing": 1
+    },
+    {
+     "no": 73,
+     "task": "대형폐기물 배출신고 및 수거",
+     "citizen_facing": 1
+    },
+    {
+     "no": 74,
+     "task": "재활용 및 쓰레기 분리수거",
+     "citizen_facing": 1
+    },
+    {
+     "no": 75,
+     "task": "부정불량식품 지도 점검",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 76,
+     "task": "국민건강증진사업 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 77,
+     "task": "방역관련사업 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 78,
+     "task": "학교 및 산업체의 보건관련사업 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 79,
+     "task": "하천구역 내 오물투기 및 불법행위 단속",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 80,
+     "task": "접도구역 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 81,
+     "task": "개별공시지가 의견제출 및 이의신청 처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 82,
+     "task": "안전문화정착을 위한 주민홍보",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 83,
+     "task": "각종 재난대비 교육훈련 및 긴급구조 기관간 협조지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 84,
+     "task": "직무검열",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 85,
+     "task": "각종 관급공사 설계",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 86,
+     "task": "출향인사 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 87,
+     "task": "소규모 주민숙원사업 해결 및 각종 주민불편사항 처리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 88,
+     "task": "청사 관리 및 정비",
+     "citizen_facing": 0
+    },
+    {
+     "no": 89,
+     "task": "PC 비밀번호부여 및 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 90,
+     "task": "세목별 과세증명서.납세증명서 등 제증명 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 91,
+     "task": "소유사실확인서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 92,
+     "task": "지방세 관련 재산조회 및 실적증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 93,
+     "task": "취득세 신고납부수리 및 미신고 취득세 부과",
+     "citizen_facing": 1
+    },
+    {
+     "no": 94,
+     "task": "등록면허세 신고납부수리 및 자체세원발생건 부과",
+     "citizen_facing": 1
+    },
+    {
+     "no": 95,
+     "task": "주민세(균등분,재산분)신고납부수리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 96,
+     "task": "주민세(균등분,재산분)조사 및 부과",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 97,
+     "task": "지방소득세(소득분,종업원분,법인세분,특별 징수분)신고납부수리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 98,
+     "task": "지방소득세(소득분,종업원분,법인세분,특별 징수분)조사 및 부과",
+     "citizen_facing": 1
+    },
+    {
+     "no": 99,
+     "task": "지역자원시설세 신고납부수리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 100,
+     "task": "지역자원시설세 조사및부과",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 101,
+     "task": "자동차세부과자료정리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 102,
+     "task": "재산세(토지분,건축물분,주택분)부과자료정리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 103,
+     "task": "개별주택가격조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 104,
+     "task": "체납세 및 일반 납세민원 고지서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 105,
+     "task": "지방세 부과징수 관련 본청 현지조사 수행",
+     "citizen_facing": 1
+    },
+    {
+     "no": 106,
+     "task": "체납자 관리, 체납자 소재 파악 등",
+     "citizen_facing": 1
+    },
+    {
+     "no": 107,
+     "task": "지방세 부과징수 관련 과세자료 열람 및 조회",
+     "citizen_facing": 1
+    },
+    {
+     "no": 108,
+     "task": "무허가 건출물조사 및 부과",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 109,
+     "task": "감액자료 진달",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 110,
+     "task": "균등할 주민세 현지조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 111,
+     "task": "지방세 체납자 압류(부동산 및 차량) 의뢰",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 112,
+     "task": "지방세 체납자 예금 및 급여 등 직장조회 대상자 의뢰",
+     "citizen_facing": 1
+    },
+    {
+     "no": 113,
+     "task": "결손처분(시효소멸분) 자료진달 및 사후관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 114,
+     "task": "불법 건축물 지도",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 115,
+     "task": "주택개량대상자 선정 및 건립확인서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 116,
+     "task": "건축물 기재신청서 처리절차 안내",
+     "citizen_facing": 1
+    },
+    {
+     "no": 117,
+     "task": "불용물품 처리 및 물품관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 118,
+     "task": "세외수입 징수(읍면 발생분)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 119,
+     "task": "농지전용 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 120,
+     "task": "농지개혁법 제19조의 규정에 의한 분배받지 않은 농지 및 상환완료 농지증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 121,
+     "task": "농지취득자격증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 122,
+     "task": "농지원부 열람, 교부 및 등재신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 123,
+     "task": "보조지원 농기계 사후관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 124,
+     "task": "농업회사법인·공동이용조직·쌀전업농 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 125,
+     "task": "불량농약·비료 유통지도 단속",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 126,
+     "task": "실소유자 사실확인서 발급 자격증명 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 127,
+     "task": "농지원부등본 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 128,
+     "task": "실경작 확인신청 접수 처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 129,
+     "task": "이륜자동차 사용신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 130,
+     "task": "시장사용 허가신청 및 사용료 부과,징수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 131,
+     "task": "시장시설물관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 132,
+     "task": "이륜자동차 사용 신고필증 재교부 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 133,
+     "task": "이륜자동차 신고사항 변경신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 134,
+     "task": "이륜자동차 사용폐지 증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 135,
+     "task": "자동차 미소유 확인원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 136,
+     "task": "농지계량계의 지도감독",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 137,
+     "task": "환지 청산금의 지불 및 징수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 138,
+     "task": "농지계량계비 적립금 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 139,
+     "task": "각종 수리시설물 관리 및 정비",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 140,
+     "task": "수리계경비의 부과·조정신청 및 지도감독",
+     "citizen_facing": 1
+    },
+    {
+     "no": 141,
+     "task": "한해장비 관리 및 정비",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 142,
+     "task": "공공근로사업 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 143,
+     "task": "산불예방",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 144,
+     "task": "입산신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 145,
+     "task": "화기 및 인화물질의 소지 등 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 146,
+     "task": "휴경지 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 147,
+     "task": "농작물 병해충 방제",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 148,
+     "task": "농산물 수매",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 149,
+     "task": "농업경영인 신청 및 대상자 선정",
+     "citizen_facing": 1
+    },
+    {
+     "no": 150,
+     "task": "소공원 관리 및 정비 및 시가지 가로화단 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 151,
+     "task": "인구동태의 조사 처리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 152,
+     "task": "인구동태 신고 지연사유서 및 과태료 부과",
+     "citizen_facing": 1
+    },
+    {
+     "no": 153,
+     "task": "주민등록 이의신청 및 재심청구",
+     "citizen_facing": 1
+    },
+    {
+     "no": 154,
+     "task": "주민등록법에 의한 제신고 처리 및 주민등록",
+     "citizen_facing": 1
+    },
+    {
+     "no": 155,
+     "task": "주민등록 과태료 부과·징수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 156,
+     "task": "호적법에 의한 제신고 처리 및 호적",
+     "citizen_facing": 1
+    },
+    {
+     "no": 157,
+     "task": "등·초본발급(단, 법원 제출문서 제외)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 158,
+     "task": "인감신고 및 변경, 개인신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 159,
+     "task": "FAX민원 교부증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 160,
+     "task": "우편민원발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 161,
+     "task": "호적편제",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 162,
+     "task": "수형인명표 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 163,
+     "task": "신원 조회",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 164,
+     "task": "주민등록 전산 비밀번호 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 165,
+     "task": "주민등록 전산자료 대사",
+     "citizen_facing": 1
+    },
+    {
+     "no": 166,
+     "task": "주민등록증 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 167,
+     "task": "민방위 훈련(비상소집훈련 포함)",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 168,
+     "task": "민방위협의회 구성 운영",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 169,
+     "task": "민방위시설 장비관리 점검",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 170,
+     "task": "민방위편성 운영(직장, 지역)",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 171,
+     "task": "민방위대 편입지원(지원자)",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 172,
+     "task": "민방위대 전·출입자 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 173,
+     "task": "민방위대 교육훈련 및 동원유예 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 174,
+     "task": "민방위 교육면제",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 175,
+     "task": "지역민방위대 교육",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 176,
+     "task": "주민신고체제 정비",
+     "citizen_facing": 1
+    },
+    {
+     "no": 177,
+     "task": "주민신고 요원 위·해촉",
+     "citizen_facing": 1
+    },
+    {
+     "no": 178,
+     "task": "인력동원 자원관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 179,
+     "task": "자동차 변경등록 신청 접수 처리(단, 주소변경시)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 180,
+     "task": "노임 체불업체 지도 및 조사보고",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 181,
+     "task": "물가 지도단속 결과보고",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 182,
+     "task": "좋은 업소 선정보고",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 183,
+     "task": "개인서비스업소 카드관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 184,
+     "task": "가격표시제 이행 지도점검",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 185,
+     "task": "경상남도 추천상품(QC) 추천",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 186,
+     "task": "공산품 품질관리 및 원산지 표시단속",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 187,
+     "task": "에너지 절약 추진 및 지도점검",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 188,
+     "task": "계량기 정기검사",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 189,
+     "task": "무단방치 차량 조사보고",
+     "citizen_facing": 0
+    },
+    {
+     "no": 190,
+     "task": "교통안전시설물 현황 파악 및 훼손실태 조사보고",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 191,
+     "task": "벽지노선 및 비수익노선 관리실태 조사보고",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 192,
+     "task": "여객 및 화물자동차 주사무소(차고지) 운영실태조사보고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 193,
+     "task": "법규위반 자동차 과태료(과징금) 징수독려",
+     "citizen_facing": 1
+    },
+    {
+     "no": 194,
+     "task": "고용촉진훈련생 접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 195,
+     "task": "고용촉진훈련생 추천보고",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 196,
+     "task": "공공근로사업장 지도감독",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

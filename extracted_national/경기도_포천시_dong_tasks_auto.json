@@ -1,0 +1,33 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "경기도",
+ "gov": "포천시",
+ "mst": "2008047",
+ "extracted_by": "rescan_national.py (심층 재스캔 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표",
+   "article_title": "읍면동(HWPX 표)",
+   "tasks": [
+    {
+     "no": 261,
+     "task": "174",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 359,
+     "task": "248",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 277,
+     "task": "174",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

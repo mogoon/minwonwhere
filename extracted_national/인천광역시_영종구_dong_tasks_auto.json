@@ -1,0 +1,146 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "인천광역시",
+ "gov": "영종구",
+ "mst": "2145935",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": null,
+  "promulgated": "",
+  "effective": ""
+ },
+ "extracted_by": "annex_national.py (별표 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표[[별표 3]동의 사무전결처리 사항]",
+   "article_title": "동",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "인사·보안·문서·공인관리에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "당직 및 복무지도",
+     "citizen_facing": 0
+    },
+    {
+     "no": 3,
+     "task": "예산편성운영 및 물품구입 등 경리에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "주민자치센터 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "통·반장 위·해촉 관리 및 행정운영",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 6,
+     "task": "동 주민자치회 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "비품·소모품 및 차량 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 8,
+     "task": "주민여론 수집 및 보고",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "주민등록·인감에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 10,
+     "task": "주민등록인구통계",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "제·증명 발급 및 신고, 사실확인, FAX민원 처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 12,
+     "task": "이륜자동차 등 주소지 변경사항의 정리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "각종 구 행사 참가 및 간행(홍보)물 주민 배부",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "법령, 공지사항의 공시 및 공고",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "학력아동의 취학사무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "국민기초생활보장법 업무 및 기타 주민복지 증진 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "찾아가는 보건복지사업",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "의료‧요양 등 통합돌봄지원에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "재해 이재민 발생 보고에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 20,
+     "task": "민방위 편성 및 교육·훈련에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "관내 거주 외국인 전수조사 및 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "그 밖에 구청장 지시사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

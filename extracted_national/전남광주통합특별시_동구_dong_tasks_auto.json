@@ -1,0 +1,230 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "전남광주통합특별시",
+ "gov": "동구",
+ "mst": "2144599",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": "전남광주통합특별시 동구 행정기구 설치 조례 시행규칙",
+  "promulgated": "20260706",
+  "effective": "20260706"
+ },
+ "extracted_by": "extract_national.py (DRF JSON 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "제40조",
+   "article_title": "동장의 직급",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "서무ㆍ인사ㆍ복무 및 공인관리ㆍ문서수발ㆍ비밀문서보관 등 보안관리에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "예산편성ㆍ자금배정요구 및 일상경비(세입세출외 현금 포함) 출납ㆍ결산에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 3,
+     "task": "통ㆍ반 조직운영 및 지도감독에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 4,
+     "task": "주민자치위원회 및 주민자치사업 지원에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "주민자치형 공공서비스 사업에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 6,
+     "task": "반상회 운영 및 동향보고에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 7,
+     "task": "청사 및 차량 유지관리에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 8,
+     "task": "행정사무감사 자료 작성 및 지적사항 처리에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 9,
+     "task": "주민등록에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 10,
+     "task": "인감 및 제증명 발급에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 11,
+     "task": "주민등록 과태료 부과 고지에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 12,
+     "task": "주민등록 인구통계조사에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "가족관계등록관련 출생ㆍ사망신고 수리에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 14,
+     "task": "가족관계등록 과태료 부과 고지에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 15,
+     "task": "인력동원 업무에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "학령 아동조사 및 취학 사무(유예승인, 통지서 교부)에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 17,
+     "task": "사회복지서비스 신청ㆍ접수에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 18,
+     "task": "복지대상자 초기상담 및 복지종합정보 제공ㆍ지원연계에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 19,
+     "task": "국민기초생활보장수급자 쓰레기종량제 봉투 지급에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 20,
+     "task": "복지대상자 사례관리 대상 발굴 및 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "민방위업무 및 민방위훈련에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "농지대장 작성 비치 및 등본 열람 교부에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 23,
+     "task": "자원봉사활동 지원에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 24,
+     "task": "실경작 확인신청 및 발급에 관한 사항",
+     "citizen_facing": 1,
+     "condition": "농촌동"
+    },
+    {
+     "no": 25,
+     "task": "농지이용 실태조사에 관한 사항",
+     "citizen_facing": 0,
+     "condition": "농촌동",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "농어업 재해발생 접수에 관한 사항",
+     "citizen_facing": 1,
+     "condition": "농촌동"
+    },
+    {
+     "no": 27,
+     "task": "농어민 후계자 실태조사에 관한 사항",
+     "citizen_facing": 0,
+     "condition": "농촌동",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "농어민 자녀 학자금 지원에 관한 사항",
+     "citizen_facing": 1,
+     "condition": "농촌동",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 29,
+     "task": "추곡 수매에 관한 사항",
+     "citizen_facing": 1,
+     "condition": "농촌동",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 30,
+     "task": "산불예방 및 진화에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 31,
+     "task": "동정보고회 및 동민의 날 행사에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 32,
+     "task": "재난상황실 운영에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 33,
+     "task": "재해 이재민발생 보고에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 34,
+     "task": "대형 폐기물 접수 및 처리에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 35,
+     "task": "생활환경 정비에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 36,
+     "task": "지역사회 통합돌봄서비스 지원에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 37,
+     "task": "기타 구청장이 지시하는 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

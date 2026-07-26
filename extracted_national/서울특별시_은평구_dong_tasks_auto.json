@@ -1,0 +1,65 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "서울특별시",
+ "gov": "은평구",
+ "mst": "2139375",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": "서울특별시 은평구 행정기구 설치 조례 시행규칙",
+  "promulgated": "20260630",
+  "effective": "20260701"
+ },
+ "extracted_by": "extract_national.py (DRF JSON 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "제58조",
+   "article_title": "동장",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "소속 공무원의 인사ㆍ복무에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "지역 여론 수렴 및 각종 동향보고",
+     "citizen_facing": 0
+    },
+    {
+     "no": 3,
+     "task": "통합민원 등 민원사무의 처리에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 4,
+     "task": "각종 복지 수급자 및 지원 대상자 관리에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "공공일자리 사업 추진에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 6,
+     "task": "주민등록전산에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 7,
+     "task": "민방위 관련 기본계획에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "자치회관 운영에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

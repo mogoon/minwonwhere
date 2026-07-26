@@ -1,0 +1,230 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "서울특별시",
+ "gov": "동대문구",
+ "mst": "2044739",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": "서울특별시 동대문구 행정기구 설치 조례 시행규칙",
+  "promulgated": "20250619",
+  "effective": "20250701"
+ },
+ "extracted_by": "extract_national.py (DRF JSON 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "제53조",
+   "article_title": "동주민센터",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "소속직원의 인사, 복무에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "직인관리 및 문서통제에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "보안업무 및 비밀문서 관리에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "일상경비 지출ㆍ정산에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "청사 및 사무비품 관리에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "통ㆍ반 구역조정 신청, 통장 추천 및 반장 위ㆍ해촉에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 7,
+     "task": "반상회 운영 및 반상회 건의사항 처리에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "동정업무계획 및 보고회 개최에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "각종 동향보고에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 10,
+     "task": "각종 직능단체 조직관리에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "국민기초생활보장수급자 등 복지대상자 신청ㆍ접수 및 초기조사에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 12,
+     "task": "저소득자 지원에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "자활근로사업 관리에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "장애인 등록ㆍ관리에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 15,
+     "task": "저소득 모ㆍ부자가정 관리에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "부녀회 조직관리 및 알뜰시장 운영 등 업무지원에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "노인복지 관련 업무에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "소년ㆍ소녀가정 관리 및 지원에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "청소년 건전 육성 업무지원에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "토지가격 확인원 발급에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 21,
+     "task": "주민등록신고 등 각종 증명 발급에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 22,
+     "task": "주민등록 전산관련 업무 및 FAX 민원 처리에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 23,
+     "task": "취학아동 명부작성 및 취학대상자 전ㆍ출입 관리에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 24,
+     "task": "출생 및 사망(상속) 신고, 11호 민원처리에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 25,
+     "task": "가족관계의 등록 과태료 처분에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 26,
+     "task": "인감신고(개인, 신규) 및 증명발급(본인, 위임), 외국인 인감관리에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 27,
+     "task": "지방세, 재산세, 세목별 납세증명 및 비과세 증명 발급에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 28,
+     "task": "자동차등록증 주소지 변경에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 29,
+     "task": "민방위 관련 기본계획 수립에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 30,
+     "task": "민방위대 조직편성, 자원관리 및 교육훈련에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 31,
+     "task": "인력동원 대상자 관리 및 주민신고망 조직 운영에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 32,
+     "task": "시책ㆍ수혜사업 관련 신청 및 홍보에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 33,
+     "task": "주민자치센터 운영 및 시설관리에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 34,
+     "task": "주민자치(위원)회 조직관리에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 35,
+     "task": "관내 지역순찰(가로환경, 청소 등)에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 36,
+     "task": "폐기물 무단투기 단속에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 37,
+     "task": "마을사업 추진 및 마을자원 조사 등에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 38,
+     "task": "각종 복지대상자에 대한 심층상담, 현장 방문, 사후관리에 관한 사항",
+     "citizen_facing": 1
+    }
+   ]
+  }
+ ]
+}

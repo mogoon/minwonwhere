@@ -1,0 +1,260 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "충청북도",
+ "gov": "진천군",
+ "mst": "2080869",
+ "extracted_by": "rescan_national.py (심층 재스캔 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표",
+   "article_title": " 읍  면(7)",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "복무",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "민원서류",
+     "citizen_facing": 1
+    },
+    {
+     "no": 3,
+     "task": "일반문서 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 4,
+     "task": "사무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "포상",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "복무",
+     "citizen_facing": 0
+    },
+    {
+     "no": 7,
+     "task": "인사",
+     "citizen_facing": 0
+    },
+    {
+     "no": 8,
+     "task": "문서관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "계획운영",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "회의",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "감 독",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "선거 및 투표",
+     "citizen_facing": 1
+    },
+    {
+     "no": 13,
+     "task": "회계",
+     "citizen_facing": 0
+    },
+    {
+     "no": 14,
+     "task": "주민자치",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "교육",
+     "citizen_facing": 1,
+     "condition": "취학아동에 한함",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "민방위",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "환경",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "가족관계등록",
+     "citizen_facing": 1
+    },
+    {
+     "no": 19,
+     "task": "주민등록",
+     "citizen_facing": 1
+    },
+    {
+     "no": 20,
+     "task": "제증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 21,
+     "task": "인구동태",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "사회복지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "복지사각지대",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 24,
+     "task": "찾아가는 복지상담",
+     "citizen_facing": 1
+    },
+    {
+     "no": 25,
+     "task": "통합사례관리사업",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "민관협력체계",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "지역사회자원관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "위생",
+     "citizen_facing": 1
+    },
+    {
+     "no": 29,
+     "task": "문화체육",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 30,
+     "task": "지방세",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 31,
+     "task": "농정",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 32,
+     "task": "양정",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 33,
+     "task": "농지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 34,
+     "task": "경제투자",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 35,
+     "task": "하천도로",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 36,
+     "task": "재해재난 대책",
+     "citizen_facing": 1
+    },
+    {
+     "no": 37,
+     "task": "지역개발, 교통",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 38,
+     "task": "광고물 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 39,
+     "task": "산림",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 40,
+     "task": "축산",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 41,
+     "task": "원예특작",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 42,
+     "task": "건축",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 43,
+     "task": "이륜 자동차",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

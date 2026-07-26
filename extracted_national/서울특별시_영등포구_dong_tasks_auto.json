@@ -1,0 +1,329 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "서울특별시",
+ "gov": "영등포구",
+ "mst": "2098869",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": "서울특별시 영등포구 행정기구 설치 조례 시행규칙",
+  "promulgated": "20251226",
+  "effective": "20260101"
+ },
+ "extracted_by": "extract_national.py (DRF JSON 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "제57조",
+   "article_title": "분장사무",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "소속 직원의 인사, 복무에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "직인 관리 및 문서 통제",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "보안 업무 및 비밀문서 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "일상경비 지출 및 정산",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "청사 관리 및 사무비품 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "통·반장 위·해촉 및 반의 구역 조정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "반상회 운영 및 반상회 건의 사항 처리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "동정 업무 계획 및 보고회 개최",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "시민 표창 대상자 발굴 상신",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "동민 여론 조사 및 각종 동향 보고",
+     "citizen_facing": 0
+    },
+    {
+     "no": 11,
+     "task": "주민자치(위원)회 조직관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "새마을 지도자 및 바르게 살기 협의회 조직 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "국민 운동 단체 행사 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "동 체육회 관리 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "국민기초 생활보장 수급 신청자 상담 및 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 16,
+     "task": "저소득 시민 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "의료 급여 대상자 신청자 접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 18,
+     "task": "작은 도서관 운영 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "장애인 등록·관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 20,
+     "task": "모·부자가정 조사 및 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "부녀회 관리 및 알뜰시장 운영 등 업무 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "노인복지 관련 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "도·농간 자매 결연 사업 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 24,
+     "task": "주민등록에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 25,
+     "task": "주민등록 전산 관련 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 26,
+     "task": "취학 아동 명부 작성 및 취학 대상자 전·출입 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "출생 및 사망신고, 정부 24시 민원 처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 28,
+     "task": "가족관계등록부 과태료 처분",
+     "citizen_facing": 1
+    },
+    {
+     "no": 29,
+     "task": "인감신고(개인, 신규) 및 증명 발급(본인, 위임)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 30,
+     "task": "지방세, 재산세 세목별 납세증명 및 비과세 증명 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 31,
+     "task": "민방위대 조직 편성, 자원 관리 및 교육 훈련",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 32,
+     "task": "인력동원 대상자 관련 및 주민 신고망 조직 운영",
+     "citizen_facing": 1
+    },
+    {
+     "no": 33,
+     "task": "행정감사 자료 작성",
+     "citizen_facing": 0
+    },
+    {
+     "no": 34,
+     "task": "감사 지적 사항 처리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 35,
+     "task": "공휴일 재택근무 및 비상시 근무체제 유지",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 36,
+     "task": "특수 시책 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 37,
+     "task": "통장 자녀 장학금 지급 대상자 추천",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 38,
+     "task": "문서관리(보존, 파기)",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 39,
+     "task": "인증기 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 40,
+     "task": "어디서나 및 우편민원 처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 41,
+     "task": "행정 정보 공개",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 42,
+     "task": "세외수입 징수 결정 및 감액",
+     "citizen_facing": 1
+    },
+    {
+     "no": 43,
+     "task": "구인 구직 및 고용 촉진 훈련 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 44,
+     "task": "대형생활폐기물 신고 접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 45,
+     "task": "자치회관 운영 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 46,
+     "task": "자치회관 프로그램 개발 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 47,
+     "task": "자치회관 시설관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 48,
+     "task": "주민자치(위원)회 운영지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 49,
+     "task": "자치회관 자원봉사자 모집·관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 50,
+     "task": "자치회관 홈페이지 운영 및 관리, 홍보",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 51,
+     "task": "자치회관 활성화 관련 소 축제 개최 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 52,
+     "task": "폐기물 무단투기 지도·단속에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 53,
+     "task": "이면도로(12m 이하) 청소 및 각종 청소 민원 처리에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 54,
+     "task": "재활용품 수집·운반 업무에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 55,
+     "task": "각종 복지 대상자에 대한 심층 상담, 현장방문, 사후관리",
+     "citizen_facing": 1
+    }
+   ]
+  }
+ ]
+}

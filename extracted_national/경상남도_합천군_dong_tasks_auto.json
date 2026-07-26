@@ -1,0 +1,107 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "경상남도",
+ "gov": "합천군",
+ "mst": "2054735",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": null,
+  "promulgated": "",
+  "effective": ""
+ },
+ "extracted_by": "annex_national.py (별표 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표[[별표 3] 읍ㆍ면의 전결처리사항]",
+   "article_title": "읍면사무소",
+   "tasks": [
+    {
+     "no": 5,
+     "task": "리반 지도.감독",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 6,
+     "task": "일지 및 대장정리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "문서관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "통합방위지원본부 운영",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "보안업무",
+     "citizen_facing": 0
+    },
+    {
+     "no": 10,
+     "task": "공인관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 11,
+     "task": "재산관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "계약 및 회계업무",
+     "citizen_facing": 0
+    },
+    {
+     "no": 13,
+     "task": "선거업무 지원",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "취학아동 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "통계일반",
+     "citizen_facing": 0
+    },
+    {
+     "no": 16,
+     "task": "문화관련 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "소모품 수불",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "바르게살기",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "자원봉사지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

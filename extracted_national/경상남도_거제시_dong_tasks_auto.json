@@ -1,0 +1,393 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "경상남도",
+ "gov": "거제시",
+ "mst": "2081455",
+ "extracted_by": "rescan_national.py (심층 재스캔 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표",
+   "article_title": "면동",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "지역단위 각종행사 및 의전",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 2,
+     "task": "행정사무 인계·인수",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "소속직원의 출장명령 및 휴가(연가·병가)승인",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "소속직원의 비상소집 등 복무지도·감독",
+     "citizen_facing": 0
+    },
+    {
+     "no": 5,
+     "task": "소속직원의 사무분장",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "당직명령 및 지도·감독",
+     "citizen_facing": 0
+    },
+    {
+     "no": 7,
+     "task": "각종 지시사항에 대한 세부추진계획 수립.시행",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "공인관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 9,
+     "task": "기록물 보존 및 관리에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 10,
+     "task": "상급기관의 감사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "주민자치위원회 구성 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "이·통·반의 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "이·통장 자녀장학금 대상자 추천",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "여론 및 동향보고",
+     "citizen_facing": 0
+    },
+    {
+     "no": 15,
+     "task": "선거 및 주민투표",
+     "citizen_facing": 1
+    },
+    {
+     "no": 16,
+     "task": "적십자회비 모금대행",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "일용인부 사역",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "지역단위 기관·단체의 육성·지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "주민등록·인감·가족관계 ·지적사무의 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 20,
+     "task": "전시 및 비상대책 업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "민방위·인력동원자원의 사무에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "각종 민원서류 처리에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 23,
+     "task": "예산 및 회계관리, 각종 물품관리에 관한 업무",
+     "citizen_facing": 0
+    },
+    {
+     "no": 24,
+     "task": "각종 물품·장비·소모품 관리에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "청사 및 시설물 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 26,
+     "task": "행정전산화 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "국민기초생활보장 신청 접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 28,
+     "task": "경로연금 신청 접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 29,
+     "task": "국민기초생활보장수급자 구호 및 의료보호사업",
+     "citizen_facing": 1
+    },
+    {
+     "no": 30,
+     "task": "장애인등록 업무에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 31,
+     "task": "장애인·노인·여성·아동·청소년 복지 증진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 32,
+     "task": "재해구호 및 취로사업",
+     "citizen_facing": 1
+    },
+    {
+     "no": 33,
+     "task": "매장·화장·개장신고 수리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 34,
+     "task": "자원봉사활동 지원에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 35,
+     "task": "방치차량에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 36,
+     "task": "도시계획관련 주민의견 보고",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 37,
+     "task": "각종 건설·도로·하수사업 대상지 조사 및 도급시행",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 38,
+     "task": "재해예방",
+     "citizen_facing": 1
+    },
+    {
+     "no": 39,
+     "task": "상수도 가구분할적용 신고처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 40,
+     "task": "간이상수도 급수중단에 따른 비상공급대책 수립",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 41,
+     "task": "공공근로사업 시행",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 42,
+     "task": "지방세에 관한 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 43,
+     "task": "체납세(100만원이하)관리에 관한 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 44,
+     "task": "세외수입 부과 징수 및 체납독려",
+     "citizen_facing": 1
+    },
+    {
+     "no": 45,
+     "task": "주민 편의시책 발굴 및 민원제도 개선",
+     "citizen_facing": 1
+    },
+    {
+     "no": 46,
+     "task": "적령아동 취학사무 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 47,
+     "task": "농지에 관한 사무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 48,
+     "task": "농작물 피해상황 보고 및 피해복구",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 49,
+     "task": "원예특작에 관한 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 50,
+     "task": "농어촌 특별지원사업에 관한 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 51,
+     "task": "축산에 관한 업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 52,
+     "task": "논농업 직불제",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 53,
+     "task": "농기계 수급실태 조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 54,
+     "task": "하·추곡 수매물량 배정 및 지도 감독",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 55,
+     "task": "수리시설물 유지 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 56,
+     "task": "입산신고, 산불예방 지도단속",
+     "citizen_facing": 1
+    },
+    {
+     "no": 57,
+     "task": "소규모공원 조성 및 유지관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 58,
+     "task": "자율방역활동 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 59,
+     "task": "수질검사용 지하수 채수 및 봉인처리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 60,
+     "task": "주택임대차 계약서 확정일자 부여",
+     "citizen_facing": 1
+    },
+    {
+     "no": 61,
+     "task": "고용촉진훈련 참여 신청에 관한 사무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 62,
+     "task": "대형폐기물 배출 신청서 접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 63,
+     "task": "옥외광고물 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 64,
+     "task": "불법광고물 지도 단속 및 보고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 65,
+     "task": "신규 급수신청 접수(40mm 미만)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 66,
+     "task": "불법 도로점용 지도 및 보고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 67,
+     "task": "생활주변환경 청결관리 계획수립 및 결과보고",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 68,
+     "task": "주택임대차계약 신고 관련 권한",
+     "citizen_facing": 1
+    }
+   ],
+   "scope_cond": [
+    "unit_list",
+    "[\"면동\"]"
+   ]
+  }
+ ]
+}

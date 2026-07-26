@@ -1,0 +1,16 @@
+# 환경/캐시
+.venv/
+.wrangler/
+__pycache__/
+node_modules/
+.DS_Store
+
+# 빌드 산출물 (build_db.sh로 재생성)
+test.db
+
+# 로그
+*.log
+*.err
+
+# 구버전 스냅샷 백업
+files.zip

@@ -1,0 +1,190 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "강원특별자치도",
+ "gov": "정선군",
+ "mst": "2091785",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": null,
+  "promulgated": "",
+  "effective": ""
+ },
+ "extracted_by": "annex_national.py (별표 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표[[별표 4] 읍면 업무 분장표 (제1]",
+   "article_title": "별표 4(읍면)",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "서무, 인사, 선거, 보안업무, 직원의 소양(교육)과 복지, 문서관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "통계, 공보, 문화, 예술 및 관광, 문화재 보호관리, 체육행사",
+     "citizen_facing": 0
+    },
+    {
+     "no": 3,
+     "task": "기획, 심사분석, 시책업무, 법제, 국민운동 지원",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 4,
+     "task": "여론, 동향, 각종 지시사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 5,
+     "task": "회계, 물품관리, 국채, 기부금품 통제, 선전",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "지방세 및 세외수입 부과징수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 7,
+     "task": "비과세 및 감면분 사후관리, 주택 가격·공시지가 조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "군유재산의 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "사회 및 여성, 청소년 등의 복지에 관한 사항, 기초생활수급자 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "복지허브화 관련 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "매화장에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "청소, 환경관리, 자연보호, 수질보전",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "제적, 가족관계, 주민등록, 주민전산, 제증명, 인감",
+     "citizen_facing": 1
+    },
+    {
+     "no": 14,
+     "task": "외국인등록 주한 체류기간 연장허가",
+     "citizen_facing": 1
+    },
+    {
+     "no": 15,
+     "task": "범죄자, 파산자의 대장에 관한 사무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "농지, 관정 및 수리시설물 관리, 경지정리, 농토배양, 농기계",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "수도작, 전작, 특작, 원예, 산림, 잠업, 양정",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "지역경제활성화 추진, 물가안정, 저축증대",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "소비자보호, 시장관리, 물가조사.조절, 불량.불법공산품 유통단속",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "노정업무, 기업체관리, 에너지원 판매업체 지도감독, 운수, 교통",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "주요도로변 환경정비",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "건축 및 토목공사, 도로(교량) 및 하천관리, 재해대책",
+     "citizen_facing": 1
+    },
+    {
+     "no": 23,
+     "task": "광고물관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 24,
+     "task": "도시계획, 공원, 취약시설 관리, 농촌주택 개량, 기타 지역개발사업",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "국토 및 자연자원의 보전.이용.개발과 시설자연재해의 방재대책",
+     "citizen_facing": 1
+    },
+    {
+     "no": 26,
+     "task": "소규모시설물 관리, 농로",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "경보시설의 유지관리 등 경보체계의 확립",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "통합방위지원본부 운영에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 29,
+     "task": "민방위 업무에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 30,
+     "task": "그 밖의 읍.면 소관사무중 재무, 지적, 토지, 복지, 환경, 민원, 산업, 상공, 건설, 병무업무에 관한 사항",
+     "citizen_facing": 1
+    }
+   ]
+  }
+ ]
+}

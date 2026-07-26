@@ -1,0 +1,351 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "전남광주통합특별시",
+ "gov": "광산구",
+ "mst": "2148489",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": "전남광주통합특별시 광산구 행정기구 설치 조례 시행규칙",
+  "promulgated": "20260630",
+  "effective": "20260701"
+ },
+ "extracted_by": "extract_national.py (DRF JSON 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "제60조",
+   "article_title": "분장사무",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "서무ㆍ인사ㆍ복무 및 공인관리ㆍ문서수발ㆍ비밀문서보관 등 보안 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "예산편성ㆍ자금배정요구 및 일상경비(세입세출외 현금 포함) 출납ㆍ결산",
+     "citizen_facing": 0
+    },
+    {
+     "no": 3,
+     "task": "통ㆍ반 조직운영 및 지도감독",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 4,
+     "task": "주민자치회 및 주민자치센터 운영지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "여론동향보고 및 관리에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "동 미래발전계획 수립 및 주민자치 활동 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "청사 유지관리 및 차량 유지관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 8,
+     "task": "행정감사 자료 작성 및 지적사항 처리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 9,
+     "task": "주민등록에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 10,
+     "task": "인감 및 제증명 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 11,
+     "task": "주민등록 과태료 부과 고지",
+     "citizen_facing": 1
+    },
+    {
+     "no": 12,
+     "task": "주민등록 인구통계조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "인력동원 업무에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "학령 아동조사 및 취학사무(유예승인, 통지서 교부)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 15,
+     "task": "방역소독",
+     "citizen_facing": 1,
+     "condition": "농촌동",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "불법 대형폐기물 처리(본청 협조처리)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 17,
+     "task": "공중화장실 점검 및 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "민방위업무 및 민방위훈련에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "지역실업자 직업훈련 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 20,
+     "task": "양수기 보관 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "자원봉사활동 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "국경일 국기 게양 계도",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "자경증명 확인신청 및 발급",
+     "citizen_facing": 1,
+     "condition": "농촌동"
+    },
+    {
+     "no": 24,
+     "task": "농지대장 작성 비치 및 등본 열람 교부",
+     "citizen_facing": 1
+    },
+    {
+     "no": 25,
+     "task": "농지취득자격증명 발급",
+     "citizen_facing": 1,
+     "condition": "농촌동"
+    },
+    {
+     "no": 26,
+     "task": "농지이용 실태조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "농어업 재해발생 신고 및 조사",
+     "citizen_facing": 1,
+     "condition": "농지소재지 동에 한함"
+    },
+    {
+     "no": 28,
+     "task": "농어민 후계자 실태조사",
+     "citizen_facing": 0,
+     "condition": "농촌동",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 29,
+     "task": "농어민 자녀 학자금 지원",
+     "citizen_facing": 1,
+     "condition": "농촌동",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 30,
+     "task": "공공비축미 매입",
+     "citizen_facing": 0,
+     "condition": "농촌동",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 31,
+     "task": "농기계 수량 조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 32,
+     "task": "산불 예방 및 진화",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 33,
+     "task": "거주자 우선 주차제 신청",
+     "citizen_facing": 1,
+     "condition": "도시동"
+    },
+    {
+     "no": 34,
+     "task": "동정보고회 및 동민의 날 행사",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 35,
+     "task": "자율방범대 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 36,
+     "task": "재난상황실 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 37,
+     "task": "재해 이재민 발생 보고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 38,
+     "task": "불법쓰레기 수거ㆍ소각 지도ㆍ단속",
+     "citizen_facing": 1
+    },
+    {
+     "no": 39,
+     "task": "공한지 청소",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 40,
+     "task": "불법광고물 정비 및 주민참여형 불법광고물 수거보상제 운영",
+     "citizen_facing": 1
+    },
+    {
+     "no": 41,
+     "task": "매ㆍ화장 신고에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 42,
+     "task": "통합조사대상자 초기상담, 조사요청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 43,
+     "task": "중점관리대상자 초기상담",
+     "citizen_facing": 1
+    },
+    {
+     "no": 44,
+     "task": "복지대상자 사례관리(상담, 대상선정 및 본청요청)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 45,
+     "task": "복지급여대상자 자격관리(자격변동사항의 본청보고)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 46,
+     "task": "사회복지서비스대상자 신청, 조사, 결정요청, 사후관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 47,
+     "task": "국민기초생활보장수급자에 관한 업무(사회복지서비스 및 급여제공ㆍ변경 신청 접수, 제증명 발급, 정부양곡신청 접수 등 관련 민원안내)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 48,
+     "task": "차상위계층에 관한 업무(사회복지서비스 및 급여제공ㆍ변경 신청 접수, 제증명 발급, 정부양곡신청 접수 등 관련 민원안내)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 49,
+     "task": "국민기초생활보장수급자 쓰레기 종량제봉투 지급에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 50,
+     "task": "여성 및 아동복지에 관한 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 51,
+     "task": "노인 복지에 관한 업무(노인일자리 및 기초연금 접수, 경로당 업무 지원 등)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 52,
+     "task": "장애인 복지에 관한 업무(장애인 등록 및 변동관리, 복지카드 발급 및 관리, 장애인자동차표지 발급 및 관리, 장애인복지 민원접수 처리 등)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 53,
+     "task": "동 지역사회보장협의체 운영 지원 및 특화사업 추진에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 54,
+     "task": "각종 감면대상지 확인 및 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 55,
+     "task": "지방세 제증명(납세증명서, 세목별과세 증명서, 주택가격 확인서 등) 발급에 관한사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 56,
+     "task": "공립 작은도서관 운영에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 57,
+     "task": "공유주차장 활성화 지원에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 58,
+     "task": "주민자치형 공공서비스 사업 추진에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 59,
+     "task": "동 청사 내 무인민원발급기 관리에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

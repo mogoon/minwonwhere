@@ -1,0 +1,518 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "충청남도",
+ "gov": "아산시",
+ "mst": "2097847",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": null,
+  "promulgated": "",
+  "effective": ""
+ },
+ "extracted_by": "annex_national.py (별표 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표[(별표 1)~(별표 13)]",
+   "article_title": "읍면동",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "직원복무 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "사무관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "보안업무",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "문서관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "청사 및 물품관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "이·통·반장 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "주민자치센터",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "평생학습센터 운영 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "각종 단체, 협의회 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "국·도·시정 홍보",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "동향 및 현안사항 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 12,
+     "task": "각종 자료제출",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "선거에 관한 업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "문화·체육 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "예산에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "세외수입의 징수 결정 및 감액 결정",
+     "citizen_facing": 1
+    },
+    {
+     "no": 17,
+     "task": "공사계약",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "사회복지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "장애인 복지",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "한부모 가정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "노인복지",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "아동복지",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "공공근로 신청 접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 24,
+     "task": "환경관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "방역일지",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "이륜차 등록 및 변경 등록",
+     "citizen_facing": 1
+    },
+    {
+     "no": 27,
+     "task": "농정업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "산불예방대책 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 29,
+     "task": "공원관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 30,
+     "task": "축산업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 31,
+     "task": "민방위 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 32,
+     "task": "건설업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 33,
+     "task": "지방세 제증명 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 34,
+     "task": "민원업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 35,
+     "task": "인감업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 36,
+     "task": "주민등록업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 37,
+     "task": "취학아동",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 38,
+     "task": "가족관계등록부 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 39,
+     "task": "통계업무",
+     "citizen_facing": 0
+    },
+    {
+     "no": 1,
+     "task": "직원복무 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "사무관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "보안업무",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "문서관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "청사 및 물품관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "이·반장 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "주민자치센터",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "평생학습센터 운영 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "각종 단체, 협의회 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "국·도·시정 홍보",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "동향 및 현안사항 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 12,
+     "task": "각종 자료제출",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "선거에 관한 업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "문화·체육 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "예산편성요구서 제출",
+     "citizen_facing": 0
+    },
+    {
+     "no": 16,
+     "task": "예산 및 자금배정요구서 제출",
+     "citizen_facing": 0
+    },
+    {
+     "no": 17,
+     "task": "세외수입의 징수 결정 및 감액 결정",
+     "citizen_facing": 1
+    },
+    {
+     "no": 18,
+     "task": "세입세출외 현금 출납 업무",
+     "citizen_facing": 0
+    },
+    {
+     "no": 19,
+     "task": "예산집행 품의",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "공사감독관 임명",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "공사 착공계 및 준공계 처리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "설계변경",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "공사 기성부분 및 준공검사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 24,
+     "task": "공사감독관 조서",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "공사 하자검사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "물품검수",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "사회복지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "장애인 복지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 29,
+     "task": "한부모 가정",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 30,
+     "task": "노인복지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 31,
+     "task": "아동복지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 32,
+     "task": "공공근로 신청 접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 33,
+     "task": "환경관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 34,
+     "task": "방역일지",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 35,
+     "task": "이륜차 등록 및 변경 등록",
+     "citizen_facing": 1
+    },
+    {
+     "no": 36,
+     "task": "농정업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 37,
+     "task": "공원관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 38,
+     "task": "산불예방대책 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 39,
+     "task": "축산업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 40,
+     "task": "민방위 업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 41,
+     "task": "건설업무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 42,
+     "task": "지방세 제증명 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 43,
+     "task": "민원업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 44,
+     "task": "인감업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 45,
+     "task": "주민등록업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 46,
+     "task": "취학아동",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 47,
+     "task": "가족관계등록부 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 48,
+     "task": "통계업무",
+     "citizen_facing": 0
+    }
+   ],
+   "scope_cond": [
+    "unit_list",
+    "[\"읍면동\"]"
+   ]
+  }
+ ]
+}

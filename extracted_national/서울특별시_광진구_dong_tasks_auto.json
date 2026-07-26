@@ -1,0 +1,217 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "서울특별시",
+ "gov": "광진구",
+ "mst": "2115797",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": "서울특별시 광진구 행정기구 설치 조례 시행규칙",
+  "promulgated": "20260320",
+  "effective": "20260320"
+ },
+ "extracted_by": "extract_national.py (DRF JSON 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "제48조",
+   "article_title": "동주민센터",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "동행정업무계획 및 보고회 개최",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 2,
+     "task": "소속직원의 관리(배치, 복무 등)",
+     "citizen_facing": 0
+    },
+    {
+     "no": 3,
+     "task": "비품 및 청사관리에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "관인관리 및 문서통제에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "제경비 및 일상경비 지출 정산에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 6,
+     "task": "각종 지시사항 처리 및 동향보고",
+     "citizen_facing": 0
+    },
+    {
+     "no": 7,
+     "task": "각종 동 위원회, 협의회, 단체 등 조직의 운영 관리 및 지원에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "반상회 운영 및 반상회 건의사항 접수 전달",
+     "citizen_facing": 1
+    },
+    {
+     "no": 9,
+     "task": "통ㆍ반의 구역조정 및 통장 위ㆍ해촉 승인요청, 반장 해촉 등 통 반장 관리에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "양수기 등 수방장비 유지관리 및 수방ㆍ제설대책에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "주민등록 등ㆍ초본, 인감(본인서명사실)증명, 지방세 증명, 어디서나민원 처리 등 각종 제 증명 발급에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 12,
+     "task": "주민등록 전출ㆍ입, 주민등록 제신고, 과태료, 증발급, 주민등록 전산관리, 확정일자 부여, 취학아동 명부작성 등 주민등록에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 13,
+     "task": "출생ㆍ사망신고, 가족관계등록과태료, 24호 민원사무 처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 14,
+     "task": "인증기(수수료) 및 무인민원발급기 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 15,
+     "task": "민방위대 조직 편성, 교육훈련, 인력동원 등 민방위업무에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "지방세고지서 재발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 17,
+     "task": "대형 생활폐기물 처리신청(스티커 발부)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 18,
+     "task": "각종 상훈대상자 발굴 추천",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "도ㆍ농간 자매결연 사업",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "종합순찰 및 처리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "자치회관 운영 및 주민자치회 지원에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "자원봉사캠프 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "마을복지자원 조사, 관리 및 연계",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 24,
+     "task": "마을공동체 및 복지공동체 사업 활성화",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "지역사회보장협의체 운영 및 행사 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "각종 복지대상자에 대한 심층상담, 현장방문, 사후관리 등에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 27,
+     "task": "국민기초생활보장 수급권자, 장애인, 한부모 가족, 노인, 저소득층 지원 등 사회 및 가정복지에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "복지, 보건, 고용, 주거, 평생교육, 생활체육, 문화관광 등 주민생활지원서비스에 대한 종합적인 정보제공, 상담 및 관련기관 의뢰, 연결 등에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 29,
+     "task": "국민기초생활보장수급권자 변경신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 30,
+     "task": "복지사각지대 발굴 및 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 31,
+     "task": "의료급여대상자 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 32,
+     "task": "청소년 건전육성 업무지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 33,
+     "task": "복지플래너 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 34,
+     "task": "동 단위 사례관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 35,
+     "task": "돌봄SOS사업[제46조에서 이동 ]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

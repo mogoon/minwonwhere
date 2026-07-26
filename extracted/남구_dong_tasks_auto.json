@@ -1,0 +1,299 @@
+{
+ "schema_version": "0.1-auto",
+ "gov": "남구",
+ "mst": "2142025",
+ "extracted_by": "extract_jo.py (기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "제51조",
+   "article_title": "분장사무",
+   "intro": " \n        제51조(분장사무) 동장은 다음 사항을 분장한다.   \n        \n      1. 서무ㆍ인사ㆍ복무 및 공인관리ㆍ문서수발ㆍ비밀문서보관 등 보안 관리   \n      2. 예산편성ㆍ자금배정요구 및",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "서무ㆍ인사ㆍ복무 및 공인관리ㆍ문서수발ㆍ비밀문서보관 등 보안 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "예산편성ㆍ자금배정요구 및 일상경비(세입세출 외 현금 포함)출납ㆍ결산",
+     "citizen_facing": 0
+    },
+    {
+     "no": 3,
+     "task": "통ㆍ반 조직운영 및 지도감독",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 4,
+     "task": "주민자치위원회 지원에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "주민자치사업 지원(프로그램 운영 등)",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 6,
+     "task": "반상회 운영 및 동향보고",
+     "citizen_facing": 0
+    },
+    {
+     "no": 7,
+     "task": "청사 및 차량ㆍ시설물 유지관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 8,
+     "task": "행정감사 자료 작성 및 지적사항 처리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 9,
+     "task": "주민등록에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 10,
+     "task": "인감 및 제증명 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 11,
+     "task": "주민등록 과태료 부과 고지",
+     "citizen_facing": 1
+    },
+    {
+     "no": 12,
+     "task": "주민등록 인구통계조사",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "출생ㆍ사망신고 수리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 14,
+     "task": "가족관계 등록 과태료 부과 고지",
+     "citizen_facing": 1
+    },
+    {
+     "no": 15,
+     "task": "인력동원 업무에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "학령 아동조사 및 취학 사무(취학통지서 교부)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 17,
+     "task": "쓰레기 불법투기 지도단속 및 처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 18,
+     "task": "취약지, 공한지, 골목길 등 청소",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "청소민원 접수처리 및 대주민 홍보사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 20,
+     "task": "국민기초생활보장수급자 쓰레기종량제 봉투 지급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 21,
+     "task": "민방위업무 및 민방위훈련에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "농지원부 작성 비치 및 등본 열람 교부",
+     "citizen_facing": 1
+    },
+    {
+     "no": 23,
+     "task": "고용촉진훈련 접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 24,
+     "task": "국경일 국기 게양 계도",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "실경작 확인신청 및 발급(농촌동)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 26,
+     "task": "농지이용 실태조사(농촌동)",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "농어업 재해발생 접수(농촌동)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 28,
+     "task": "농어민 후계자 실태조사(농촌동)",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 29,
+     "task": "농어민 자녀 학자금 지원(농촌동)",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 30,
+     "task": "추곡 수매(농촌동)",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 31,
+     "task": "산불예방 및 진화",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 32,
+     "task": "동정 보고회 및 동민의 날 행사",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 33,
+     "task": "자율방범대 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 34,
+     "task": "재난상황실 운영",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 35,
+     "task": "재해 이재민발생 보고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 36,
+     "task": "불법광고물 정비(폭 10m이하 이면도로)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 37,
+     "task": "동 특수시책 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 38,
+     "task": "주민생활지원서비스에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 39,
+     "task": "자활사업 참여자 및 사업장 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 40,
+     "task": "경로위안행사 관련 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 41,
+     "task": "등록장애인 신청ㆍ접수ㆍ처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 42,
+     "task": "복지카드ㆍ보호자카드ㆍ할인카드ㆍ자동차표지 접수 및 교부",
+     "citizen_facing": 1
+    },
+    {
+     "no": 43,
+     "task": "장애인재활보조기구 신청접수 본청 담당부서 통보",
+     "citizen_facing": 1
+    },
+    {
+     "no": 44,
+     "task": "급식지원 아동조사",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 45,
+     "task": "영구임대주택 입주신청 접수 및 의뢰",
+     "citizen_facing": 1
+    },
+    {
+     "no": 46,
+     "task": "이웃돕기성금 모금 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 47,
+     "task": "개장신고 접수 처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 48,
+     "task": "노인일자리 사업 신청 접수 본청 담당부서 통보",
+     "citizen_facing": 1
+    },
+    {
+     "no": 49,
+     "task": "아동급식사업 식권배부",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 50,
+     "task": "정부양곡지급 신청 접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 51,
+     "task": "복지사각지대 발굴, 찾아가는 복지상담, 통합사례관리, 동 지역사회보장협의체 운영에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 52,
+     "task": "그 밖에 구청장이 지시하는 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

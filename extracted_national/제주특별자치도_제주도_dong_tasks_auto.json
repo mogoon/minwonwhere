@@ -1,0 +1,45 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "제주특별자치도",
+ "gov": "제주도",
+ "mst": "unknown",
+ "extracted_by": "rescan_national.py (심층 재스캔 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표",
+   "article_title": "별표12",
+   "tasks": [
+    {
+     "no": 150,
+     "task": "1469",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 465,
+     "task": "252",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 151,
+     "task": "108",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 358,
+     "task": "159",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 320,
+     "task": "122",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

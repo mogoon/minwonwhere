@@ -1,0 +1,208 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "서울특별시",
+ "gov": "서대문구",
+ "mst": "2107573",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": "서울특별시 서대문구 행정기구 설치 조례 시행규칙",
+  "promulgated": "20260114",
+  "effective": "20260114"
+ },
+ "extracted_by": "extract_national.py (DRF JSON 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "제52조",
+   "article_title": "분장사무",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "소속직원의 인사, 복무에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "직인관리 및 문서통제",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "보안업무 및 비밀문서 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "일상경비 지출정산",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "청사관리 및 사무비품 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "통ㆍ반의 구역조정 및 통ㆍ반장 위촉ㆍ위촉 해제",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "반상회 운영 및 반상회 건의사항 처리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "각종 지시사항 처리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "시민표창대상자 발굴 상신",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "동민 여론조사 및 각종 동향보고",
+     "citizen_facing": 0
+    },
+    {
+     "no": 11,
+     "task": "각종 복지대상자에 대한 심층상담, 현장방문, 사후관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 12,
+     "task": "저소득시민 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "의료보호대상자 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "자활사업 시행",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "장애인 등록ㆍ관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 16,
+     "task": "한부모가족, 소년ㆍ소녀가장 관리 및 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "부녀회 및 알뜰시장 운영에 따른 업무지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "노인복지 관련 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "자연재해 예방지원",
+     "citizen_facing": 1
+    },
+    {
+     "no": 20,
+     "task": "주민등록 전산 관련 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 21,
+     "task": "취학아동 명부작성 및 취학대상자 전ㆍ출입 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "가족관계등록 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 23,
+     "task": "인감신고(개인, 신규) 및 증명발급(본인, 위임)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 24,
+     "task": "지방세, 재산세 세목별 납세증명 및 비과세증명 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 25,
+     "task": "민방위 및 인력동원",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "동 직능단체 지원 및 관리에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "자치회관 운영",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "재해피해실태 기초 조사",
+     "citizen_facing": 1
+    },
+    {
+     "no": 29,
+     "task": "지역순찰과 연계한 즉시처리 가능한 민원처리(쓰레기무단투기 신고 및 상습투기지역의 보조 인력을 활용한 뒷골목 청소, 주차단속, 불법부착물 제거)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 30,
+     "task": "SOS 위기가정지원 상담 및 접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 31,
+     "task": "무허가건물확인원 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 32,
+     "task": "출입국사실증명서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 33,
+     "task": "마을의제 발굴 및 마을사업 지원에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 34,
+     "task": "외국인 및 외국국적동포 국내거소신고자의 인감사무",
+     "citizen_facing": 1
+    }
+   ]
+  }
+ ]
+}

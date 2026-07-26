@@ -1,0 +1,536 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "전북특별자치도",
+ "gov": "남원시",
+ "mst": "2089189",
+ "extracted_by": "rescan_national.py (심층 재스캔 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표",
+   "article_title": "읍면동(HWPX 표)",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "주민등록 등·초본 교부신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 2,
+     "task": "인감증명 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 3,
+     "task": "행정사 사무실의 이전신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 4,
+     "task": "행정사 휴․폐업 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 5,
+     "task": "행정사업 재개업 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 6,
+     "task": "여권신청서 접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 7,
+     "task": "여권 기재사항 변경 신청서 접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 8,
+     "task": "여권무효(반납) 확인 신청서 접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 9,
+     "task": "여권교부",
+     "citizen_facing": 1
+    },
+    {
+     "no": 10,
+     "task": "전화민원접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 11,
+     "task": "가족관계 등록사항별 증명서 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 12,
+     "task": "제적부 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 13,
+     "task": "출생신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 14,
+     "task": "인지(친권자지정)신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 15,
+     "task": "성․본 계속사용신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 16,
+     "task": "입양 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 17,
+     "task": "친양자 입양신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 18,
+     "task": "파양 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 19,
+     "task": "친양자 파양 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 20,
+     "task": "입양 취소 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 21,
+     "task": "친양자 입양 취소 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 22,
+     "task": "혼인 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 23,
+     "task": "이혼(친권자지정)신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 24,
+     "task": "혼인 취소 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 25,
+     "task": "친권자 (지정, 변경)신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 26,
+     "task": "친권상실, 법률행위대리권 ․ 재산",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "친권상실, 법률행위대리권 ․",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "후견 개시 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 29,
+     "task": "후견인 경질 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 30,
+     "task": "후견 종료 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 31,
+     "task": "사망 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 32,
+     "task": "사산 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 33,
+     "task": "(실종, 부재)선고신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 34,
+     "task": "(실종, 부재)선고취소신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 35,
+     "task": "국적 취득 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 36,
+     "task": "귀화 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 37,
+     "task": "국적 회복 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 38,
+     "task": "국적 상실 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 39,
+     "task": "개명 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 40,
+     "task": "등록기준지 변경 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 41,
+     "task": "가족관계등록 창설 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 42,
+     "task": "등록부 정정 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 43,
+     "task": "가족관계등록부 존재신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 44,
+     "task": "추후 보완 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 45,
+     "task": "창성 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 46,
+     "task": "성․본 변경 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 47,
+     "task": "토지이용계획확인서 열람 및 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 48,
+     "task": "지적도 열람 및 등본 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 49,
+     "task": "임야도 열람 및 등본 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 50,
+     "task": "토지대장 열람 및 등본 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 51,
+     "task": "임야대장 열람 및 등본 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 52,
+     "task": "수치지적부 열람 및 등본 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 53,
+     "task": "개별공시지가 확인원 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 54,
+     "task": "부동산계약서 검인",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 55,
+     "task": "FAX민원 처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 56,
+     "task": "수급자 증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 57,
+     "task": "의료급여 증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 58,
+     "task": "장애인 증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 59,
+     "task": "아동복지시설 증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 60,
+     "task": "아동복지시설 수용자 증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 61,
+     "task": "의례식장 등 휴․폐업 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 62,
+     "task": "화장신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 63,
+     "task": "모․부자가정 증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 64,
+     "task": "보육시설 종사자 재직 ․경력 증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 65,
+     "task": "지방세 납세증명서",
+     "citizen_facing": 1
+    },
+    {
+     "no": 66,
+     "task": "지방세 세목별 과세증명서",
+     "citizen_facing": 1
+    },
+    {
+     "no": 67,
+     "task": "취득세 자진납부 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 68,
+     "task": "등록면허세 자진납부 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 69,
+     "task": "지역자원시설세(특정자원) 자진납부 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 70,
+     "task": "개별주택가격 확인원 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 71,
+     "task": "지방소득세 자진납부 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 72,
+     "task": "주민세(재산분) 자진납부 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 73,
+     "task": "건설기계 신규․변경 등록",
+     "citizen_facing": 1
+    },
+    {
+     "no": 74,
+     "task": "건설기계 이전․말소 등록",
+     "citizen_facing": 1
+    },
+    {
+     "no": 75,
+     "task": "건설기계 경정 등록",
+     "citizen_facing": 1
+    },
+    {
+     "no": 76,
+     "task": "자동차(건설기계) 압류등록 및 말소 등록",
+     "citizen_facing": 1
+    },
+    {
+     "no": 77,
+     "task": "자동차(건설기계) 등록원부 등․초본 교부",
+     "citizen_facing": 1
+    },
+    {
+     "no": 78,
+     "task": "자동차(건설기계) 등록증 재교부 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 79,
+     "task": "자동차(건설기계) 등록번호표 재봉인 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 80,
+     "task": "자동차(건설기계) 말소사실 증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 81,
+     "task": "자동차(건설기계) 번호표 회수",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 82,
+     "task": "자동차(건설기계) 번호표 교부지시",
+     "citizen_facing": 1
+    },
+    {
+     "no": 83,
+     "task": "건설기계 검사 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 84,
+     "task": "자동차(건설기계) 근저당권 설정(변경)등록",
+     "citizen_facing": 1
+    },
+    {
+     "no": 85,
+     "task": "자동차(건설기계) 근저당권 이전 (말소)등록",
+     "citizen_facing": 1
+    },
+    {
+     "no": 86,
+     "task": "자동차(이륜자동차)신규․이전․변경 등록",
+     "citizen_facing": 1
+    },
+    {
+     "no": 87,
+     "task": "자동차(이륜자동차)등 등록번호판",
+     "citizen_facing": 1
+    },
+    {
+     "no": 88,
+     "task": "이륜자동차 사용신고필증 재교부",
+     "citizen_facing": 1
+    },
+    {
+     "no": 89,
+     "task": "건축물관리대장 등․초본 교부 및 열람",
+     "citizen_facing": 1
+    },
+    {
+     "no": 90,
+     "task": "보건증 재발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 91,
+     "task": "시술소(안마사,침사,구사,접골사)",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 92,
+     "task": "시술소(안마사,침사,구사,접골사)",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 93,
+     "task": "약국개설 등록증 갱신",
+     "citizen_facing": 1
+    },
+    {
+     "no": 94,
+     "task": "약국명칭 변경 승인 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 95,
+     "task": "약국 관리사 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 96,
+     "task": "관리약사 변경 승인 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 97,
+     "task": "의약품 등 제조관리자 폐지(변경)신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 98,
+     "task": "약업소 휴업 폐업 재개업 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 99,
+     "task": "향정신성 의약품 폐업 등의 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 100,
+     "task": "마약 구입서 용지 교부 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 101,
+     "task": "향정신성 의약품 폐업 등의 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 102,
+     "task": "마약 구입서 용지 교부 신청",
+     "citizen_facing": 1
+    },
+    {
+     "no": 103,
+     "task": "무료환자 증명",
+     "citizen_facing": 1
+    }
+   ]
+  }
+ ]
+}

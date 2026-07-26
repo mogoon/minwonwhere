@@ -1,0 +1,140 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "인천광역시",
+ "gov": "부평구",
+ "mst": "2122235",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": null,
+  "promulgated": "",
+  "effective": ""
+ },
+ "extracted_by": "annex_national.py (별표 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표[[별표 6] 동 사무분장표]",
+   "article_title": "동 ",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "소속 직원의 인사․복무에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "직인 및 문서관리에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "보안업무 및 비밀문서 관리에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "청사관리 및 당직에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 5,
+     "task": "통․반 구역 확정 및 통․반지도 감독에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 6,
+     "task": "주민자치센터 운영에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "동 주민자치회 운영에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "일상경비 및 경리에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "주민등록 및 인감에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 10,
+     "task": "민방위대 운영에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "제증명 신고사실 확인 및 증명의 경유에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 12,
+     "task": "물품의 출납 및 보관에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 13,
+     "task": "동 재산유지 및 관리에 관한 사항(불용품 매각은 제외)",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "법령 및 그 밖의 공지사항의 공시 및 동민 여론조사 처리에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "학력 아동 취학사무에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "저소득 복지대상자에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "재난관리에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "쓰레기 무단투기 지도단속 및 환경정비에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 19,
+     "task": "각종 시책추진에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "찾아가는 보건·복지 서비스에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "그 밖에 구청장으로부터 지시된 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

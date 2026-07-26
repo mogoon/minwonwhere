@@ -1,0 +1,147 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "인천광역시",
+ "gov": "서해구",
+ "mst": "2134719",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": null,
+  "promulgated": "",
+  "effective": ""
+ },
+ "extracted_by": "annex_national.py (별표 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표[[별표4] 동 사무전결처리사항<개정 ]",
+   "article_title": "동",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "인사, 복무, 보안, 문서 및 공인관리에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "당직 및 비상근무",
+     "citizen_facing": 0
+    },
+    {
+     "no": 3,
+     "task": "통․반 구역 확정, 통․반 지도감독에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 4,
+     "task": "주민자치센터 및 주민자치회 운영에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "예산편성운영 및 회계에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "자생단체 등 각종 단체 운영 지원에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "주민등록, 가족관계등록, 인감에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 8,
+     "task": "민방위 운영에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "제증명 신고 사실확인 및 증명의 경유에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 10,
+     "task": "동재산 유지 관리에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "신․증축, 대수선을 제외한 동 주민센터 청사 시설물 정비 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 12,
+     "task": "각종 행사 참가, 간행물 배부에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "법령 기타 공지사항의 공지 및 주민 여론조사 처리에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "취학아동 사무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "국민생활보장수급자 및 저소득 주민 보호에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "재해대책에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 17,
+     "task": "어디서나 민원에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 18,
+     "task": "임대차계약 확정일자 부여에 관한 사무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 19,
+     "task": "토지(임야)대장등본 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 20,
+     "task": "찾아가는 보건복지서비스",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "주택 임대차 계약 신고(체결,변경,해제)에 대한 민원접수, 처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 22,
+     "task": "의료·요양·돌봄 지원 대상자 접수 및 발굴 등에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 23,
+     "task": "그 밖에 구청장으로부터 위임된 사무 및 지시된 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,429 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "경기도",
+ "gov": "안성시",
+ "mst": "2115425",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": null,
+  "promulgated": "",
+  "effective": ""
+ },
+ "extracted_by": "annex_national.py (별표 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표[별표 전결대상 사무]",
+   "article_title": "읍면동",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "[복무]",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "[보안]",
+     "citizen_facing": 0
+    },
+    {
+     "no": 3,
+     "task": "[서무]",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "[선거]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "[회계]",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "[세무]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "[방역]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "[장애인 복지]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "[노인복지]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "[국민기초 및 의료급여]",
+     "citizen_facing": 1
+    },
+    {
+     "no": 11,
+     "task": "[한부모가정]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "[아동복지]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "[불우이웃돕기 및 자활]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "[사회일반 및 청소년복지]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "[농지]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "[농정]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "[산림]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "[유통]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "[농산]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "[일자리경제]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "[축산]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "[환경]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "[건설]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 24,
+     "task": "[하천관리]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "[도로행정]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "[도시행정]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "[재해대책]",
+     "citizen_facing": 1
+    },
+    {
+     "no": 28,
+     "task": "[상하수도일반]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 29,
+     "task": "[농업기반시설]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 30,
+     "task": "[공사ㆍ설계발주]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 31,
+     "task": "[가족관계등록]",
+     "citizen_facing": 1
+    },
+    {
+     "no": 32,
+     "task": "[주민등록]",
+     "citizen_facing": 1
+    },
+    {
+     "no": 33,
+     "task": "[주민등록증 발급]",
+     "citizen_facing": 1
+    },
+    {
+     "no": 34,
+     "task": "[인감]",
+     "citizen_facing": 1
+    },
+    {
+     "no": 35,
+     "task": "[민방위]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 36,
+     "task": "[제증명]",
+     "citizen_facing": 1
+    },
+    {
+     "no": 1,
+     "task": "[복무]",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "[보안]",
+     "citizen_facing": 0
+    },
+    {
+     "no": 3,
+     "task": "[서무]",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "[선거]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "[회계]",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "[세무]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "[장애인 복지]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "[노인복지]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "[국민기초 및 의료급여]",
+     "citizen_facing": 1
+    },
+    {
+     "no": 10,
+     "task": "[한부모가정]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "[아동복지]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "[불우이웃돕기 및 자활]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "[사회일반 및 청소년복지]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "[농지]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "[농정]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "[산림]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "[유통]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "[농산]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "[일자리경제]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "[축산]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "[환경]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "[건설]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "[하천관리]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 24,
+     "task": "[도로행정]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "[도시행정]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "[재해대책]",
+     "citizen_facing": 1
+    },
+    {
+     "no": 27,
+     "task": "[상하수도일반]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "[농업기반시설]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 29,
+     "task": "[공사ㆍ설계발주]",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 30,
+     "task": "[가족관계등록]",
+     "citizen_facing": 1
+    },
+    {
+     "no": 31,
+     "task": "[주민등록]",
+     "citizen_facing": 1
+    },
+    {
+     "no": 32,
+     "task": "[주민등록증 발급]",
+     "citizen_facing": 1
+    },
+    {
+     "no": 33,
+     "task": "[인감]",
+     "citizen_facing": 1
+    },
+    {
+     "no": 34,
+     "task": "[민방위]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 35,
+     "task": "[제증명]",
+     "citizen_facing": 1
+    }
+   ],
+   "scope_cond": [
+    "unit_list",
+    "[\"읍면동\"]"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "충청남도",
+ "gov": "계룡시",
+ "mst": "2025583",
+ "extracted_by": "rescan_national.py (심층 재스캔 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표",
+   "article_title": "면동",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "소속직원 복무에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "인사관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 3,
+     "task": "공인관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "기록물 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 5,
+     "task": "물품 및 차량관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "재산 및 청사관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 7,
+     "task": "보안관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 8,
+     "task": "이·통·반장에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "각종 회의 운영",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "선거 관련 사항 처리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "예산에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "회계에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 13,
+     "task": "각종 공사 추진",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "민방위에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "소속직원·민간인 등 상훈 추천",
+     "citizen_facing": 0
+    },
+    {
+     "no": 16,
+     "task": "여론 동향보고 및 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 17,
+     "task": "주민숙원사업추진 및 생활민원사업 추진",
+     "citizen_facing": 1
+    },
+    {
+     "no": 18,
+     "task": "소규모 지역사업 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "기타 일반사무에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "재난·재해에 관한 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 21,
+     "task": "시책업무추진",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "주요업무계획 수립 및 집행",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "시장지시사항 처리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 24,
+     "task": "감사에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "체육관계 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "쓰레기 배출에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 27,
+     "task": "농지에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "농업인에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 29,
+     "task": "쌀소득 등 보존직불제 관리 및 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 30,
+     "task": "공공비축 미곡매입",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 31,
+     "task": "농업기계화 사업지원 및 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 32,
+     "task": "농업재해발생 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 33,
+     "task": "산불예방 및 진화",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 34,
+     "task": "축산업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 35,
+     "task": "객토 및 토양개량제 공급",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 36,
+     "task": "사회복지 일반",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 37,
+     "task": "장묘에 관한 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 38,
+     "task": "기초생활보장에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 39,
+     "task": "장애인에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 40,
+     "task": "보훈에 관한 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 41,
+     "task": "노인복지에 관한 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 42,
+     "task": "아동복지에 관한 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 43,
+     "task": "모·부자복지에 관한 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 44,
+     "task": "가족관계등록에 관한 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 45,
+     "task": "주민등록에 관한 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 46,
+     "task": "취학에 관한 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 47,
+     "task": "확정일자 부여",
+     "citizen_facing": 1
+    },
+    {
+     "no": 48,
+     "task": "인감에 관한 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 49,
+     "task": "어디서나 민원·민원24",
+     "citizen_facing": 1
+    },
+    {
+     "no": 50,
+     "task": "이륜차 신고업무",
+     "citizen_facing": 1
+    }
+   ],
+   "scope_cond": [
+    "unit_list",
+    "[\"면동\"]"
+   ]
+  }
+ ]
+}

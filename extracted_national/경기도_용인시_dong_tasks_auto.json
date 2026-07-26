@@ -1,0 +1,45 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "경기도",
+ "gov": "용인시",
+ "mst": "2113109",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": null,
+  "promulgated": "",
+  "effective": ""
+ },
+ "extracted_by": "annex_national.py (별표 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표[[별표 7] 용인시 지방공무원 정원표]",
+   "article_title": "읍면동(HWP 표)",
+   "tasks": [
+    {
+     "no": 66,
+     "task": "228",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 66,
+     "task": "186",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 718,
+     "task": "301",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 916,
+     "task": "281",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "부산광역시",
+ "gov": "부산진구",
+ "mst": "2129515",
+ "extracted_by": "rescan_national.py (심층 재스캔 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표",
+   "article_title": "동 소관",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "1. 기획 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 2,
+     "task": "2. 주민자치센터 설치ㆍ운영",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "3. 일반 행정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 4,
+     "task": "3. 일반 행정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "4. 회계 및 재산 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "4. 회계 및 재산 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 7,
+     "task": "5. 민원 행정",
+     "citizen_facing": 1
+    },
+    {
+     "no": 8,
+     "task": "5. 민원 행정",
+     "citizen_facing": 1
+    },
+    {
+     "no": 9,
+     "task": "6. 주민등록에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 10,
+     "task": "7. 가족관계등록에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 11,
+     "task": "8. 인감 및 본인서명실확인에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 12,
+     "task": "8. 인감 및 본인서명실확인에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 13,
+     "task": "9. 민방위 행정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "9. 민방위 행정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "10. 사회복지행정",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "10. 사회복지행정",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "10. 사회복지행정",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "11. 청소 행정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "12. 교통 행정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "13. 도시ㆍ건설행정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "14. 세정 민원",
+     "citizen_facing": 1
+    },
+    {
+     "no": 22,
+     "task": "15. 지역관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "서울특별시",
+ "gov": "양천구",
+ "mst": "2130783",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": "서울특별시 양천구 행정기구 설치 조례 시행규칙",
+  "promulgated": "20260528",
+  "effective": "20260528"
+ },
+ "extracted_by": "extract_national.py (DRF JSON 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "제54조",
+   "article_title": "사무분장",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "소속직원의 인사ㆍ복무에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "직인관리 및 문서관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "보안업무 및 비밀문서 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "일상경비 지출정산 및 봉급자료 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "청사 및 비품 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "통ㆍ반의 구역조정 및 통ㆍ반 조직관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "반상회 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "동정업무계획 수립 및 보고회 개최",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "표창대상자 발굴, 추천",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "주민등록인구 통계조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "동민여론 조사 및 각종 동향보고",
+     "citizen_facing": 0
+    },
+    {
+     "no": 12,
+     "task": "급여ㆍ서비스 대상자에 대한 상담, 신청ㆍ접수, 사례관리 대상 발굴",
+     "citizen_facing": 1
+    },
+    {
+     "no": 13,
+     "task": "저소득 주민 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "의료급여증 발급신청 및 교부",
+     "citizen_facing": 1
+    },
+    {
+     "no": 15,
+     "task": "장애인 등록ㆍ관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 16,
+     "task": "구인구직 및 고용촉진 훈련 신청업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 17,
+     "task": "한부모가족 신규신청자 초기상담",
+     "citizen_facing": 1
+    },
+    {
+     "no": 18,
+     "task": "노인복지 관련업무(경로당 운영 등)",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "소년ㆍ소녀가정 방문상담",
+     "citizen_facing": 1
+    },
+    {
+     "no": 20,
+     "task": "농지원부 관리, 열람 또는 등본 교부",
+     "citizen_facing": 1
+    },
+    {
+     "no": 21,
+     "task": "감면대상자(국민기초생활수급자 등) 종량제 봉투 지급",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "양수기 보관 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "자치회관 운영",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 24,
+     "task": "시책사업 추진",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "주민등록증 관련업무(전입ㆍ국외이주ㆍ정정ㆍ재등록 등 각종 신고업무 처리)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 26,
+     "task": "주민등록 직권조치 업무 및 주민등록표 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 27,
+     "task": "취학아동 명부 작성 및 취학대상자 전출ㆍ입 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "가족관계등록(출생ㆍ사망)신고, 과태료 사무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 29,
+     "task": "인감신고(개인, 신규) 및 증명발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 30,
+     "task": "지방세, 세목별 납세증명 등 제증명 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 31,
+     "task": "각종 세금고지서 재발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 32,
+     "task": "민방위 관련 기본계획 수립",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 33,
+     "task": "민방위대 조직 편성, 자원관리 및 교육 훈련",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 34,
+     "task": "인력동원 대상자 관리 및 주민신고망 조직 운영",
+     "citizen_facing": 1
+    },
+    {
+     "no": 35,
+     "task": "FAX 민원",
+     "citizen_facing": 1
+    },
+    {
+     "no": 36,
+     "task": "주택임대차 확정일자 대행업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 37,
+     "task": "각종 복지대상자에 대한 심층상담, 현장방문, 사후관리",
+     "citizen_facing": 1
+    }
+   ]
+  }
+ ]
+}

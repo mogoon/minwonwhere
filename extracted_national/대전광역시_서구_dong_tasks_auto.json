@@ -1,0 +1,90 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "대전광역시",
+ "gov": "서구",
+ "mst": "2060637",
+ "extracted_by": "rescan_national.py (심층 재스캔 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표",
+   "article_title": "33. 동",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "기획홍보분야",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 2,
+     "task": "감사분야",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "총무분야",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 4,
+     "task": "자치행정분야",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "문화체육분야",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 6,
+     "task": "세무분야",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "민원행정분야",
+     "citizen_facing": 1
+    },
+    {
+     "no": 8,
+     "task": "재난안전분야",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "주민복지분야",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "경제환경분야",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "공원녹지분야",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "건설교통분야",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    }
+   ],
+   "scope_cond": [
+    "unit_list",
+    "[\"33. 동\"]"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "전북특별자치도",
+ "gov": "무주군",
+ "mst": "2138347",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": null,
+  "promulgated": "",
+  "effective": ""
+ },
+ "extracted_by": "annex_national.py (별표 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표[[별표 3] 읍면 분장사무표]",
+   "article_title": "읍면 분장사무표",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "소관 업무별 시책 발굴 및 자체 평가보고(각 팀 공통)",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "시책업무 추진",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "각종 지시사항 처리(군수지시사항)",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 4,
+     "task": "읍.면의 기본종합 운영계획의 수립",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "소속직원 보직 및 인사, 상훈관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "리 하부조직 운영지도",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "주민자치센터 프로그램 지원 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "주민자치위원회 지원․관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 9,
+     "task": "예산 편성 및 집행",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "문서수발 및 공인관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 11,
+     "task": "교육, 회계, 선거, 통계, 공보, 차량관리 등",
+     "citizen_facing": 0
+    },
+    {
+     "no": 12,
+     "task": "당직근무명령 및 복무단속",
+     "citizen_facing": 0
+    },
+    {
+     "no": 13,
+     "task": "소규모지역주민숙원사업에관한사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "가족관계등록부, 주민등록, 인감에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 15,
+     "task": "제증명 발급 및 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 16,
+     "task": "매장․화장․ 개장 신고 수리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 17,
+     "task": "주민생활지원 및 주민복지에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "구호 및 후생관련 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 19,
+     "task": "노동과 부녀사무에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "유아교육, 보육업무, 청소년업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "지역환경보전 및 조성에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "생활쓰레기 처리 및 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 23,
+     "task": "감염병 예방을 위한 방역에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 24,
+     "task": "도로, 교량, 하천, 수질보전 등에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "도시행정, 교통에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "재난안전관리 및 민방위대 조직(편성) 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "농업, 산림, 축산, 상공 등 산업경제에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "식량, 농지, 수산.기반조성에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 29,
+     "task": "시장 및 공정 상거래 지도 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 30,
+     "task": "농지보전 및 이용에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 31,
+     "task": "지방세 세원조사 및 과세자료 정리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 32,
+     "task": "지방세징수 및 체납자관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 33,
+     "task": "지방세 제증명 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 34,
+     "task": "지방세 100,000원 미만의 결손처분",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 35,
+     "task": "국.공유재산 실태조사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 36,
+     "task": "생활체육공원 관리 및 사용료 징수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 37,
+     "task": "작은목욕탕 관리 및 사용료 징수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 38,
+     "task": "그 밖의 읍면 관련 사무 및 위임 사무 처리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

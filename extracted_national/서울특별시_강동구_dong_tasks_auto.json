@@ -1,0 +1,236 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "서울특별시",
+ "gov": "강동구",
+ "mst": "1963987",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": "서울특별시 강동구 행정기구 설치 조례 시행규칙",
+  "promulgated": "20240821",
+  "effective": "20240821"
+ },
+ "extracted_by": "extract_national.py (DRF JSON 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "제51조",
+   "article_title": "분장사무",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "주민자치회 구성 및 운영 지원에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 2,
+     "task": "주민총회 개최 지원",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "자치회관 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 4,
+     "task": "소속 직원의 복무에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 5,
+     "task": "직인 및 문서관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 6,
+     "task": "보안업무 및 비밀문서 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 7,
+     "task": "일상경비지출 정산",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "청사 유지관리 및 사무비품 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 9,
+     "task": "통ㆍ반의 구역조정 및 통ㆍ반장 위ㆍ해촉",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "반상회 운영 및 반상회 건의사항 처리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "동정업무계획 및 보고회 개최",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "각종 지시사항 처리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "구민표창대상자 발굴 추천",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "동민 여론, 동향보고 및 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 15,
+     "task": "동 단위 사회단체 및 직능단체 등 조직 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "저소득 복지대상자 발굴 및 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "의료급여대상자 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 18,
+     "task": "자활근로대상자 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "장애인 등록ㆍ관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 20,
+     "task": "노인복지 관련 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "주민등록에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 22,
+     "task": "주민등록 전산 관련 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 23,
+     "task": "취학아동 명부작성 및 취학대상자 전ㆍ출입 관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 24,
+     "task": "가족관계등록 신고사항 통보",
+     "citizen_facing": 1
+    },
+    {
+     "no": 25,
+     "task": "「가족관계의 등록 등에 관한 법률」 위반 과태료",
+     "citizen_facing": 1
+    },
+    {
+     "no": 26,
+     "task": "인감신고(개인, 신규) 및 증명발급(본인, 위임)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 27,
+     "task": "지방세 납세증명 및 세목별 과세(납세) 증명 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 28,
+     "task": "민방위 관련 기본계획 수립",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 29,
+     "task": "민방위대 조직편성, 자원관리 및 교육훈련",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 30,
+     "task": "인력동원 대상자 관리 및 주민신고망 조직 운영",
+     "citizen_facing": 1
+    },
+    {
+     "no": 31,
+     "task": "어디서나 민원처리제에 의한 민원접수 처리에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 32,
+     "task": "민방위과태료 부과ㆍ징수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 33,
+     "task": "출입국사실증명 발급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 34,
+     "task": "영유아ㆍ아동복지 관련 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 35,
+     "task": "농지원부 발급 및 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 36,
+     "task": "주택임대차계약서 확정일자 부여",
+     "citizen_facing": 1
+    },
+    {
+     "no": 37,
+     "task": "관내 환경순찰 및 이면도로 민원처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 38,
+     "task": "동행센터 관련 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 39,
+     "task": "기타 위임받은 사무에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

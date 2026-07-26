@@ -1,0 +1,237 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "경상북도",
+ "gov": "구미시",
+ "mst": "2075581",
+ "extracted_by": "rescan_national.py (심층 재스캔 — 검수 전)",
+ "sections": [
+  {
+   "article": "별표",
+   "article_title": "별표4(동공통)",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "복무",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "기획·정보",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "여론조사 및 동향관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "예산·회계",
+     "citizen_facing": 0
+    },
+    {
+     "no": 5,
+     "task": "의회",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 6,
+     "task": "공보",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "기타 일반사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "민원서류",
+     "citizen_facing": 1
+    },
+    {
+     "no": 9,
+     "task": "감사",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "총무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "국민투표 및 선거사무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 12,
+     "task": "사무의 민간위탁",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "주민등록",
+     "citizen_facing": 1
+    },
+    {
+     "no": 14,
+     "task": "주택 임대차 신고에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 15,
+     "task": "가족관계등록",
+     "citizen_facing": 1
+    },
+    {
+     "no": 16,
+     "task": "인감·제증명",
+     "citizen_facing": 1
+    },
+    {
+     "no": 17,
+     "task": "새마을사업 관련",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "광고물 관련",
+     "citizen_facing": 1
+    },
+    {
+     "no": 19,
+     "task": "국토대청결 및 행락질서 추진계획",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "바르게살기추진위원회 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 21,
+     "task": "청소년육성 계획",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 22,
+     "task": "지방세 관련",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "공용차량 운행",
+     "citizen_facing": 0
+    },
+    {
+     "no": 24,
+     "task": "민방위",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "국민기초생활보장수급자, 부녀복지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 26,
+     "task": "노인복지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "장애인 복지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 28,
+     "task": "매장 및 묘지에 관한 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 29,
+     "task": "오수·분뇨 및 축산 폐수에 관한 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 30,
+     "task": "폐기물관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 31,
+     "task": "상하수도",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 32,
+     "task": "경제",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 33,
+     "task": "일자리사업",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 34,
+     "task": "교통행정",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 35,
+     "task": "농정",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 36,
+     "task": "유통·축산",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 37,
+     "task": "도시건설",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 38,
+     "task": "공원녹지",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 39,
+     "task": "지적",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

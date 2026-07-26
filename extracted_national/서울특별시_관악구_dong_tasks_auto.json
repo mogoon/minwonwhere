@@ -1,0 +1,248 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "서울특별시",
+ "gov": "관악구",
+ "mst": "2100243",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": "서울특별시 관악구 행정기구 설치 조례 시행규칙",
+  "promulgated": "20251230",
+  "effective": "20260101"
+ },
+ "extracted_by": "extract_national.py (DRF JSON 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "제53조",
+   "article_title": "동장의 분장사무",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "소속직원의 인사ㆍ복무에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "직인관리 및 문서심사ㆍ통제에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "보안업무 및 비밀문서 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "제 경비 및 일상경비 지출정산",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 5,
+     "task": "청사관리 및 사무비품 관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "통ㆍ반의 구역조정",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "통장의 위ㆍ해촉 승인 요청 및 반장의 위ㆍ해촉 등 통ㆍ반장 관리에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 8,
+     "task": "반상회 운영 및 반상회 건의사항 접수 전달",
+     "citizen_facing": 1
+    },
+    {
+     "no": 9,
+     "task": "동행정업무계획 수립 및 보고회 개최",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "자치회관 운영 및 유지관리에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 11,
+     "task": "구민 상훈대상자 발굴 추천",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 12,
+     "task": "주민여론조사 및 각종 동향보고",
+     "citizen_facing": 0
+    },
+    {
+     "no": 13,
+     "task": "각동 협의회ㆍ위원회 등 국민운동단체 운영ㆍ관리 등에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "동 체육대회 및 지역체육시설 관리 지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "저소득계층 상담 및 지원연계",
+     "citizen_facing": 1
+    },
+    {
+     "no": 16,
+     "task": "의료급여 대상자 지원 및 관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 17,
+     "task": "자활근로사업 및 자활근로사업비 지급ㆍ정산",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 18,
+     "task": "부녀회 조직관리 및 알뜰시장운영 등 업무지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "노인복지관련 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "장애인등록ㆍ보호관리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 21,
+     "task": "공공근로 신청접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 22,
+     "task": "도ㆍ농간 자매결연사업",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "대형생활폐기물 배출 신청접수",
+     "citizen_facing": 1
+    },
+    {
+     "no": 24,
+     "task": "지역 내 폐기물 무단투기행위 단속",
+     "citizen_facing": 1
+    },
+    {
+     "no": 25,
+     "task": "전입, 주민등록제신고, 과태료, 주민등록증발급, 주민등록전산관리, 확정일자증명 등 주민등록관련 업무",
+     "citizen_facing": 1
+    },
+    {
+     "no": 26,
+     "task": "취학아동 통지서, 전ㆍ출입 등 명부관리",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 27,
+     "task": "출생, 사망신고, 가족관계과태료, 11호 민원사무처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 28,
+     "task": "주민등록 등ㆍ초본, 인감증명, 지방세납세증명, 우편ㆍFAX민원처리, 출입국에 관한 사실 증명 등 제증명 발급에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 29,
+     "task": "생활민원 신청ㆍ접수ㆍ전달 등 중계민원에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 30,
+     "task": "민방위대 조직ㆍ편성ㆍ교육훈련ㆍ인력동원 등 민방위업무에 관한 사항과 주민신고망 조직운영",
+     "citizen_facing": 1
+    },
+    {
+     "no": 31,
+     "task": "민방위협의회, 방위협의회 운영 및 방위지원본부 운영 지원에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 32,
+     "task": "건축물부설주차장 기능유지 및 단속",
+     "citizen_facing": 1
+    },
+    {
+     "no": 33,
+     "task": "수방 및 제설대책 상황근무",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 34,
+     "task": "복지플래너 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 35,
+     "task": "복지대상자 발굴 및 복지대상자 현장방문 상담",
+     "citizen_facing": 1
+    },
+    {
+     "no": 36,
+     "task": "동단위 사례관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 37,
+     "task": "방문간호사 복무관리",
+     "citizen_facing": 0
+    },
+    {
+     "no": 38,
+     "task": "복지자원 발굴 및 관리, 복지공동체 활성화",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 39,
+     "task": "통합돌봄 대상자 발굴 및 통합지원 연계ㆍ관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 40,
+     "task": "돌봄SOS 운영",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 41,
+     "task": "고립대상자 발굴 및 지원ㆍ관리[제55조에서 이동 ]",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}

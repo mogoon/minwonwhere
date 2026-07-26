@@ -1,0 +1,489 @@
+{
+ "schema_version": "0.1-auto",
+ "sido": "전남광주통합특별시",
+ "gov": "서구",
+ "mst": "2131735",
+ "reg": {
+  "type": "행정기구설치규칙",
+  "name": "전남광주통합특별시 서구 행정기구 설치 조례 시행규칙",
+  "promulgated": "20260616",
+  "effective": "20260701"
+ },
+ "extracted_by": "extract_national.py (DRF JSON 기계추출 — 검수 전)",
+ "sections": [
+  {
+   "article": "제48조",
+   "article_title": "분장사무",
+   "tasks": [
+    {
+     "no": 1,
+     "task": "예산편성요구, 추가경정 예산안 제출, 예산 및 자금배정 요구에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 2,
+     "task": "동 공인 및 문서관리에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 3,
+     "task": "보안관리, 당직 및 비상근무, 청사시설물 관리에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 4,
+     "task": "소속직원의 복무에 관한 사항(사무분장, 근무성적평정, 복무관리, 상훈대상 추천)",
+     "citizen_facing": 0
+    },
+    {
+     "no": 5,
+     "task": "여론동향보고 및 관리에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 6,
+     "task": "동 특수시책 추진에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 7,
+     "task": "행정감사자료 작성 및 감사 지적사항 처리에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 8,
+     "task": "일상경비 출납 및 집행결산, 세입세출외 현금출납에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 9,
+     "task": "동 행정정보 공개에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 10,
+     "task": "물품관리 및 청사유지 관리에 관한 사항(불용품 매각에 관한 사항 제외)",
+     "citizen_facing": 0
+    },
+    {
+     "no": 11,
+     "task": "동 차량 유지ㆍ관리에 관한 사항",
+     "citizen_facing": 0
+    },
+    {
+     "no": 12,
+     "task": "주민자치(위원회)회 지원에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 13,
+     "task": "주민자치센터 운영에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 14,
+     "task": "주민자치 활성화 사업에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 15,
+     "task": "통ㆍ반장 위ㆍ해촉 및 통ㆍ반장회의 운영에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 16,
+     "task": "통ㆍ반 명칭 및 구역조정에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 17,
+     "task": "통ㆍ반장 수당지급 및 통장자녀 장학금 지급대상자 추천에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 18,
+     "task": "반상회 운영에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 19,
+     "task": "구민상 등 주민상훈 추천에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 20,
+     "task": "구인구직 신청에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 21,
+     "task": "고용촉진훈련 신청에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 22,
+     "task": "사회봉사활동 지원 및 안내에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 23,
+     "task": "이면도로 취약지 청소(공한지 제외) 및 불법투기지역 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 24,
+     "task": "주민등록 인구통계조사에 관한 사항",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 25,
+     "task": "주민등록 및 가족관계등록에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 26,
+     "task": "확정일자 증명에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 27,
+     "task": "1주택 수가구거주 전기요금 적용 및 가구분할 적용 신고에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 28,
+     "task": "취학아동에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 29,
+     "task": "인감 및 본인서명(전자서명 포함)에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 30,
+     "task": "팩스 및 우편민원 처리에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 31,
+     "task": "지방세 납세증명서 및 세목별 과세증명서 발급에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 32,
+     "task": "세외수입징수 결정 및 감액(동분)에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 33,
+     "task": "민방위 업무에 관한 사항(과태료 부과 제외)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 34,
+     "task": "인력동원에 관한 사항(차량 등 중점관리대상자원의 조사 및 지정고시 제외)",
+     "citizen_facing": 0
+    },
+    {
+     "no": 35,
+     "task": "재난상황실 운영 및 재해이재민 발생보고에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 36,
+     "task": "농지원부등본 열람교부ㆍ작성비치 및 송부에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 37,
+     "task": "농지취득자격증명, 자경증명 발급에 관한 사항",
+     "citizen_facing": 1,
+     "condition": "유덕동, 치평동, 서창동, 금호1동, 금호2동, 풍암동에 한함"
+    },
+    {
+     "no": 38,
+     "task": "실경작 확인 신청 및 발급에 관한 사항",
+     "citizen_facing": 1,
+     "condition": "유덕, 서창에 한함"
+    },
+    {
+     "no": 39,
+     "task": "농지이용실태 조사에 관한 사항",
+     "citizen_facing": 0,
+     "condition": "유덕, 서창에 한함",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 40,
+     "task": "농업재해발생신고에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 41,
+     "task": "농업인 직업훈련 신청 및 추천에 관한 사항",
+     "citizen_facing": 1,
+     "condition": "유덕, 서창에 한함"
+    },
+    {
+     "no": 42,
+     "task": "농어민후계자 실태조사에 관한 사항",
+     "citizen_facing": 0,
+     "condition": "유덕, 서창에 한함",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 43,
+     "task": "농어민자녀 학자금지원에 관한 사항",
+     "citizen_facing": 1,
+     "condition": "서창에 한함",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 44,
+     "task": "공공비축미곡 수매에 관한 사항",
+     "citizen_facing": 0,
+     "condition": "유덕, 서창동에 한함",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 45,
+     "task": "농기계 수량조사에 관한 사항",
+     "citizen_facing": 0,
+     "condition": "유덕, 서창에 한함",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 46,
+     "task": "정부보조 농기계사용 확인에 관한 사항",
+     "citizen_facing": 1,
+     "condition": "유덕, 서창에 한함"
+    },
+    {
+     "no": 47,
+     "task": "농업기계화사업 지원대상자 조사에 관한 사항",
+     "citizen_facing": 1,
+     "condition": "유덕, 서창에 한함",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 48,
+     "task": "생활보장업무 안내에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 49,
+     "task": "국민기초생활보장수급자에 관한 업무(사회복지서비스 및 급여제공ㆍ변경 신청 접수, 제증명 발급, 정부양곡신청 접수 등 관련 민원안내)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 50,
+     "task": "차상위계층에 관한 업무(사회복지서비스 및 급여제공ㆍ변경 신청 접수, 제증명 발급, 정부양곡신청 접수 등 관련 민원안내)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 51,
+     "task": "자활사업에 관한 업무(자활사업참여자 관리 등)",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 52,
+     "task": "노인복지에 관한 업무(노인일자리 및 기초연금 접수, 경로당 업무 지원 등)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 53,
+     "task": "장애인 복지에 관한 업무(장애인 자립자금 대여신청 접수, 장애인 등록 및 복지카드 발급, 장애인 사용 자동차 표지 발급 등 장애인 민원처리)",
+     "citizen_facing": 1
+    },
+    {
+     "no": 54,
+     "task": "여성 및 아동복지에 관한 업무",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 55,
+     "task": "각종 사회보장급여 신청자 초기상담 및 접수에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 56,
+     "task": "각종 사회서비스(바우처) 접수 및 전산등록에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 57,
+     "task": "국민기초생활보장수급자 쓰레기 종량제봉투 지급에 관한 사항",
+     "citizen_facing": 1
+    },
+    {
+     "no": 58,
+     "task": "통합사례관리 추진에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 59,
+     "task": "복지사각지대 발굴 및 복지서비스 연계에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 60,
+     "task": "지역사회 통합돌봄 사업 및 주민자치형 공공서비스 구축 사업에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 61,
+     "task": "동 지역사회보장협의체 위원 추천 및 특화사업 추진에 관한 사항",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 62,
+     "task": "주민쉼터ㆍ야외운동기구 점검 및 개보수 필요건 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 63,
+     "task": "기초생활보장수급자 거주여부 확인",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 64,
+     "task": "하수도 맨홀, 빗물받이 주변 적치물 정비",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 65,
+     "task": "자연재난 피해신고 접수 및 처리",
+     "citizen_facing": 1
+    },
+    {
+     "no": 66,
+     "task": "경로당 시설물 안전점검 및 비품일제조사, 무더위쉼터 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 67,
+     "task": "분기별 경로당 보조금 정산서류 취합 및 제출",
+     "citizen_facing": 1
+    },
+    {
+     "no": 68,
+     "task": "소식지 배부함 관리(신규설치, 교체 제외)",
+     "citizen_facing": 0,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 69,
+     "task": "야외운동기구 시설물 점검 및 개보수 필요건 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 70,
+     "task": "공립 작은도서관 운영",
+     "citizen_facing": 1,
+     "condition": "양동, 화정4동, 금호2동, 동천동에 한함",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 71,
+     "task": "이면도로 상습투기 청소 취약지 정비",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 72,
+     "task": "생활폐기물 불법투기 증거물 확보 및 신고",
+     "citizen_facing": 1
+    },
+    {
+     "no": 73,
+     "task": "생활폐기물 투기예방 및 배출방법 홍보",
+     "citizen_facing": 1
+    },
+    {
+     "no": 74,
+     "task": "이면도로 불법 광고물 정비",
+     "citizen_facing": 1
+    },
+    {
+     "no": 75,
+     "task": "자율방범대 활동지원 및 초소관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 76,
+     "task": "동청사내 무인민원발급기 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 77,
+     "task": "하절기 동 방역소독요원 채용 및 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 78,
+     "task": "주민총회 등 주민자치 활성화 비용지원",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 79,
+     "task": "주민자치위원, 통장 수당지급",
+     "citizen_facing": 1
+    },
+    {
+     "no": 80,
+     "task": "민원창구 물품 및 주민자치프로그램 지원",
+     "citizen_facing": 1
+    },
+    {
+     "no": 81,
+     "task": "양동(양동 5-314), 양3동(양동 440-5), 광천동(광천동 691-1) 공중화장실 관리",
+     "citizen_facing": 1,
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 82,
+     "task": "어린이공원, 소공원 유지 관리",
+     "citizen_facing": 1,
+     "condition": "공원 청소, 녹지대 예초 및 화장실 정비에 한함",
+     "cf_source": "claude-batch-20260712"
+    },
+    {
+     "no": 83,
+     "task": "생활문화센터 운영ㆍ관리",
+     "citizen_facing": 1,
+     "condition": "치평동, 서창동에 한함",
+     "cf_source": "claude-batch-20260712"
+    }
+   ]
+  }
+ ]
+}
